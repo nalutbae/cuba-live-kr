@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T21:45:00+09:00",
+ "updated": "2026-12-28T21:42:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 원문(쿠바 현지 시각, UTC-4) +13시간 변환.",
  "items": [
   {
@@ -11,6 +11,24 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "21:40",
+   "title_es": "AJ: US envoy to UN says Cuba strikes ‘eliminated potential threat to critical infrastructure’",
+   "title_ko": "주유엔 미국 대사: 쿠바 공습은 '핵심 인프라에 대한 잠재적 위협 제거'",
+   "body_ko": "마이크 왈츠 주유엔 미국 대사가 X(옛 트위터)에 쿠바 드론·미사일 시설에 대한 '정밀 타격'이 '사우스센트럴 플로리다 전역의 핵심 인프라 — 원자력발전소 2곳, 미 남부사령부·중부사령부·특수작전사령부가 주둔한 주요 군사시설, 약 2,000만 명의 미국인 — 에 대한 잠재적 위협을 제거했다'고 주장했다. 그는 또한 '쿠바 정권의 드론 프로그램은 걸프 연안의 석유·가스 정제시설과 뉴올리언스에서 파나마 운하를 거쳐 대서양으로 이어지는 주요 상선 항로도 위협했다'고 덧붙였다. 왈츠 대사는 '트럼프 대통령은 미국 본토 방어가 최우선 과제임을 분명히 했다'고 밝혔다. (트럼프 행정부의 주장이며, 독립적으로 검증된 사실은 아니다.)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284060"
+  },
+  {
+   "time": "21:30",
+   "title_es": "AJ: China says US aggression against Cuba ‘threatens global peace’",
+   "title_ko": "중국: 미국의 대쿠바 공격은 '세계 평화를 위협'",
+   "body_ko": "중국이 쿠바에 대한 공격을 '강력히 규탄'하며 미국에 군사작전의 즉각 중단을 촉구했다. 중국 외교부는 성명에서 '미국이 또다시 주권 국가에 무력을 사용했다'며, 이번 공격이 국제법을 위반하고 쿠바의 주권을 침해했으며 '라틴아메리카와 카리브해, 나아가 전 세계의 평화와 안보를 위협한다'고 밝혔다. 중국은 '국제사회와 함께 쿠바의 국가 주권과 안보 수호를 단호히 지지할 것'이라고 밝혔다. 알자지라는 이번 공격이 올해 세 번째 주요 미국의 군사 행동으로, 1월 초 미군 특수부대의 니콜라스 마두로 베네수엘라 대통령 체포와, 그로부터 몇 주 뒤 미국과 이스라엘의 이란 전쟁에 이은 것이라고 전했다.",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284045"
   },
   {
    "time": "21:25",
@@ -38,6 +56,15 @@ window.NEWS_DATA = {
    "tag": "쿠바정부",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284043"
+  },
+  {
+   "time": "21:17",
+   "title_es": "René González: No habrá forma de limpiar la mancha imborrable de quienes celebran el crimen",
+   "title_ko": "레네 곤살레스: '이 범죄를 축하하는 자들의 지워지지 않는 오명을 씻을 길은 없을 것'",
+   "body_ko": "'쿠바의 영웅' 레네 곤살레스가 미국의 대쿠바 군사 공격을 규탄하며, 거리에서 이를 축하하는 사람들을 비판했다. 그는 페이스북에 '겁쟁이들의 바카날리아(La bacanal de la cobardía)'라는 제목의 글을 올려 '쿠바인과 미국인의 피가 흘러 땅에 흩뿌려질 것이며, 오늘 안전한 거리에서 이 범죄를 축하하는 자들을 영원히 낙인찍을 오명을 씻을 길은 없을 것'이라고 경고했다.",
+   "tag": "쿠바반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "21:15",

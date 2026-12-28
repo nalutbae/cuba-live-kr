@@ -1,0 +1,4 @@
+data/raw*.html
+data/entries_raw.json
+.DS_Store
+node_modules/

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://cuba-live-kr.vercel.app/sitemap.xml
+Sitemap: https://nalutbae.github.io/cuba-live-kr/sitemap.xml

@@ -1,0 +1,47 @@
+name: sync
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # 15분마다 (GitHub 부하에 따라 몇 분 늦을 수 있음)
+  workflow_dispatch: {}        # 수동 실행 / 외부 크론 트리거용
+
+permissions:
+  contents: write   # news.json 커밋
+  models: read      # GitHub Models 예비 번역 (GITHUB_TOKEN)
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 크롤링·번역
+        id: sync
+        run: python pipeline/sync.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # 번역 실패로 위 단계가 실패해도 실패 횟수(state.json)는 저장한다
+      - name: 커밋·푸시 (변경 있을 때만)
+        if: success() || failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json news.js data/state.json
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "sync: 신규 ${{ steps.sync.outputs.added || 0 }}건 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST)"
+          git pull --rebase --quiet
+          git push

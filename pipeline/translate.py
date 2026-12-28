@@ -210,42 +210,70 @@ def validate(e: Entry, r: dict) -> str | None:
     return None
 
 
-def translate(entries: list[Entry], providers: list[dict], batch_size: int = 6,
-              log=print) -> tuple[dict[str, dict], set[str]]:
+def _is_transient(ex: Exception) -> bool:
+    """잠깐 뒤 다시 시도할 만한 오류(수요 과다·서버 오류). 타임아웃은 시간을 많이 쓰므로 재시도하지 않는다."""
+    return isinstance(ex, ProviderError) and bool(re.match(r"HTTP (500|502|503|504)", str(ex)))
+
+
+def translate(entries: list[Entry], providers: list[dict], batch_size: int = 3, log=print,
+              waited: dict[str, float] | None = None,
+              deadline: float | None = None) -> tuple[dict[str, dict], set[str]]:
     """entries -> ({id: 결과 dict}, 품질 검증에서 떨어진 id 집합).
 
     끝까지 실패한 항목은 결과에 없다(다음 실행에서 재시도). 공급자 오류(키 없음·한도 초과 등)만으로
     실패한 항목은 두 번째 집합에 들어가지 않는다 — 환경 문제로 항목이 영구 제외되지 않게 하기 위함.
+
+    waited: 항목별 대기 시간(분). 공급자에 min_pending_minutes 가 있으면 그만큼 기다린 항목만 넘긴다
+            (품질이 낮은 모델은 상위 모델이 계속 실패할 때만 쓰기 위함).
+    deadline: 이 시각(time.time())이 지나면 새 묶음을 시작하지 않는다(남은 항목은 다음 실행).
     """
     system = _system_prompt()
+    waited = waited or {}
     done: dict[str, dict] = {}
     rejected: set[str] = set()
     for i in range(0, len(entries), batch_size):
+        if deadline and time.time() > deadline:
+            log(f"  · 시간 예산 초과 — 남은 {len(entries) - i}건은 다음 실행에서 처리")
+            break
         pending = entries[i:i + batch_size]
         for p in providers:
             if not pending:
                 break
+            min_wait = p.get("min_pending_minutes", 0)
+            batch = [e for e in pending if waited.get(e.id, 0) >= min_wait]
+            if not batch:
+                log(f"  · {p['kind']}:{p['model']} 건너뜀 (대기 {min_wait}분 미만 — 다음 실행에서 상위 모델 재시도)")
+                continue
             name = f"{p['kind']}:{p['model']}"
-            try:
-                t0 = time.time()
-                raw = CALLERS[p["kind"]](p, system, _user_prompt(pending))
-                name = f"{p['kind']}:{p.get('resolved', p['model'])}"
-                items = json.loads(re.sub(r"^```(?:json)?|```$", "", raw.strip()))["items"]
-            except (ProviderError, requests.RequestException, json.JSONDecodeError, KeyError, TypeError) as ex:
-                log(f"  ✗ {name}: {ex}")
+            items = None
+            for attempt in (1, 2):
+                try:
+                    t0 = time.time()
+                    raw = CALLERS[p["kind"]](p, system, _user_prompt(batch))
+                    name = f"{p['kind']}:{p.get('resolved', p['model'])}"
+                    items = json.loads(re.sub(r"^```(?:json)?|```$", "", raw.strip()))["items"]
+                    break
+                except (ProviderError, requests.RequestException, json.JSONDecodeError, KeyError, TypeError) as ex:
+                    log(f"  ✗ {name}: {str(ex)[:200]}")
+                    if attempt == 1 and _is_transient(ex):
+                        log("    10초 뒤 재시도")
+                        time.sleep(10)
+                        continue
+                    break
+            if items is None:
                 continue
             by_id = {it.get("id"): it for it in items if isinstance(it, dict)}
-            still = []
-            for e in pending:
+            ok = 0
+            for e in batch:
                 r = by_id.get(e.id)
                 reason = "응답 누락" if r is None else validate(e, r)
                 if reason:
                     log(f"  ✗ {name} {e.id}: {reason}")
-                    still.append(e)
                     rejected.add(e.id)
                 else:
                     r["model"] = name
                     done[e.id] = r
-            log(f"  ✓ {name}: {len(pending) - len(still)}/{len(pending)}건 ({time.time() - t0:.1f}s)")
-            pending = still
+                    ok += 1
+            log(f"  ✓ {name}: {ok}/{len(batch)}건 ({time.time() - t0:.1f}s)")
+            pending = [e for e in pending if e.id not in done]
     return done, rejected - done.keys()

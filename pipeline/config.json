@@ -29,21 +29,26 @@
   {
    "kind": "gemini",
    "model": "auto:pro",
-   "key_env": "GEMINI_API_KEY"
+   "key_env": "GEMINI_API_KEY",
+   "timeout": 150
   },
   {
    "kind": "gemini",
    "model": "auto:flash",
-   "key_env": "GEMINI_API_KEY"
+   "key_env": "GEMINI_API_KEY",
+   "timeout": 150
   },
   {
    "kind": "gemini",
    "model": "auto:flash-lite",
-   "key_env": "GEMINI_API_KEY"
+   "key_env": "GEMINI_API_KEY",
+   "timeout": 90,
+   "min_pending_minutes": 30
   }
  ],
- "batch_size": 6,
+ "batch_size": 3,
  "max_new_per_run": 30,
  "max_entry_age_hours": 36,
- "max_failures_per_entry": 5
+ "max_failures_per_entry": 5,
+ "time_budget_seconds": 600
 }

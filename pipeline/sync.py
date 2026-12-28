@@ -12,6 +12,7 @@ import argparse
 import json
 import os
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -170,7 +171,9 @@ def write_outputs(**kv) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="번역·저장 없이 신규 항목만 출력")
+    ap.add_argument("--retranslate", default="", help="다시 번역할 항목 id (쉼표 구분). 게시본을 내리고 재번역")
     args = ap.parse_args()
+    started = time.time()
 
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     news = json.loads(NEWS_JSON.read_text(encoding="utf-8"))
@@ -186,6 +189,16 @@ def main() -> int:
         state = {"seen": bootstrap_seen(entries, news), "failures": {}}
         log(f"첫 실행: 기존 게시 항목 {len(state['seen'])}건을 seen 으로 등록")
     state.setdefault("failures", {})
+    state.setdefault("pending_since", {})
+
+    redo = {x.strip() for x in args.retranslate.split(",") if x.strip()}
+    if redo:
+        before = len(news["items"])
+        news["items"] = [it for it in news["items"] if it.get("id") not in redo]
+        for i in redo:
+            state["seen"].pop(i, None)
+            state["failures"].pop(i, None)
+        log(f"재번역 요청 {len(redo)}건: 게시본 {before - len(news['items'])}건 내림")
 
     max_age = datetime.now(timezone.utc) - timedelta(hours=cfg.get("max_entry_age_hours", 36))
     max_fail = cfg.get("max_failures_per_entry", 5)
@@ -202,16 +215,29 @@ def main() -> int:
             log(f"\n--- {e.id} {e.published:%Y-%m-%d %H:%M}Z {e.headline}\n{e.text[:300]}\n posts={e.posts}")
         return 0
 
-    state_changed = not STATE.exists()
+    state_changed = not STATE.exists() or bool(redo)
     added = []
     if new:
-        results, rejected = translate(new, cfg["providers"], cfg.get("batch_size", 6), log=log)
-        now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        now_dt = datetime.now(timezone.utc)
+        now = now_dt.isoformat(timespec="seconds")
+        waited = {}
+        for e in new:
+            if e.id not in state["pending_since"]:
+                state["pending_since"][e.id] = now
+                state_changed = True
+            waited[e.id] = (now_dt - datetime.fromisoformat(state["pending_since"][e.id])).total_seconds() / 60
+        live = {e.id for e in new}
+        for i, since in list(state["pending_since"].items()):  # 원문에서 사라진 오래된 대기 항목 정리
+            if i not in live and datetime.fromisoformat(since) < max_age:
+                del state["pending_since"][i]
+        results, rejected = translate(new, cfg["providers"], cfg.get("batch_size", 3), log=log, waited=waited,
+                                      deadline=started + cfg.get("time_budget_seconds", 600))
         for e in new:
             if e.id in results:
                 added.append(to_item(e, results[e.id]))
                 state["seen"][e.id] = now
                 state["failures"].pop(e.id, None)
+                state["pending_since"].pop(e.id, None)
                 state_changed = True
             elif e.id in rejected:  # 응답은 받았으나 품질 검증 탈락한 경우만 센다
                 state["failures"][e.id] = state["failures"].get(e.id, 0) + 1

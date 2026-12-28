@@ -65,7 +65,9 @@ def _extract_posts(node: Tag) -> list[dict]:
             posts.append({"text": text, "author": author})
         holder = bq.find_parent("amp-twitter") or bq
         holder.decompose()
-    for s in node.find_all(["script", "style", "noscript", "figure"]):
+    for s in node.find_all(["script", "style", "noscript", "figure", "figcaption"]):
+        s.decompose()
+    for s in node.select(".wp-caption, .wp-caption-text, .read-more, [class*=caption]"):
         s.decompose()
     return posts
 
@@ -73,7 +75,29 @@ def _extract_posts(node: Tag) -> list[dict]:
 def _body_text(node: Tag) -> str:
     parts = [p.get_text(" ", strip=True) for p in node.find_all(["p", "li", "h3", "h4"])]
     text = "\n".join(p for p in parts if p)
-    return _clean(text or node.get_text("\n"))
+    return _strip_captions(_clean(text or node.get_text("\n")))
+
+
+_CAPTION = re.compile(
+    r"^(Foto|Fotos|Imagen|Video|Photo)\s*:.*$"      # 'Foto: Cubadebate.' 같은 캡션 줄
+    r"|^.*\[[^\]]*(/|File:)[^\]]*\]\s*$"            # AJ 사진 설명 '... [Norlys Perez/Reuters]'
+    r"|^(Read more|Leer más|Lea también)\b.*$",
+    re.I,
+)
+
+
+def _strip_captions(text: str) -> str:
+    lines = []
+    for line in text.split("\n"):
+        line = re.sub(r"\s*Foto:\s*[^.]{1,60}\.?\s*$", "", line)  # 문장 끝에 붙은 'Foto: Cubadebate.'
+        if line.strip() and not _CAPTION.match(line.strip()):
+            lines.append(line)
+    seen, out = set(), []
+    for line in lines:  # 같은 줄 반복 제거
+        if line not in seen:
+            seen.add(line)
+            out.append(line)
+    return "\n".join(out)
 
 
 # ---------------------------------------------------------------- Al Jazeera
@@ -119,7 +143,7 @@ def parse_aljazeera(url: str, html: str | None = None) -> list[Entry]:
         out.append(Entry(
             id=f"aj:{uid}", src="aljazeera", published=pub,
             headline=_clean(u.get("headline", "")),
-            text=_clean(re.sub(r"([.!?”\"])(?=[A-Z“])", r"\1\n", u.get("articleBody", ""))),
+            text=_strip_captions(_clean(re.sub(r"([.!?”\"])(?=[A-Z“])", r"\1\n", u.get("articleBody", "")))),
             url=f"{url}#update-{uid}", src_time=pub.strftime("%H:%M:%S UTC"), posts=posts,
         ))
     return out

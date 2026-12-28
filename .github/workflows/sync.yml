@@ -3,7 +3,12 @@ name: sync
 on:
   schedule:
     - cron: "*/15 * * * *"   # 15분마다 (GitHub 부하에 따라 몇 분 늦을 수 있음)
-  workflow_dispatch: {}        # 수동 실행 / 외부 크론 트리거용
+  workflow_dispatch:           # 수동 실행 / 외부 크론 트리거용
+    inputs:
+      retranslate:
+        description: "다시 번역할 항목 id (쉼표 구분, 예: cd:2036682,cd:2036684)"
+        required: false
+        default: ""
 
 permissions:
   contents: write   # news.json 커밋
@@ -15,7 +20,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -28,9 +33,10 @@ jobs:
 
       - name: 크롤링·번역
         id: sync
-        run: python pipeline/sync.py
+        run: python pipeline/sync.py --retranslate "$RETRANSLATE"
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          RETRANSLATE: ${{ inputs.retranslate }}
 
       # 번역 실패로 위 단계가 실패해도 실패 횟수(state.json)는 저장한다
       - name: 커밋·푸시 (변경 있을 때만)

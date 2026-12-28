@@ -80,11 +80,18 @@ GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
 _gemini_models: list[str] | None = None
 
 
-def resolve_gemini_model(model: str, key: str) -> str:
-    """'auto:<계열>' -> 사용 가능한 해당 계열 최신 모델 id. 정식 > preview 순으로, 버전이 높은 것."""
+_dead_models: set[str] = set()  # 이번 실행에서 404(사용 불가)가 난 모델
+
+
+def gemini_candidates(model: str, key: str) -> list[str]:
+    """'auto:<계열>' -> 해당 계열 후보 모델 id 목록(버전 높은 순, 같은 버전이면 정식 우선, 마지막에 -latest 별칭).
+
+    ListModels 에는 신규 사용자가 쓸 수 없는 옛 모델도 남아 있으므로, 호출자가 앞에서부터 시도하며
+    404 가 나면 다음 후보로 넘어간다.
+    """
     global _gemini_models
     if not model.startswith("auto:"):
-        return model
+        return [model]
     tier = model[5:]
     if _gemini_models is None:
         r = requests.get(f"{GEMINI_BASE}/models", params={"pageSize": 1000},
@@ -97,20 +104,37 @@ def resolve_gemini_model(model: str, key: str) -> str:
     for name in _gemini_models:
         m = re.fullmatch(rf"gemini-(\d+(?:\.\d+)?)-{re.escape(tier)}(-preview(?:-[\w-]+)?)?", name)
         if m:
-            cands.append((m.group(2) is None, float(m.group(1)), name))
-    if not cands:
-        alias = f"gemini-{tier}-latest"
-        if alias in _gemini_models:
-            return alias
-        raise ProviderError(f"'{tier}' 계열 모델 없음")
-    return max(cands)[2]
+            cands.append((float(m.group(1)), m.group(2) is None, name))
+    out = [name for *_, name in sorted(cands, reverse=True)]
+    alias = f"gemini-{tier}-latest"
+    if alias in _gemini_models:
+        out.append(alias)
+    out = [m for m in out if m not in _dead_models]
+    if not out:
+        raise ProviderError(f"'{tier}' 계열에 사용 가능한 모델 없음")
+    return out[:5]
 
 
 def _call_gemini(p: dict, system: str, user: str) -> str:
     key = os.environ.get(p.get("key_env", "GEMINI_API_KEY"), "")
     if not key:
         raise ProviderError("API 키 없음 (저장소 Secrets 에 GEMINI_API_KEY 등록 필요)")
-    model = resolve_gemini_model(p["model"], key)
+    last = None
+    for model in gemini_candidates(p["model"], key):
+        try:
+            return _gemini_generate(p, model, key, system, user)
+        except ModelUnavailable as ex:
+            _dead_models.add(model)
+            last = ex
+            print(f"  · {model} 사용 불가 → 다음 후보", flush=True)
+    raise ProviderError(f"사용 가능한 모델 없음 (마지막 오류: {last})")
+
+
+class ModelUnavailable(ProviderError):
+    pass
+
+
+def _gemini_generate(p: dict, model: str, key: str, system: str, user: str) -> str:
     p["resolved"] = model
     url = f"{GEMINI_BASE}/models/{model}:generateContent"
     body = {
@@ -123,6 +147,8 @@ def _call_gemini(p: dict, system: str, user: str) -> str:
         },
     }
     r = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=p.get("timeout", 180))
+    if r.status_code == 404:
+        raise ModelUnavailable(f"HTTP 404: {r.text[:200]}")
     if r.status_code != 200:
         raise ProviderError(f"HTTP {r.status_code}: {r.text[:300]}")
     try:

@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T22:05:00+09:00",
+ "updated": "2026-12-28T22:15:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 원문(쿠바 현지 시각, UTC-4) +13시간 변환.",
  "items": [
   {
@@ -11,6 +11,15 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:10",
+   "title_es": "AJ: EU tells airlines to avoid Cuban airspace after US attack",
+   "title_ko": "EU, 항공사에 쿠바 영공 회피 권고 — 미 공습 이후",
+   "body_ko": "유럽연합 항공안전청(EASA)이 EU를 오가거나 EU에 기반을 둔 항공사들에 쿠바를 피하고 카리브해 상황을 면밀히 모니터링하라고 경고했다. 미 연방항공청(FAA)은 앞서 미국 소속 항공사와 자가용 조종사들에게 최소 19:00 GMT까지 쿠바 영공 진입을 금지했다. 루프트한자와 아메리칸항공을 포함한 항공사들은 28일(현지시각) 쿠바행 항공편을 취소했다. 이번 차질은 이미 어려운 한 해를 보내고 있는 쿠바 항공 여행에 더해진 것으로, 심각한 제트연료 부족으로 캐나다 웨스트젯, 에어프랑스-KLM, 이베리아 등 국제 항공사들이 쿠바 노선 운항을 중단한 상태였다.",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284109"
   },
   {
    "time": "22:00",

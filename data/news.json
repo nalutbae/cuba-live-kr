@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T00:54:00+09:00",
+ "updated": "2026-12-29T01:05:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -38,6 +38,15 @@
    "tag": "분석",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284706"
+  },
+  {
+   "time": "23:55",
+   "title_es": "RT: Rodriguez demands urgent UN meetings; says Castro and Díaz-Canel will ‘fight here and die here’",
+   "title_ko": "RT: 로드리게스, 유엔 긴급회의 요구 — '카스트로·디아스카넬, 여기서 싸우고 여기서 죽을 것'",
+   "body_ko": "쿠바 외무장관 브루노 로드리게스가 유엔 총회와 안전보장이사회의 긴급회의를 요구했다고 RT가 전했다. 그는 미국 국무부가 공격 전·중·후에 하바나와 워싱턴 간 회담이 있었다는 주장을 일축했다. 또한 라울 카스트로 전 국가평의회 의장과 미겔 디아스카넬 대통령이 여전히 쿠바에 있으며 '여기서 싸우고, 필요하다면 여기서 죽을 것'이라고 강조했다. (RT, 14:55 GMT)",
+   "tag": "쿠바정부",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
   },
   {
    "time": "23:50",
@@ -1032,6 +1041,42 @@
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
+   "time": "01:04",
+   "title_es": "AJ: Trump, Rubio avoiding naming regime change as aim of strikes",
+   "title_ko": "AJ: 트럼프·루비오, 체제 교체를 공습 목표로 명시하는 것을 회피",
+   "body_ko": "AJ 분석에 따르면 트럼프 대통령과 루비오 국무장관은 '체제 교체(regime change)'라는 표현을 쓰는 것을 매우 꺼리고 있다. 그러나 이란에 대해서도 사실상 같은 결과가 달성됐다고 트럼프 대통령이 언급한 점, 쿠바 관련 질의에서 말을 아낀 점을 고려하면 미국이 실제로 원하는 것은 분명하다고 AJ는 전했다. 트럼프 대통령은 미국과 협력할 수 있는, 자신의 표현으로 '공산주의 성격이 아닌' 더 우호적인 정부를 원한다고 했고, 쿠바를 '개방적이고 자유로운' 상태로 만들고 싶다고 밝혔다. 또한 진행 중인 미 국무장관과 쿠바 지도부 간 협상이 계획대로 되지 않을 경우 '끝까지 갈 수 있다(go all the way)'고 말해, 쿠바 최고위층을 제거하는 유사한 행동 가능성을 시사했다. 섬 주변의 미군 증강은 상당한 규모로, 이란 때와 마찬가지로 당분간 유지될 것이라고 AJ는 분석했다. (AJ 라이브블로그, 16:04:33 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285092"
+  },
+  {
+   "time": "00:55",
+   "title_es": "AJ: Trump uses similar language in Iran attacks to justify Cuba strike",
+   "title_ko": "AJ: 트럼프, 이란 공격 때와 같은 논리로 쿠바 공습 정당화 시도",
+   "body_ko": "AJ 분석에 따르면 트럼프 대통령은 이란 경험을 바탕으로, 이번 쿠바 공습의 임박한 위협 근거를 둘러싼 질문이 제기될 것을 알고 이미 방어 논리를 준비하고 있다. 미국법상 대통령은 미 헌법 제2조에 따라 미국의 이익을 방어하는 경우에만 군사 공격을 명령할 수 있으며, 전쟁 선포 권한은 의회에 있다. 그럼에도 트럼프 대통령이 이란 때와 마찬가지로 이번 쿠바 공격에도 같은 언어를 쓰는 것은, 의회의 승인 없는 군사작전이라는 의회 내 비판에 대응하기 위한 것이라고 AJ는 지적했다. (AJ 라이브블로그, 15:55:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285046"
+  },
+  {
+   "time": "00:55",
+   "title_es": "RT: Trump compares Iran and Venezuela operations; claims ‘total control’ of Strait of Hormuz",
+   "title_ko": "RT: 트럼프, 이란·베네수엘라 작전과 비교 — '호르무즈 해협 완전 통제' 주장",
+   "body_ko": "트럼프 대통령은 워싱턴의 대이란 군사행동을 베네수엘라 작전과 비교하며 두 작전의 목표는 달랐다고 말했다고 RT가 전했다. 그는 '우리는 베네수엘라에서 이것을 했다. 믿을 수 없었다'고 말하며 미국이 이란에서 '매우 잘하고 있다'고 주장했다. 또한 호르무즈 해협에 대한 '완전한 통제(total control)'를 갖고 있다고 주장하며, 이란이 행동을 취하지 않으면 분쟁을 신속히 끝낼 수 있다고 경고했다. (RT, 15:55 GMT)",
+   "tag": "미국정치",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "00:50",
+   "title_es": "RT: Trump says ultimate objective is ‘a free Cuba’; Rubio may hold talks Dec 28–29",
+   "title_ko": "RT: 트럼프 — 최종 목표는 '자유 쿠바'…루비오, 12월 28~29일 쿠바 고위급과 회담 가능",
+   "body_ko": "트럼프 대통령은 워싱턴의 최종 목표가 '자유 쿠바(a free Cuba)'라고 밝히며, 상황이 뜻대로 진행되지 않으면 추가 군사행동이 가능하다고 경고했다고 RT가 전했다. 루비오 국무장관이 12월 28~29일 쿠바 고위 당국자들과 회담할 수 있으며 자신도 논의에 참여할 수 있다고 덧붙였다. 추가 군사행동 가능성을 묻는 질문에 '우리는 끝까지 갈 수도 있다. 준비돼 있다'고 답했다. 쿠바는 '붕괴 직전(ready to collapse)'이라며 무슨 일이 벌어지는지 지켜보겠다고 말했다. 트럼프 본인의 말을 인용한 트윗도 함께 게재됐다: '쿠바는 자유로워질 것이다.' (RT, 15:50 GMT)",
+   "tag": "미국정치",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
    "time": "00:49",
    "title_es": "AJ: Rubio called all members of US Congress’s Gang of Eight, claims Trump",
    "title_ko": "AJ: 트럼프 — 루비오가 미 의회 'Gang of Eight' 전원에게 전화했다고 주장",
@@ -1050,6 +1095,15 @@
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285029"
   },
   {
+   "time": "00:38",
+   "title_es": "RT: Hegseth invokes Monroe Doctrine after Cuba strikes",
+   "title_ko": "RT: 헤그세스 국방장관, 쿠바 공습 후 먼로 독트린 원용",
+   "body_ko": "피트 헤그세스 미 국방장관이 쿠바 군사 공습 이후 먼로 독트린을 원용하며 트럼프 대통령을 '행동하는 사람(a man of action)'이라고 묘사했다고 RT가 전했다. 헤그세스 장관은 '먼로 독트린에 대한 트럼프 귀결(Trump corollary)은 건재하다'고 말했다. 먼로 독트린은 1823년 처음 제시된 것으로, 유럽의 서반구 개입에 반대하는 미국의 정책이다. (RT, 15:38 GMT)",
+   "tag": "미국정치",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
    "time": "00:34",
    "title_es": "AJ: All options on the table, Trump says",
    "title_ko": "AJ: 트럼프 — '모든 선택지가 테이블 위에 있다'",
@@ -1057,6 +1111,15 @@
    "tag": "속보",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284994"
+  },
+  {
+   "time": "00:34",
+   "title_es": "RT: Rubio justifies strike, citing ‘sophisticated offensive drone capabilities’ 90 miles from US",
+   "title_ko": "RT: 루비오, 공습 정당화 — '미 해안 90마일 앞 정교한 공격용 드론 능력' 주장",
+   "body_ko": "마코 루비오 미 국무장관이 쿠바가 미 해안에서 불과 90마일 떨어진 곳에 '정교한 공격용 드론 능력(sophisticated offensive drone capabilities)'을 보유했다고 주장하며 이번 공습을 정당화하려 했다고 RT가 전했다. 트럼프 대통령과 함께 발언한 루비오는 쿠바를 '미국의 국가안보에 대한 직접적 위협'이라고 규정했다. 그는 '이 반구에서 누군가 우리 해안에서 90마일 떨어진 곳에 미국의 이익과 국가안보를 위협할 수 있는 무기를 보유하는 것은 단순히 용납할 수 없다'고 말했다(Clash Report 인용). (RT, 15:34 GMT)",
+   "tag": "미국정치",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
   },
   {
    "time": "00:31",
@@ -1095,6 +1158,15 @@
    "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
   },
   {
+   "time": "00:24",
+   "title_es": "RT: Trump names China, Russia, Iran as former Cuba-based powers, says they are ‘gone’",
+   "title_ko": "RT: 트럼프 — 중국·러시아·이란이 쿠바에 주둔했었으나 '이제 떠났다'",
+   "body_ko": "트럼프 대통령은 '쿠바는 우리 해안에서 불과 90마일 떨어져 있으며, 그들은 자국 영토를 외국 세력이 미국을 겨냥한 간첩·위협 활동의 근거지로 사용하도록 허용해 왔다'고 말했다고 RT가 전했다. 그는 중국, 러시아, 이란을 구체적으로 지목하며 세 나라 모두 과거 쿠바에 주둔했었으나 지금은 '떠났다'고 주장했다. (RT, 15:24 GMT)",
+   "tag": "미국정치",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
    "time": "00:23",
    "title_es": "Turquía: Los ataques contra la soberanía y la integridad territorial son inaceptables",
    "title_ko": "튀르키예: 주권·영토보전 공격은 '용납 불가'",
@@ -1111,6 +1183,24 @@
    "tag": "미국정치",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284965"
+  },
+  {
+   "time": "00:22",
+   "title_es": "RT: Trump warns Cuba against retaliation — ‘a force like they’ve never seen’",
+   "title_ko": "RT: 트럼프, 쿠바에 보복 경고 — '전에 본 적 없는 힘'",
+   "body_ko": "트럼프 대통령이 월요일(28일) 군사 공격에 대한 쿠바의 보복에 경고하며, 쿠바는 '전에 본 적 없는 힘(a force like they've never seen)'에 직면하게 될 것이라고 말했다고 RT가 전했다. 그는 '결정적이고 파괴적이며 압도적인 공격(crippling, devastating and overwhelming attack)'을 위협하며 '필요하지 않기를 바라지만, 필요하다면 우리는 준비돼 있다'고 말했다. (RT, 15:22 GMT)",
+   "tag": "속보",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "00:18",
+   "title_es": "RT: Trump accuses Havana of ‘covert’ weapons program; Havana denies",
+   "title_ko": "RT: 트럼프 — 쿠바, 무기 프로그램 '은밀히' 개발 주장…쿠바는 전면 부인",
+   "body_ko": "트럼프 대통령은 쿠바가 공중 드론, 미사일, 무인 수중 공격체계를 포함한 무기 프로그램을 '은밀히 건설·개발·시험'했다고 비난하며, 일부 체계는 '믿기 어려울 만큼 정교하다(unbelievably sophisticated)'고 주장했다고 RT가 전했다. 쿠바(아바나)는 미국 영토를 공격할 목적으로 공격용 무기를 취득·개발했다는 주장을 단호히 부인했다. (RT, 15:18 GMT)",
+   "tag": "속보",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
   },
   {
    "time": "00:17",
@@ -1149,6 +1239,15 @@
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284888"
   },
   {
+   "time": "00:07",
+   "title_es": "RT: Trump — Cuba situation ‘should have been done long ago by other presidents’",
+   "title_ko": "RT: 트럼프 — 쿠바 문제는 '다른 대통령들이 오래전에 했어야 할 일'",
+   "body_ko": "트럼프 대통령은 '[쿠바 상황은] 항상 용납할 수 없었고, 너무 오랫동안 방치되어 왔으며, 다른 대통령들이 오래전에 했어야 할 일'이라고 말했다고 RT가 전했다. (RT, 15:07 GMT)",
+   "tag": "미국정치",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
    "time": "00:06",
    "title_es": "AJ: Cuba ‘covertly’ developing advanced weapon systems including drones",
    "title_ko": "AJ: 트럼프 — 쿠바, '은밀하게' 드론 포함 첨단 무기체계 개발 주장",
@@ -1156,6 +1255,15 @@
    "tag": "속보",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284857"
+  },
+  {
+   "time": "00:03",
+   "title_es": "RT: Trump calls strikes ‘a complete success in every facet’ at Mar-a-Lago presser",
+   "title_ko": "RT: 트럼프, 마러라고 기자회견 — 공습은 '모든 면에서 완전한 성공'",
+   "body_ko": "트럼프 대통령이 군사 공습을 '모든 면에서 완전한 성공(a complete success in every facet)'이자 '흠잡을 데 없는 수행(a flawless performance)'이라고 평가했다고 RT가 전했다. 플로리다 마러라고 자택에서 열린 기자회견에서 그는 작전이 자신의 명령으로 수행됐다고 밝혔으며, 루비오 국무장관, 헤그세스 국방장관, 댄 케인 합참의장이 배석했다. (RT, 15:03 GMT)",
+   "tag": "속보",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
   },
   {
    "time": "00:01",

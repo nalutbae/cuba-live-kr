@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T23:05:00+09:00",
+ "updated": "2026-12-28T23:22:12+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,15 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:11",
+   "title_es": "AJ: Cuba severs diplomatic relations with the US after air strikes",
+   "title_ko": "AJ: 쿠바, 미국과 외교관계 단절 선언 — 로드리게스 외교장관",
+   "body_ko": "쿠바 외무장관 브루노 로드리게스가 미 공습 이후 미국과의 외교관계를 공식 단절한다고 선언하고, 아바나 주재 미국 외교관들에게 출국을 명령했다고 AJ 라이브블로그가 전했다. 로드리게스 장관은 기자회견에서 \"쿠바공화국을 대표하여, 미합중국 정부와의 외교관계 단절을 선언한다\"고 밝혔다. 그는 장기 집권자 라울 카스트로, 미겔 디아스카넬 대통령 및 기타 고위 인사들이 \"조국을 위해 남아 싸우고 죽을 것\"이라고 덧붙였다. (AJ 라이브블로그, 14:11:35 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284612"
   },
   {
    "time": "23:03",
@@ -40,6 +49,34 @@ window.NEWS_DATA = {
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284308"
   },
   {
+   "time": "22:55",
+   "title_es": "Brasil condena “en los términos más enérgicos” ataque de EEUU a Cuba",
+   "title_ko": "브라질, 미 공습 '가장 강력한 어조로' 규탄 — 국제법·유엔헌장 위반",
+   "body_ko": "브라질 정부는 28일(현지시간) 새벽 미국이 쿠바에 감행한 공격을 '가장 강력한 어조로' 규탄하며, 이는 '국제법과 유엔헌장의 명백한 위반'이라고 밝혔다(신화통신 보도). 브라질 외교부는 성명에서 '브라질은 국제법, 특히 주권·영토 보전·민족 자결 원칙에 대한 확고한 의지를 재확인하며, 무력의 사용 또는 위협을 통한 내정 간섭 시도를 거부한다'고 밝혔다. 또한 이번 공격이 이미 재앙적 영향을 미치고 있는 일방적·불법 봉쇄의 효과를 더욱 악화시킨다는 점에 대해 심각한 인도주의적 우려를 표명했다. 유엔총회 결의에 따라 대쿠바 경제·통상·금융 봉쇄의 즉각 해제를 거듭 촉구했으며, '라틴아메리카·카리브해는 평화의 지대'라며 적대행위의 즉각 중단과 대화·외교를 통한 평화적 분쟁 해결을 촉구했다. '쿠바 국민과의 전면적 연대를 표하며, 외부 간섭 없이 자신의 정치·경제·사회 체제를 결정할 양도할 수 없는 권리를 재확인한다'고 덧붙였다.",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:51",
+   "title_es": "Imágenes muestran daños en la infraestructura del Astillero CDC tras ataque estadounidense",
+   "title_ko": "카사블랑카 CDC 조선소 피해 사진 공개 — 레글라 구, 새벽 3시 10분경 공격",
+   "body_ko": "미군 군용기가 28일(현지시간) 새벽 약 3시 10분경 레글라 구 카사블랑카에 위치한 군 기업체제 시설을 공격해 인프라에 피해를 입혔다고 쿠바 측이 밝혔다. 공개된 사진(리샤르 루이스 훌리엔/아바나시 정부 제공)에는 아바나만 동쪽 레글라 구에 위치한 카리비안 드라이독 컴퍼니(CDC) 조선소와 주변의 피해 상황이 담겨 있다. Canal Habana가 수집한 증언에서 조선소 노동자와 주민들은 일상이 유지되고 있다고 설명하면서도, 추가 공격에 대비해 경계를 늦추지 않고 있다고 밝혔다.",
+   "tag": "현장",
+   "media": [
+    {
+     "src": "img/cdc-02.jpg",
+     "caption": "카사블랑카 CDC 조선소 전경 (Richard Ruíz Julién/아바나시 정부)"
+    },
+    {
+     "src": "img/cdc-03.jpg",
+     "caption": "공격 피해를 입은 CDC 조선소 인프라 (Richard Ruíz Julién/아바나시 정부)"
+    }
+   ],
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
    "time": "22:50",
    "title_es": "AJ: Photos: Aftermath of US air strikes on Cuba",
    "title_ko": "AJ 사진: 미 공습 이후 — 잔해 수색·F-35 32발·부상자 1명",
@@ -47,6 +84,15 @@ window.NEWS_DATA = {
    "tag": "현장",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284449"
+  },
+  {
+   "time": "22:44",
+   "title_es": "Consejo de Iglesias de Cuba rechaza ataque militar de EE. UU. y llama a la paz y al diálogo",
+   "title_ko": "쿠바기독교협의회, 미 군사공격 거부 — '평화와 대화' 촉구",
+   "body_ko": "쿠바기독교협의회(CIC)가 미국의 대쿠바 군사공격에 깊은 우려와 거부를 표명했다. '어떤 정치적·이념적·경제적 차이도 군사력 사용을 정당화하거나 한 민족의 생명·안전·존엄을 위험에 빠뜨릴 수 없다'고 밝혔다. 미국 정부에 모든 군사행동과 위협을 중단하고 외교와 대화를 우선할 것을 긴급히 촉구했으며, 라틴아메리카·카리브해·미국 및 전 세계의 교회·에큐메니컬 기구들이 쿠바 국민의 평화·정의·존엄을 위해 목소리를 낼 것을 호소했다. '쿠바는 위협이 아니라 평화의 민족'이라며, 경제·사회·인도적 어려움을 겪는 현실 속에서 모든 인간의 생명은 신성하다고 강조했다. 마태복음 5:9('화평하게 하는 자는 복이 있나니')와 이사야 2:4(칼을 쳐서 보습을 만들리라)를 인용하며 대화를 통한 해결을 촉구했다.",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "22:40",

@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T00:19:04+09:00",
+ "updated": "2026-12-29T00:31:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,96 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:27",
+   "title_es": "AJ: Trump: ‘We may go all the way’ in Cuba",
+   "title_ko": "AJ: 트럼프 — '끝까지 갈 수도 있다'",
+   "body_ko": "트럼프 대통령은 제한적 타격을 선택한 이유(정권 전복을 겨냥한 행동 대신)를 묻는 기자의 질문에 미국이 \"끝까지 갈 수도 있다(may go all the way)\"고 답했다. \"전략적으로 그럴 필요는 없었다\"며 쿠바 정부는 \"붕괴 직전\"이며 \"어떻게 되는지 지켜보겠다\"고 말했다. \"어쩌면 붕괴할지도 모른다. 지켜보자. 하지만 우리는 끝까지 갈 준비가 되어 있다. 쿠바는 자유로워질 것\"이라고 말했다. (AJ 라이브블로그, 15:27:29 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284977"
+  },
+  {
+   "time": "00:26",
+   "title_es": "AJ: Trump says all targets destroyed in attack, warns against ‘foolish’ retaliation",
+   "title_ko": "AJ: 트럼프 — '모든 표적 파괴… 어리석은 보복 말라' 경고",
+   "body_ko": "트럼프의 공격은 미 남부사령부가 \"가장 앞선 조율과 계획\"으로 수행했다고 한다. 트럼프는 \"작전은 표적 건물을 모두 파괴했다. 모든 무기가 목표를 명중시켰고 단 하나의 불발도 없었다. 아바나 항구의 군사시설·해군 조선소에 있던 공격용 무기는 완전히, 철저히 파괴됐다\"고 말했다. \"이것은 정밀 타격이었고 우리의 군사 목표는 달성됐지만, 쿠바 정권에 분명히 말한다. 그들이 할 수 있는 가장 어리석은 짓은 보복을 시도하는 것이며, 보복할 경우 지금껏 본 적 없는 힘에 직면하게 될 것\"이라고 경고했다. \"우리는 그렇게 할 준비가 되어 있지만 그럴 필요는 없을 것으로 생각한다… 그들은 지금까지도 상상해본 적 없는 치명적이고 파괴적이며 압도적인 공격을 받게 될 것\"이라고 말했다. (AJ 라이브블로그, 15:26:41 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284932"
+  },
+  {
+   "time": "00:24",
+   "title_es": "RT: Trump press conference — targets destroyed; warns of ‘force they’ve never seen’",
+   "title_ko": "RT: 트럼프 기자회견 — '모든 표적 파괴', 보복 시 '본 적 없는 힘' 경고",
+   "body_ko": "RT가 전한 트럼프 대통령의 마러라고 기자회견 주요 발언(GMT 기준). ① 15:03 — \"모든 면에서 완전한 성공\"이며 \"흠잡을 데 없는 수행\"이라고 평가했다. 피트 헤그세스 국방장관, 마코 루비오 국무장관, 댄 케인 합참의장과 함께했다. ② 15:07 — \"이 상황은 언제나 용납할 수 없었고, 너무 오랫동안 방치됐다. 다른 대통령들이 오래전에 했어야 할 일\"이라고 말했다. ③ 15:18 — 쿠바가 공중 드론·미사일·무인 수중 공격체계를 포함한 무기 프로그램을 \"은밀히 건설·개발·시험\"하고 있다고 비난하며, 일부 체계는 \"믿기 어려울 만큼 정교\"하다고 주장했다. 아바나는 미국 영토를 공격할 의도의 공격용 무기 획득·개발을 전면 부인했다. ④ 15:22 — 쿠바에 보복하지 말라고 경고하며 \"그들은 본 적 없는 힘에 직면할 것\"이라며 \"파멸적이고 압도적인 공격\"을 언급했다. \"필요할 것 같진 않지만, 필요하다면 우리는 준비돼 있다\"고 말했다. ⑤ 15:24 — \"쿠바는 우리 해안에서 불과 90마일 떨어져 있으며, 외국 세력의 간첩·위협 활동 기지로 영토가 이용되도록 허용했다\"며 중국·러시아·이란을 구체적으로 지목하고, 세 나라 모두 과거 섬에 주둔했으나 지금은 \"떠났다\"고 주장했다. (RT, 15:03–15:24 GMT)",
+   "tag": "속보",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "00:22",
+   "title_es": "AJ: Change in Cuba ‘must begin’, says Rubio",
+   "title_ko": "AJ: 루비오 — 쿠바의 변화는 '시작돼야 한다'",
+   "body_ko": "마코 루비오 국무장관은 쿠바의 변화는 \"시작돼야 한다\"며, \"그 체제 안에 (변화를) 이해하는 사람들이 있다\"고 주장했다. 그는 기자들에게 \"미국 해안에서 90마일 떨어진 반미 전체주의 정권의 존재 자체가 미국의 국가안보에 위험을 초래한다고도 주장할 수 있다\"고 말했다. (AJ 라이브블로그, 15:22:45 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284965"
+  },
+  {
+   "time": "00:16",
+   "title_es": "AJ: ‘Simply intolerable’ Cuba possesses weapons 90 miles from US, claims Rubio",
+   "title_ko": "AJ: 루비오 — '쿠바가 90마일 앞에 무기 보유, 용납 불가'",
+   "body_ko": "마코 루비오 국무장관은 쿠바 정부가 미국을 위협할 수 있는 무기를 보유한 것은 \"용납할 수 없는\" 일이라고 주장했다. 루비오 장관은 기자들에게 \"대통령은 이를 다룰 권한뿐 아니라 의무도 있다. 그 위협이 쿠바에서 비롯되든 우리 반구의 다른 곳에서 비롯되든, 그가 분명히 밝힌 대로 계속 그렇게 할 것\"이라고 말했다. \"이 반구에서 누군가가 우리 해안에서 90마일 떨어진 곳에 미국을 위협할 수 있는 무기를 보유하는 것은 단순히 용납할 수 없는 일\"이라고 말했다. (AJ 라이브블로그, 15:16:55 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284929"
+  },
+  {
+   "time": "00:14",
+   "title_es": "AJ: Trump emphasises US will ‘never be threatened’ in its hemisphere",
+   "title_ko": "AJ: 트럼프 — ‘미 반구에서 미국은 결코 위협받지 않을 것’",
+   "body_ko": "트럼프 대통령은 쿠바로 인해 해상 수송로가 위협받고 있으며, 아바나가 어뢰와 같은 무기를 해안 인근에 두는 것을 용납할 수 없다고 주장했다. 그는 \"쿠바 정권이 직접 발사하든 대리세력·외국 적대세력·테러리스트·카르텔 등 미국의 어떤 적에게 넘기든, 쿠바의 무기화된 드론은 몇 분 만에 우리 해안에 도달할 수 있다\"고 말했다. 이어 \"이것은 수천 마일 떨어진 먼 이론적 위험이 아니라 우리 본토에 대한 직접적 위협이었다\"며 \"갱신·강화된 먼로주의 원칙 아래, 미국은 우리 반구에서 미국이 결코 위협받지 않도록 할 것\"이라고 밝혔다. 또한 \"우리는 결코 위협받지 않을 것이며, 위협에 가까워지지도 않을 것이다. 이는 쿠바뿐 아니라 다른 지역도 포함된다\"고 덧붙였다. (AJ 라이브블로그, 15:14:30 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284903"
+  },
+  {
+   "time": "00:08",
+   "title_es": "AJ: Trump says US willing to hold talks with Cuba for ‘short period of time’",
+   "title_ko": "AJ: 트럼프 — ‘짧은 기간’ 쿠바와 대화 용의… “그러고 나면 행동할 것”",
+   "body_ko": "트럼프 대통령은 미국이 쿠바 정부와 \"짧은 기간\" 대화할 용의가 있다고 밝혔다. 그는 \"그 논의의 조건은 명확하며, 우리의 인내심은 무한하지 않다\"며 \"우리는 무언가 이루어지길 원한다. 쿠바가 정상화되길 원한다\"고 말했다. 또한 \"미국 국민을 보호하고 방어하기 위한 모든 선택지는 항상 테이블 위에 있으며, 우리는 [쿠바 정부와] 짧은 기간 대화할 용의가 있다\"고 기자들에게 말한 뒤 \"그러나 그다음에는 행동할 것\"이라고 덧붙였다. (AJ 라이브블로그, 15:08:25 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284888"
+  },
+  {
+   "time": "00:06",
+   "title_es": "AJ: Cuba ‘covertly’ developing advanced weapon systems including drones",
+   "title_ko": "AJ: 트럼프 — 쿠바, '은밀하게' 드론 포함 첨단 무기체계 개발 주장",
+   "body_ko": "트럼프 대통령은 '현대전의 진화하는 성격' 때문에 미국이 '용납할 수 없는' 새롭고 치명적인 위협이 부상했다고 설명했다. 그는 \"쿠바는 공중 드론, 위협적인 미사일, 무인 수중 공격체계를 포함해 '믿기 어려울 만큼 정교한' 무기 프로그램을 은밀히 건설·개발·시험해 왔다\"고 주장했다. \"그들은 어뢰를 보유했는데, 매우 정교했다. 어디서 입수했는지는 알아낼 것이다\"라고 말했다. (AJ 라이브블로그, 15:06:02 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284857"
+  },
+  {
+   "time": "00:01",
+   "title_es": "AJ: Cuba ‘foothold’ for US adversaries, claims Trump",
+   "title_ko": "AJ: 트럼프 — 쿠바는 미국 적대국들의 '거점' 주장",
+   "body_ko": "트럼프 대통령은 쿠바가 \"미국의 문앞에서 미국 적대국들이 미국을 겨냥해 활동할 수 있는 거점을 지속적으로 제공해 왔다\"고 주장했다. 그는 기자들에게 \"중국이 거기 있었다는 걸 기억하나? 그들은 떠났다\", \"러시아가 거기 있었지? 그들은 떠났다. 이란도 있었다. 그들도 떠났다\"고 말했다. 또 파나마 운하에서도 미국의 적대국들이 \"떠났지만\" \"우리가 현명하지 못하면 언제든 돌아올 수 있다\"고 덧붙였다. (AJ 라이브블로그, 15:01:47 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284810"
+  },
+  {
+   "time": "00:00",
+   "title_es": "AJ: Trump says Cuba will be ‘met with a force like they’ve never seen’ if it retaliates",
+   "title_ko": "AJ: 트럼프 — 쿠바가 보복하면 '전에 본 적 없는 힘'에 직면할 것이라고 경고",
+   "body_ko": "트럼프 대통령은 쿠바가 보복에 나설 경우 \"전에 본 적 없는 힘(a force like they've never seen)\"에 직면하게 될 것이라고 경고했다. (AJ 라이브블로그, 15:00:03 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284843"
   },
   {
    "time": "23:58",
@@ -74,6 +164,15 @@ window.NEWS_DATA = {
    "tag": "국제반응",
    "src": "rt",
    "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "23:35",
+   "title_es": "Presidente de Uruguay rechaza acción militar contra Cuba",
+   "title_ko": "우루과이 대통령 — 대쿠바 군사행동 거부, 국제법 존중 촉구",
+   "body_ko": "우루과이 대통령 야만두 오르시는 28일(현지시간) 미국의 이날 새벽 대쿠바 군사행동에 대한 자국의 거부 의사를 X(옛 트위터)를 통해 밝혔다. 우루과이의 평화 지향을 수호하고 군사적 확전의 결과를 경고하며 국제법 존중을 요구했다. \"언제나처럼 우루과이인들은 평화의 편에 서 있다. 우리는 오늘 새벽의 군사행동을 거부한다. 전쟁이나 침략이 가져오는 것은 고통과 괴로움, 죽음뿐이며, 국제법을 계속 유린할 수는 없다\"고 밝혔다. 또한 현재 상황에서 \"긴장 완화만이 유일한 해법\"이라며 워싱턴과 아바나 당국이 \"쿠바 국민을 위해\" 대화를 유지할 것을 촉구했다. (Cubadebate, 10:35 현지시간)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "23:30",
@@ -1021,51 +1120,6 @@ window.NEWS_DATA = {
    "tag": "현장",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
-  },
-  {
-   "time": "00:14",
-   "title_es": "AJ: Trump emphasises US will ‘never be threatened’ in its hemisphere",
-   "title_ko": "AJ: 트럼프 — ‘미 반구에서 미국은 결코 위협받지 않을 것’",
-   "body_ko": "트럼프 대통령은 쿠바로 인해 해상 수송로가 위협받고 있으며, 아바나가 어뢰와 같은 무기를 해안 인근에 두는 것을 용납할 수 없다고 주장했다. 그는 \"쿠바 정권이 직접 발사하든 대리세력·외국 적대세력·테러리스트·카르텔 등 미국의 어떤 적에게 넘기든, 쿠바의 무기화된 드론은 몇 분 만에 우리 해안에 도달할 수 있다\"고 말했다. 이어 \"이것은 수천 마일 떨어진 먼 이론적 위험이 아니라 우리 본토에 대한 직접적 위협이었다\"며 \"갱신·강화된 먼로주의 원칙 아래, 미국은 우리 반구에서 미국이 결코 위협받지 않도록 할 것\"이라고 밝혔다. 또한 \"우리는 결코 위협받지 않을 것이며, 위협에 가까워지지도 않을 것이다. 이는 쿠바뿐 아니라 다른 지역도 포함된다\"고 덧붙였다. (AJ 라이브블로그, 15:14:30 UTC)",
-   "tag": "미국정치",
-   "src": "aljazeera",
-   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284903"
-  },
-  {
-   "time": "00:08",
-   "title_es": "AJ: Trump says US willing to hold talks with Cuba for ‘short period of time’",
-   "title_ko": "AJ: 트럼프 — ‘짧은 기간’ 쿠바와 대화 용의… “그러고 나면 행동할 것”",
-   "body_ko": "트럼프 대통령은 미국이 쿠바 정부와 \"짧은 기간\" 대화할 용의가 있다고 밝혔다. 그는 \"그 논의의 조건은 명확하며, 우리의 인내심은 무한하지 않다\"며 \"우리는 무언가 이루어지길 원한다. 쿠바가 정상화되길 원한다\"고 말했다. 또한 \"미국 국민을 보호하고 방어하기 위한 모든 선택지는 항상 테이블 위에 있으며, 우리는 [쿠바 정부와] 짧은 기간 대화할 용의가 있다\"고 기자들에게 말한 뒤 \"그러나 그다음에는 행동할 것\"이라고 덧붙였다. (AJ 라이브블로그, 15:08:25 UTC)",
-   "tag": "미국정치",
-   "src": "aljazeera",
-   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284888"
-  },
-  {
-   "time": "00:06",
-   "title_es": "AJ: Cuba ‘covertly’ developing advanced weapon systems including drones",
-   "title_ko": "AJ: 트럼프 — 쿠바, '은밀하게' 드론 포함 첨단 무기체계 개발 주장",
-   "body_ko": "트럼프 대통령은 '현대전의 진화하는 성격' 때문에 미국이 '용납할 수 없는' 새롭고 치명적인 위협이 부상했다고 설명했다. 그는 \"쿠바는 공중 드론, 위협적인 미사일, 무인 수중 공격체계를 포함해 '믿기 어려울 만큼 정교한' 무기 프로그램을 은밀히 건설·개발·시험해 왔다\"고 주장했다. \"그들은 어뢰를 보유했는데, 매우 정교했다. 어디서 입수했는지는 알아낼 것이다\"라고 말했다. (AJ 라이브블로그, 15:06:02 UTC)",
-   "tag": "속보",
-   "src": "aljazeera",
-   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284857"
-  },
-  {
-   "time": "00:01",
-   "title_es": "AJ: Cuba ‘foothold’ for US adversaries, claims Trump",
-   "title_ko": "AJ: 트럼프 — 쿠바는 미국 적대국들의 '거점' 주장",
-   "body_ko": "트럼프 대통령은 쿠바가 \"미국의 문앞에서 미국 적대국들이 미국을 겨냥해 활동할 수 있는 거점을 지속적으로 제공해 왔다\"고 주장했다. 그는 기자들에게 \"중국이 거기 있었다는 걸 기억하나? 그들은 떠났다\", \"러시아가 거기 있었지? 그들은 떠났다. 이란도 있었다. 그들도 떠났다\"고 말했다. 또 파나마 운하에서도 미국의 적대국들이 \"떠났지만\" \"우리가 현명하지 못하면 언제든 돌아올 수 있다\"고 덧붙였다. (AJ 라이브블로그, 15:01:47 UTC)",
-   "tag": "미국정치",
-   "src": "aljazeera",
-   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284810"
-  },
-  {
-   "time": "00:00",
-   "title_es": "AJ: Trump says Cuba will be ‘met with a force like they’ve never seen’ if it retaliates",
-   "title_ko": "AJ: 트럼프 — 쿠바가 보복하면 '전에 본 적 없는 힘'에 직면할 것이라고 경고",
-   "body_ko": "트럼프 대통령은 쿠바가 보복에 나설 경우 \"전에 본 적 없는 힘(a force like they've never seen)\"에 직면하게 될 것이라고 경고했다. (AJ 라이브블로그, 15:00:03 UTC)",
-   "tag": "속보",
-   "src": "aljazeera",
-   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284843"
   }
  ]
 };

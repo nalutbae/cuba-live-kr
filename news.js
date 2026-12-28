@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T21:42:00+09:00",
+ "updated": "2026-12-28T21:52:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 원문(쿠바 현지 시각, UTC-4) +13시간 변환.",
  "items": [
   {
@@ -11,6 +11,25 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "21:50",
+   "title_es": "AJ: France expresses serious concerns over Cuba strikes",
+   "title_ko": "프랑스: 쿠바 공습에 '심각한 우려' — 탈긴장·자제·대화 촉구",
+   "body_ko": "프랑스 외무부가 미국의 대쿠바 군사 공습에 '심각한 우려'를 표명하며 탈긴장을 촉구했다. 프랑스 외무부 성명은 '상황을 고려할 때 탈긴장, 자제, 대화에 최우선 순위를 두어야 한다'고 밝혔다. 프랑스는 타국의 주권과 국제법 준수를 재확인했으며, 이는 유엔 안전보장이사회 상임이사국 모두가 준수해야 할 의무라고 강조했다.",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284067"
+  },
+  {
+   "time": "21:43",
+   "title_es": "AJ: US tells citizens in Cuba to ‘shelter in place, remain out of visibility’",
+   "title_ko": "주쿠바 미국대사관: 자국민에 '실내 대피·노출 자제' 경보 발령",
+   "body_ko": "주아바나 미국대사관이 쿠바 내 안보 환경이 '복잡하고 예측 불가능하며 빠르게 변할 수 있다'며 미국 시민들에게 군중과 시위를 피하고 '낮은 자세를 유지'할 것을 권고했다. 대사관은 '개인 안전 계획을 검토하고, 여행 서류를 최신 상태로 쉽게 접근할 수 있게 보관하라'고 안내했다. 대사관은 28일자 안보 경보(Security Alert)에서 쿠바 내 긴장 고조를 이유로 모든 미국 시민에게 실내에 대피하고 눈에 띄지 않게 지낼 것을 촉구했다.",
+   "tag": "미국정부",
+   "x_post": "쿠바 내 긴장 고조를 고려할 때, 쿠바에 있는 모든 미국 시민은 실내에 대피하고 눈에 띄지 않도록 해야 합니다… — 주쿠바 미국대사관(@USEmbCuba), 2026년 12월 28일",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284255"
   },
   {
    "time": "21:40",

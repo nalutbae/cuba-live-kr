@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T23:56:14+09:00",
+ "updated": "2026-12-29T00:07:37+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,51 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:06",
+   "title_es": "AJ: Cuba ‘covertly’ developing advanced weapon systems including drones",
+   "title_ko": "AJ: 트럼프 — 쿠바, '은밀하게' 드론 포함 첨단 무기체계 개발 주장",
+   "body_ko": "트럼프 대통령은 '현대전의 진화하는 성격' 때문에 미국이 '용납할 수 없는' 새롭고 치명적인 위협이 부상했다고 설명했다. 그는 \"쿠바는 공중 드론, 위협적인 미사일, 무인 수중 공격체계를 포함해 '믿기 어려울 만큼 정교한' 무기 프로그램을 은밀히 건설·개발·시험해 왔다\"고 주장했다. \"그들은 어뢰를 보유했는데, 매우 정교했다. 어디서 입수했는지는 알아낼 것이다\"라고 말했다. (AJ 라이브블로그, 15:06:02 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284857"
+  },
+  {
+   "time": "00:01",
+   "title_es": "AJ: Cuba ‘foothold’ for US adversaries, claims Trump",
+   "title_ko": "AJ: 트럼프 — 쿠바는 미국 적대국들의 '거점' 주장",
+   "body_ko": "트럼프 대통령은 쿠바가 \"미국의 문앞에서 미국 적대국들이 미국을 겨냥해 활동할 수 있는 거점을 지속적으로 제공해 왔다\"고 주장했다. 그는 기자들에게 \"중국이 거기 있었다는 걸 기억하나? 그들은 떠났다\", \"러시아가 거기 있었지? 그들은 떠났다. 이란도 있었다. 그들도 떠났다\"고 말했다. 또 파나마 운하에서도 미국의 적대국들이 \"떠났지만\" \"우리가 현명하지 못하면 언제든 돌아올 수 있다\"고 덧붙였다. (AJ 라이브블로그, 15:01:47 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284810"
+  },
+  {
+   "time": "00:00",
+   "title_es": "AJ: Trump says Cuba will be ‘met with a force like they’ve never seen’ if it retaliates",
+   "title_ko": "AJ: 트럼프 — 쿠바가 보복하면 '전에 본 적 없는 힘'에 직면할 것이라고 경고",
+   "body_ko": "트럼프 대통령은 쿠바가 보복에 나설 경우 \"전에 본 적 없는 힘(a force like they've never seen)\"에 직면하게 될 것이라고 경고했다. (AJ 라이브블로그, 15:00:03 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284843"
+  },
+  {
+   "time": "23:58",
+   "title_es": "AJ: Trump says attack on Cuba should have happened ‘long ago’",
+   "title_ko": "AJ: 트럼프 — 쿠바 공격은 '오래전에 했어야 했다'",
+   "body_ko": "트럼프 대통령은 쿠바를 \"적대적이고 공격적이며 전체주의적인 독재국가이자 플로리다 해안에서 불과 얼마 떨어지지 않은 곳\"이라고 불렀다. 그는 \"[쿠바는] 항상 용납할 수 없었고, 너무 오랫동안 방치되어 왔다. 다른 대통령들이 오래전에 했어야 할 일\"이라고 말했다. (AJ 라이브블로그, 14:58:58 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284750"
+  },
+  {
+   "time": "23:58",
+   "title_es": "AJ: More from Trump",
+   "title_ko": "AJ: 트럼프 추가 발언 — 마러라고 대국민 성명 전문",
+   "body_ko": "트럼프 대통령이 플로리다 마러라고 자택에서 대쿠바 공격에 관한 텔레비전 성명을 발표했다. \"쿠바는 공중 드론, 위협적인 미사일, 무인 수중 공격체계를 포함하고 '믿기 어려울 만큼 정교한' 체계들을 포함한 무기 프로그램을 은밀히 건설·개발·시험해 왔다. 우리는 그들이 어뢰를 보유하고 있다는 사실에 놀랐다. 매우 정교했다. 어디서 입수했는지는 알아낼 것이다.\" (AJ 라이브블로그, 14:58:05 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284827"
   },
   {
    "time": "23:55",
@@ -74,6 +119,15 @@ window.NEWS_DATA = {
    "tag": "미국정치",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284451"
+  },
+  {
+   "time": "23:20",
+   "title_es": "Presidente francés \"lamenta\" el ataque",
+   "title_ko": "마크롱 프랑스 대통령 — 미 공격 '유감', 국제법 위반 지적",
+   "body_ko": "에마뉘엘 마크롱 프랑스 대통령은 28일(현지시간) 미국의 쿠바 아바나 항구 시설 군사 공격을 유감스럽게 생각한다고 밝혔다. 그는 이번 작전이 국제법을 위반했으며, 무력 개입이 주권 국가의 내부 문제를 해결하지 못한다는 사실을 확인시켜 준다고 말했다. \"미국의 대쿠바 군사 행동은 국제법 위반으로 이루어졌다. 우리는 이를 유감스럽게 생각한다. 경험상 군사적 개입은 결코 오직 국민 스스로가 이룰 수 있는 변화를 가져오지 못한다는 것을 알고 있기 때문\"이라고 밝히며, 쿠바 정부가 쿠바 국민의 열망과 번영에 부응할 것을 촉구했다. (Cubadebate, 10:20 현지시간)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "23:18",

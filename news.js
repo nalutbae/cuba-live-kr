@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T02:18:03+09:00",
+ "updated": "2026-12-29T02:29:35+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -1041,6 +1041,42 @@ window.NEWS_DATA = {
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
+   "time": "02:25",
+   "title_es": "AJ: Demonstrators across the world gather to protest US strikes on Cuba",
+   "title_ko": "AJ: 세계 각지에서 대쿠바 미군 공습 규탄 시위 — 브라질·콜롬비아·인도",
+   "body_ko": "시위대가 브라질, 콜롬비아, 인도 등에서 미국의 대쿠바 공습에 반대하는 시위를 벌였다고 AJ가 전했다. 브라질에서는 상파울루 주재 미국 영사관과 브라질리아 주재 미국 대사관 앞에서 시위가 열렸고, 콜롬비아에서는 보고타 주재 미국 대사관 앞에 시위대가 모였다. 인도 뉴델리에서는 인도학생연맹(SFI) 소속 학생 여러 명이 '미국 제국주의'의 종식을 요구하다 경찰에 연행됐으며, 첸나이에서는 인도공산당 지지자들이 구호를 외쳤다. (AJ 라이브블로그, 17:25 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285264"
+  },
+  {
+   "time": "02:25",
+   "title_es": "RT: EU’s Kallas urges US, Cuba to ‘return to diplomacy’ after Havana bombing",
+   "title_ko": "RT: EU 외교수장 칼라스 — 미·쿠바에 '외교로 복귀' 촉구, 추가 확전 회피 강조",
+   "body_ko": "EU 외교안보 고위대표 카야 칼라스가 미국 전투기가 아바나의 군사시설을 폭격한 뒤 미국과 쿠바 양측에 '차이를 해소하기 위해 외교로 돌아갈 것'을 촉구했다고 RT가 전했다. 칼라스는 X(옛 트위터)에 아바나 주재 EU 대리대사와 접촉 중이라고 밝히며, 쿠바 관련 추가 확전은 '어떤 상황에서도 피해야 한다'고 덧붙였다. (RT, 17:25 GMT)",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "02:20",
+   "title_es": "AJ: Cuban representative to UN ‘defiant’ in address",
+   "title_ko": "AJ: 유엔 주재 쿠바 대사, 안보리 앞에서 '단호한' 발언 — '쿠바는 미국의 위협이 아니다'",
+   "body_ko": "에르네스토 소베론 구스만 주유엔 쿠바 대사가 유엔 안전보장이사회 스테이크아웃에서 짧은 발언을 통해 여러 차례 '쿠바는 미국에 대한 위협이 아니다'라고 반복하며 단호한 태도를 보였다고 전해졌다. 그는 미국의 공격에 대한 유엔 안전보장이사회와 총회의 긴급회의 소집을 촉구했다. 아직 긴급회의는 소집되지 않았으며, 러시아·중국 등 쿠바의 우방국을 포함한 안보리 이사국들이 회의를 요구할지 주목된다고 전했다. 지역 국가인 파나마도 이사국이다. (AJ 라이브블로그, 17:20 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285204"
+  },
+  {
+   "time": "02:17",
+   "title_es": "RT: Demonstrators in Cologne protest against US military action on Cuba",
+   "title_ko": "RT: 독일 쾰른에서 대쿠바 미군 행동 반대 시위 — '쿠바에서 손 떼라'",
+   "body_ko": "RT가 입수한 영상에 독일 쾰른에서 시위대가 미국의 대쿠바 군사행동에 반대하며 '쿠바에서 손 떼라(Hands off Cuba)'를 외치고 '트럼프는 집에 가라'는 현수막을 들고 시위하는 모습이 담겼다고 RT가 전했다. (RT, 17:17 GMT)",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
    "time": "02:15",
    "title_es": "AJ: US Senator says Trump administration ‘manufacturing’ threat to conduct operations",
    "title_ko": "AJ: 미 상원의원 — 트럼프 행정부가 ‘위협을 조작’해 대쿠바 작전 벌여",
@@ -1057,6 +1093,15 @@ window.NEWS_DATA = {
    "tag": "국제반응",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285163"
+  },
+  {
+   "time": "02:08",
+   "title_es": "Rusia y Bielorrusia condenan la agresión militar de EE.UU. contra Cuba: \"Fuera las manos de Cuba\"",
+   "title_ko": "러시아·벨라루스 시민사회, 대쿠바 미군 공격 규탄 공동성명 — \"쿠바에서 손 떼라\"",
+   "body_ko": "러시아-쿠바 관계 발전 지원 재단(피델 카스트로 명명)과 러시아·벨라루스 청년단체 '아델란테 운동'이 공동성명을 내고 2026년 12월 28일 미국의 대쿠바 군사공격을 '평화롭고 주권적인 쿠바 공화국에 대한 침략'으로 강력히 규탄했다. 성명은 이번 공습이 국제법과 유엔 헌장 위반이며, 대쿠바 봉쇄는 '본질적으로 집단학살'이라고 주장하며, 미국에 군사행동 즉각 중단·불법 봉쇄 전면 해제·관타나모 반환을 요구했다. 또한 어떤 분쟁도 평등과 내정불간섭에 기반한 외교로만 해결해야 한다고 강조했다. (Cubadebate, 13:08 현지시간)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "02:06",
@@ -1084,6 +1129,15 @@ window.NEWS_DATA = {
    "tag": "한국",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284404"
+  },
+  {
+   "time": "02:00",
+   "title_es": "Vaticano sigue \"con atención\" la situación en Cuba tras ataque militar de EE. UU.",
+   "title_ko": "바티칸, 미군의 쿠바 공격 후 상황 '주의 깊게' 주시 — 교황청 대변인",
+   "body_ko": "교황청은 28일 미국의 아바나 항구 군사시설 공격 이후 레오 14세 교황이 쿠바 상황을 '주의 깊게(con atención)' 지켜보고 있다고 밝혔다. 마테오 브루니 교황청 대변인은 간략한 성명을 통해 교황이 카리브해 섬나라의 사태 전개에 계속 주목하고 있다고 확인했다. (Cubadebate, 13:00 현지시간)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "01:55",
@@ -1129,6 +1183,15 @@ window.NEWS_DATA = {
    "tag": "국제반응",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284555"
+  },
+  {
+   "time": "01:45",
+   "title_es": "Esta tarde Mesa Redonda sobre la criminal agresión del gobierno de los EEUU contra Cuba",
+   "title_ko": "쿠바 TV '메사 레돈다', 오늘 저녁 미 정부의 '범죄적 침략' 특집 생방송",
+   "body_ko": "쿠바 국영 시사 프로그램 '메사 레돈다(Mesa Redonda)'가 이날 저녁 미국 정부의 대쿠바 '범죄적이고 정당화할 수 없는 침략'과 이에 대한 광범위한 국제적 거부 여론을 다루는 특집을 방송한다고 예고했다. Cubavisión, Cubavisión Internacional, Canal Caribe, Radio Rebelde, Radio Habana Cuba와 메사 레돈다·대통령실 유튜브 채널, 그리고 메사 레돈다·Cubadebate·대통령실 페이스북 페이지에서 저녁 7시(현지시간)에 생중계된다. (Cubadebate, 12:45 현지시간)",
+   "tag": "쿠바정부",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "01:40",

@@ -72,7 +72,7 @@ h2{font-size:16.5px;margin:6px 0 6px;line-height:1.45}
 .cap{font-size:11px;color:var(--dim);margin-top:4px}
 .xpost{margin:10px 0;border-left:3px solid #2f9df0;background:var(--card);border:1px solid var(--line);border-left:3px solid #2f9df0;border-radius:8px;padding:10px 12px;font-size:13px;color:var(--text);white-space:pre-wrap}
 .xpost .xlabel{font-size:11px;color:#2f9df0;font-weight:700;letter-spacing:.05em;margin-bottom:4px}
-.src{display:none}
+.src{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:11px;color:var(--dim);letter-spacing:.02em}
 aside{align-self:start;position:sticky;top:86px;display:flex;flex-direction:column;gap:14px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
 .panel h3{font-size:13px;letter-spacing:.08em;color:var(--accent);margin-bottom:10px}
@@ -103,7 +103,7 @@ footer{border-top:1px solid var(--line);color:#5f6b8a;font-size:12px;padding:18p
   </div>
 </header>
 <main class="wrap">
-  <div class="banner">⚠️ <b>안내</b>: 이 페이지는 쿠바 현지 속보 블로그의 한국어 번역입니다. 사실 관계(사상자·피해 규모·‘드론 프로그램’ 주장 등)는 독립 확인 전이며, 쿠바 정부와 미국 정부의 주장이 엇갈립니다.</div>
+  <div class="banner">⚠️ <b>안내</b>: 이 페이지는 <b>쿠바 국영매체 Cubadebate · 알자지라(Al Jazeera) · 러시아 국영매체 RT</b>의 속보를 한국어로 번역·병합한 것입니다. 세 매체 모두 독립적으로 검증되지 않은 정보(사상자·피해 규모·드론 프로그램 주장 등)를 포함하며, 국영매체는 자국 정부 시각이 반영됩니다. 각 항목 하단에 출처가 표기되어 있습니다.</div>
   <div class="meta">
     <span>마지막 동기화: <b id="m-updated">—</b></span>
     <span>시간대: <b>KST (쿠바 현지 +13시간)</b></span><span>동기화: <b id="m-sync">15분마다 자동</b></span>
@@ -141,16 +141,16 @@ footer{border-top:1px solid var(--line);color:#5f6b8a;font-size:12px;padding:18p
 <div class="panel">
         <h3>이 페이지에 대해</h3>
         <ul>
-          <li>출처: Cubadebate 라이브 블로그 (쿠바 국영 언론)</li>
-          <li>번역: 기계+수동 검수 한국어, 시간은 현지(쿠바) 기준</li>
+          <li>출처: Cubadebate(쿠바 국영) · Al Jazeera · RT(러시아 국영) — 항목별 하단에 표기</li>
+          <li>번역: 한국어 병합 번역 · 시각은 한국시간(KST)</li>
           <li>15분마다 자동 동기화 — 새 항목은 자동 추가</li>
-          <li>사실 확인이 필요한 항목은 "주장/보도"로 표기</li>
+          <li>미확인 사실은 "주장/보도"로 표기 — 사상자·피해 규모는 독립 확인 전</li>
         </ul>
       </div>
     </aside>
   </div>
 </main>
-<footer class="wrap">CUBA LIVE KO — 쿠바 현지 속보의 한국어 번역본. 독립 사실 확인 전 단계의 정보입니다.</footer>
+<footer class="wrap">CUBA LIVE KO — Cubadebate(쿠바) · Al Jazeera · RT(러시아) 속보의 한국어 번역·병합본. 각 항목 출처 표기, 사실 확인 전 정보입니다.</footer>
 <script src="news.js?v=1"></script>
 <script>
 const d = window.NEWS_DATA;
@@ -165,7 +165,8 @@ for (const it of d.items) {
     <h2>${esc(it.title_ko)}</h2>
     <div class="body">${esc(it.body_ko)}</div>
     ${(it.media||[]).map(m=>`<figure class="media"><img src="${esc(m.src)}" alt="${esc(m.caption||'')}" loading="lazy"><figcaption class="cap">${esc(m.caption||'')}</figcaption></figure>`).join('')}
-    ${it.x_post?`<div class="xpost"><div class="xlabel">X 게시물 · 번역</div>${esc(it.x_post)}</div>`:''}`;
+    ${it.x_post?`<div class="xpost"><div class="xlabel">X 게시물 · 번역</div>${esc(it.x_post)}</div>`:''}
+    <div class="src">출처: ${esc(({cubadebate:'Cubadebate (쿠바 국영매체)',aljazeera:'Al Jazeera',rt:'RT (러시아 국영매체)'})[it.src]||it.src||'Cubadebate (쿠바 국영매체)')}</div>`;
   tl.appendChild(el);
 }
 const btn=document.getElementById('themeBtn');

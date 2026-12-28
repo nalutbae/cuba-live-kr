@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T21:52:00+09:00",
+ "updated": "2026-12-28T22:05:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 원문(쿠바 현지 시각, UTC-4) +13시간 변환.",
  "items": [
   {
@@ -11,6 +11,31 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:00",
+   "title_es": "AJ: Senator demands Congress to ‘put an end to this militarism’",
+   "title_ko": "美 상원의원 당선인 엘세이드: “의회가 이 군사주의에 종지부를 찍어야”",
+   "body_ko": "압둘 엘세이드 미 미시간주 연방 상원의원 당선인이 미국 의회만이 '전쟁을 선포할 권한'을 갖고 있다고 말했다. 그는 소셜미디어에 '그러나 이 행정부 아래 체면을 살리려는 대통령이 이미 세 나라를 공격했고, 우리를 빠져나올 수 없는 전쟁에 빠뜨렸다'고 비판했다. 이어 '우리는 군 장병의 생명, 세금, 기름값, 식료품값, 국가의 명예로 그 대가를 치르고 있다'며 신임 의원들에게 '이 군사주의에 종지부를 찍어달라'고 촉구했다. 그는 '이는 불법이고 비도덕적이다. 미국에서 전쟁 선포 권한은 의회에 있다'고 덧붙였다. (엘세이드 본인의 X 게시물을 인용한 보도)",
+   "tag": "미국정치",
+   "x_post": "불법이고 비도덕적입니다. 미국에서 전쟁 선포 권한은 의회에 있습니다. 그러나 이 행정부 아래 체면을 살리려는 대통령이 이미 세 나라를 공격하고 우리를 빠져나올 수 없는 전쟁에 빠뜨렸습니다. 우리는 군 장병의 생명, 세금, 기름값, 식료품값, 국가의 명예로 대가를 치르고 있습니다. 신임 의원들이 이 군사주의에 종지부를 찍어야 합니다. — 압둘 엘세이드(@AbdulElSayed), 2026년 12월 28일",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284152"
+  },
+  {
+   "time": "21:57",
+   "title_es": "RT: China military condemns US attack on Cuba as ‘naked imperial ambitions’",
+   "title_ko": "중국군, 미국의 대쿠바 공격 규탄 — “벌거벗은 제국주의적 야망을 또다시 드러냈다”",
+   "body_ko": "중국 인민해방군 기관지 계열 매체 '중국군호(中国军号·China Military Bugle)'가 미국의 대쿠바 공격을 규탄하며 '벌거벗은 제국주의적 야망을 또다시 드러냈다'고 비판했다고 RT가 보도했다. 중국군호는 '워싱턴은 안보와 자유의 언어로 포장한 채 군사적 강압으로 이웃 국가들의 정치적 미래를 지시하려 한다'고 강조했다. RT는 이를 약 1년 전 베네수엘라 군사 개입과 니콜라스 마두로 대통령 강제 압송에 이어 미국이 라틴아메리카에서 다시 무력을 사용한 사례로 규정하며, 두 군사 행동이 '서반구를 지배하려는 지속적 야망 — 라틴아메리카를 주권 국가들의 지역이 아니라 미국의 세력권으로 취급하는 현대판 먼로주의의 연장'을 드러낸다고 분석했다.",
+   "tag": "국제반응",
+   "media": [
+    {
+     "src": "img/rt-casablanca.jpg",
+     "caption": "아바나 카사블랑카 지역 항만 시설을 겨냥한 미사일 공격 (RT 제공 사진)"
+    }
+   ],
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
   },
   {
    "time": "21:50",
@@ -39,6 +64,15 @@ window.NEWS_DATA = {
    "tag": "미국정부",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284060"
+  },
+  {
+   "time": "21:39",
+   "title_es": "Suecia insta a una \"rápida desescalada y a rebajar la tensión\"",
+   "title_ko": "스웨덴: \"신속한 긴장 완화와 긴장 고조 자제\" 촉구",
+   "body_ko": "스웨덴 정부가 미국의 공격 이후 상황의 '신속한 긴장 완화'를 촉구했다. 에바 부시 스웨덴 외무장관은 공영방송 SVT에 '정부는 신속한 긴장 완화와 긴장을 낮출 것을 촉구한다'고 밝혔다. 부시 장관은 워싱턴이 실시한 '정밀 타격'이 끝난 것으로 보인다고 언급하며, 중도우파 스웨덴 정부가 EU 다른 국가들과 함께 사태 추이를 주시하고 있다고 밝혔다.",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "21:30",
@@ -93,6 +127,16 @@ window.NEWS_DATA = {
    "tag": "쿠바정부",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284157"
+  },
+  {
+   "time": "21:13",
+   "title_es": "“El Congreso no autorizó esto”: Legisladores republicanos cuestionan ataque de Trump contra Cuba",
+   "title_ko": "공화당 의원들도 제동 — 마이크 리·토머스 매시 “의회는 이를 승인한 적 없다”",
+   "body_ko": "공화당 소속 마이크 리(유타) 상원의원과 토머스 매시(켄터키) 하원의원이 트럼프 대통령의 대쿠바 군사 공격을 비판하며 설명을 요구했다. 이 작전은 미 의회의 승인을 받지 않았다. 리는 공격의 필요성, 지속 기간, 전쟁 선포 요구를 의회에 하지 않은 이유에 대한 정보를 받기를 기대한다고 밝혔다. 매시 의원은 '의회는 이를 승인한 적 없다'며 임박한 위협 없이 작전이 이뤄진 점을 문제 삼았다. 그는 '이것은 입헌공화국이 작동하는 방식이 아니다'라고 말하며, 행정부 발언에 따르면 작전의 목표가 정권 교체일 수 있다고 경고했다.",
+   "tag": "미국정치",
+   "x_post": "의회는 이를 승인한 적 없다. 임박한 위협도 없었다. 그런데 이 발언으로 보아 목표는 정권 교체인 것으로 보인다. 이것은 입헌공화국이 작동하는 방식이 아니다. — 토머스 매시(@RepThomasMassie), 2026년 12월 28일",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "21:10",

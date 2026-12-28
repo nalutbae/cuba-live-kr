@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T01:05:00+09:00",
+ "updated": "2026-12-29T01:18:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -1041,6 +1041,42 @@
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
+   "time": "01:15",
+   "title_es": "AJ: Canada ‘deeply concerned’ by US military strike in Cuba, says PM Carney",
+   "title_ko": "AJ: 캐나다 카니 총리 — 미국의 대쿠바 군사공격에 '깊이 우려'",
+   "body_ko": "마크 카니 캐나다 총리가 미국의 대쿠바 공격에 '자제·대화·긴장 완화'를 촉구했다. 카니는 X에 \"모든 국가는 예외 없이 유엔헌장 제2조의 의무를 준수해야 하며, 여기에는 쿠바의 영토 보전(territorial independence) 존중이 포함된다\"며 \"캐나다는 미국과 쿠바가 즉각 의미 있는 협의를 시작할 것을 촉구한다\"고 밝혔다. 그는 또 쿠바 여행 자제를 권고하고, 현지 체류 중인 캐나다인들에게 여행 주의보를 확인할 것을 당부했다. (AJ 라이브블로그, 16:15:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284704"
+  },
+  {
+   "time": "01:13",
+   "title_es": "AJ: Here’s a recap of Trump’s press conference on the US’s Cuba strikes",
+   "title_ko": "AJ: 트럼프 대쿠바 공습 기자회견 요약",
+   "body_ko": "트럼프 대통령은 쿠바가 미국에 '직접적 위협'이라며 '은밀히 무기 프로그램을 건설·개발·시험해 왔다'고 주장하고, '매우 정교한' 어뢰를 보유했다고 주장했다. 제한적 타격의 이유를 묻는 질문에 '끝까지 갈 수도 있다(may go all the way)'며 '준비는 돼 있지만 필요하지 않기를 바란다'고 답했고, 정권 교체 가능성도 배제하지 않았다. 루비오 국무장관은 쿠바 정부가 미국에서 90마일 거리에 무기를 보유한 것은 '단순히 용납할 수 없다'고 했으며, 쿠바의 변화는 '시작되어야 한다'고 말했다. 트럼프는 공습 전후 루비오가 '갱 오브 에잇(Gang of Eight)' 전원에게 전화했다고 주장했으나, 척 슈머 민주당 상원 원내대표는 앞서 '나도, 의회도 협의받지 못했다'고 밝힌 바 있다. 또한 트럼프는 루비오가 '어젯밤' 쿠바 지도부와 통화해 '쿠바 국민을 위한 새롭고 자유로운 미래' 구상을 제시했다고 말했다. (AJ 라이브블로그, 16:13:00 UTC)",
+   "tag": "종합",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285129"
+  },
+  {
+   "time": "01:10",
+   "title_es": "AJ: Cuban parliament says country has right to ‘legitimate defence’ of territory",
+   "title_ko": "AJ: 쿠바 의회 — '영토의 정당한 방위권' 있다고 선언",
+   "body_ko": "쿠바 단원제 의회인 인민권력국가회의가 '정당화할 수 없는' 미국의 공격을 규탄하며, 이번 공격이 쿠바의 주권과 국제법을 침해했다고 밝혔다. 의회는 사회관계망에 게재한 성명에서 쿠바는 '영토의 정당한 방위권'을 가지며, 모든 쿠바인은 이를 방어하고 '이 비열한 침략을 지구 곳곳에서 규탄'할 것을 촉구했다. (AJ 라이브블로그, 16:10:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284535"
+  },
+  {
+   "time": "01:06",
+   "title_es": "AJ: US house speaker says Rubio aiming to brief top members of Congress today",
+   "title_ko": "AJ: 미 하원의장 — 루비오, 오늘 의회 지도부에 공습 브리핑 추진",
+   "body_ko": "마이크 존슨 미 하원의장은 마코 루비오 국무장관이 대쿠바 공습에 관해 이날 늦게 의회 지도부를 대상으로 회의 통화를 마련하고 있다고 밝혔다. 존슨은 자신이 공습 직전에 루비오로부터 통보받았다고 말했으며, 가능한 한 빨리 전 의원을 대상으로 한 전면 브리핑도 요청했다고 소셜미디어에 밝혔다. (AJ 라이브블로그, 16:06:16 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285125"
+  },
+  {
    "time": "01:04",
    "title_es": "AJ: Trump, Rubio avoiding naming regime change as aim of strikes",
    "title_ko": "AJ: 트럼프·루비오, 체제 교체를 공습 목표로 명시하는 것을 회피",
@@ -1075,6 +1111,16 @@
    "tag": "미국정치",
    "src": "rt",
    "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "00:50",
+   "title_es": "Cuba mantiene la calma y su ritmo laboral tras ataque de EE.UU.",
+   "title_ko": "쿠바, 공습 뒤에도 차분한 분위기 속 정상 근무 — 아바나 카사블랑카 군시설 타격",
+   "body_ko": "아바나는 12월 28일 월요일 대체로 평온한 가운데 일상 업무가 이어졌다. 미군 군용기가 새벽 3시 10분경 레글라 구 카사블랑카의 군 계열 기업 시설을 공격한 뒤에도 디에스 데 옥투브레·하바나 비에하·센트로 하바나 일대에서는 시민들이 출근하고 대중교통을 기다리거나 은행·식품점에 줄을 섰으며 경찰·군 병력은 거의 보이지 않았다. 타격 지점인 레글라와 항만 지역 출입은 제한됐다. 말레콘의 어부들은 새벽에 폭발음을 듣고 연기 기둥이 솟는 것을 목격했으며, 많은 주민들은 가족의 전화나 쿠바 국영TV 아침 성명을 통해 소식을 접했다. 미겔 디아스카넬 대통령은 X에 '제한적 타격으로 1명이 부상당했다'고 밝히고 군이 '완전한 전투 태세'에 있으며 어떤 침략도 격퇴할 준비가 돼 있다고 했다. 쿠바 외무부는 이번 공격을 국제법 위반으로 규탄하고 공격용 무기 개발 주장을 일축했다. 혁명정부 성명은 노동 활동 유지·동원·경계를 요청하고, 유엔에 국제 평화·안전 유지 의무 이행과 국제사회의 쿠바 방어 동참을 촉구했다. 공격은 인구 밀집 국제항만 지역에서 발생했으며 소방대가 제한적 화재를 진압했고, 국가방위이사회와 지방 방위회의가 가동 중이라고 밝혔다. (Cubadebate, 현지 11:50)",
+   "tag": "현장",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
+   "x_post": "\"우리는 결코 무릎 꿇지 않을 것이다\": 쿠바인들이 미국의 침략 이후 이야기하며 도널드 트럼프 대통령의 위협을 거부하고 거리의 차분함을 강조한다.\n#Cuba #CubaSoberana #CubaNoEstaSola — teleSUR TV (@teleSURtv) 2026년 12월 28일"
   },
   {
    "time": "00:49",

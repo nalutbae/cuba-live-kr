@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T21:30:00+09:00",
+ "updated": "2026-12-28T21:35:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 원문(쿠바 현지 시각, UTC-4) +13시간 변환.",
  "items": [
   {
@@ -11,6 +11,42 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "21:15",
+   "title_es": "AJ: Cuba peace-loving, but won’t renounce sovereign right to defend itself: PM",
+   "title_ko": "쿠바 총리: '평화를 사랑하지만, 스스로를 방어할 주권적 권리는 포기하지 않을 것'",
+   "body_ko": "마누엘 마레로 크루스 쿠바 총리가 미국의 공격을 '비겁하고(cowardly), 정당하지 않으며, 용납할 수 없는' 행위라고 비난했다. 그는 이번 공습이 쿠바에 대한 공격의 '점증하는 시리즈'에 더해진 것이라고 말했다. 마레로 총리는 '쿠바는 평화를 사랑하는 국가이며 군사적 확전을 막기 위해 가능한 모든 것을 할 것이다. 그러나 스스로를 방어하고 그를 위한 모든 정당한 조치를 취할 주권적 권리를 포기하지는 않을 것'이라고 밝혔다.",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284157"
+  },
+  {
+   "time": "21:10",
+   "title_es": "AJ: Photos: Cubans rally in Miami’s Little Havana after US attack",
+   "title_ko": "사진: 미국의 공격 후 마이애미 리틀아바나에서 쿠바계 주민들 집회",
+   "body_ko": "플로리다 마이애미의 리틀아바나 베르사유 카페 인근에 쿠바계 미국인들이 모여 쿠바 국기를 흔들며 '자유 쿠바(Cuba libre)'를 외쳤다. 플로리다에는 약 163만 명의 쿠바계 미국인이 거주하며 대부분이 아바나의 공산주의 정부에 반대한다. 알자지라는 이번 공격이 민주당이 중간선거 압승으로 의회를 장악하기 며칠 전에 이뤄졌다고 전했다. (사진: Marco Bello/로이터 — 저작권 문제로 본 사이트에 재게시하지 않음)",
+   "tag": "미국반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5283990"
+  },
+  {
+   "time": "21:05",
+   "title_es": "AJ: Macron calls US strikes on Cuba a ‘violation of international law’",
+   "title_ko": "마크롱: 미국의 대쿠바 공습은 '국제법 위반'",
+   "body_ko": "에마뉘엘 마크롱 프랑스 대통령이 워싱턴에 자제를 촉구하며 대쿠바 공격을 규탄했다. 마크롱은 X에 '미국의 대쿠바 군사행동은 국제법 위반으로 수행됐다'고 썼다. 그는 또 쿠바 정부가 국민의 자유와 번영에 대한 열망에 귀를 기울일 것을 촉구하며 '미국이 자제를 발휘하기를 바란다'고 말했다.",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284131"
+  },
+  {
+   "time": "21:00",
+   "title_es": "AJ: Italy calls for de-escalation after US attack on Cuba",
+   "title_ko": "이탈리아, 미국에 대쿠바 공격 중단 촉구 — '중동·우크라이나에 이은 또 다른 전쟁은 필요 없다'",
+   "body_ko": "안토니오 타야니 이탈리아 외무장관이 미국에 대쿠바 공격을 중단할 것을 촉구했다. 타야니는 이탈리아 안사(ANSA) 통신이 인용한 발언에서 '멜로니 총리는 오늘 새벽부터 상황이 어떻게 전개되는지 시시각각 보고받고 있다'며 '중동과 우크라이나에 이은 또 다른 전쟁은 필요 없다. 상황이 확전되지 않는 것이 중요하다. 여기서 멈춰야 한다'고 말했다.",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284003"
   },
   {
    "time": "20:55",

@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T02:52:35+09:00",
+ "updated": "2026-12-29T03:04:07+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -1039,6 +1039,15 @@ window.NEWS_DATA = {
    "tag": "현장",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "03:00",
+   "title_es": "AJ: Oil prices drop as US military operations cause ripples in the market",
+   "title_ko": "AJ: 유가 하락 — 미 군사작전에도 시장은 일단 차분",
+   "body_ko": "쿠바 공습 직후 일시 급등했던 유가가 1달러 이상 하락했다. 브렌트유는 11:30 AM EST(16:30 GMT) 기준 배럴당 89.73달러로 1.14달러(1.2%) 하락했고, 미국 서부텍사스산원유(WTI)는 배럴당 79.56달러로 1.38달러(1.7%) 내렸다. 올해 들어 미군의 해외 군사작전으로 유가가 흔들려 왔으나, 분석가들은 쿠바가 주요 석유 공급국이 아니어서 아바나 공습의 시장 영향은 제한적일 것으로 봤다. 스파르타 커모디티스의 준 고(June Goh) 분석가는 로이터에 \"쿠바 공습은 예측 불가능한 지정학적 리스크가 지속되고 있음을 보여준다\"고 말했다. (AJ 라이브블로그, 18:00:00 UTC)",
+   "tag": "경제",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285475"
   },
   {
    "time": "02:50",

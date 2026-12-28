@@ -1,9 +1,10 @@
 """LLM 번역: 무료 등급 공급자를 순서대로 시도한다 (실패·한도 초과·품질 검증 실패 시 다음으로).
 
 공급자 종류
-  gemini  Google AI Studio API (GEMINI_API_KEY)
-  openai  OpenAI 호환 Chat Completions. GitHub Models 는
-          base_url=https://models.github.ai/inference, 토큰은 Actions 의 GITHUB_TOKEN.
+  gemini  Google AI Studio API (GEMINI_API_KEY).
+          model 에 "auto:pro" / "auto:flash" / "auto:flash-lite" 를 주면 실행 시점에
+          ListModels 로 해당 계열의 최신 정식 모델을 골라 쓴다(모델 세대가 바뀌어도 설정 수정 불필요).
+  openai  OpenAI 호환 Chat Completions (base_url, key_env 지정). 선택 사항.
 """
 from __future__ import annotations
 
@@ -75,11 +76,43 @@ def _user_prompt(entries: list[Entry]) -> str:
     return "다음 라이브블로그 항목들을 번역하라.\n" + json.dumps(payload, ensure_ascii=False, indent=1)
 
 
+GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
+_gemini_models: list[str] | None = None
+
+
+def resolve_gemini_model(model: str, key: str) -> str:
+    """'auto:<계열>' -> 사용 가능한 해당 계열 최신 모델 id. 정식 > preview 순으로, 버전이 높은 것."""
+    global _gemini_models
+    if not model.startswith("auto:"):
+        return model
+    tier = model[5:]
+    if _gemini_models is None:
+        r = requests.get(f"{GEMINI_BASE}/models", params={"pageSize": 1000},
+                         headers={"x-goog-api-key": key}, timeout=30)
+        if r.status_code != 200:
+            raise ProviderError(f"모델 목록 조회 실패 HTTP {r.status_code}: {r.text[:200]}")
+        _gemini_models = [m["name"].removeprefix("models/") for m in r.json().get("models", [])
+                          if "generateContent" in m.get("supportedGenerationMethods", [])]
+    cands = []
+    for name in _gemini_models:
+        m = re.fullmatch(rf"gemini-(\d+(?:\.\d+)?)-{re.escape(tier)}(-preview(?:-[\w-]+)?)?", name)
+        if m:
+            cands.append((m.group(2) is None, float(m.group(1)), name))
+    if not cands:
+        alias = f"gemini-{tier}-latest"
+        if alias in _gemini_models:
+            return alias
+        raise ProviderError(f"'{tier}' 계열 모델 없음")
+    return max(cands)[2]
+
+
 def _call_gemini(p: dict, system: str, user: str) -> str:
     key = os.environ.get(p.get("key_env", "GEMINI_API_KEY"), "")
     if not key:
-        raise ProviderError("API 키 없음")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{p['model']}:generateContent"
+        raise ProviderError("API 키 없음 (저장소 Secrets 에 GEMINI_API_KEY 등록 필요)")
+    model = resolve_gemini_model(p["model"], key)
+    p["resolved"] = model
+    url = f"{GEMINI_BASE}/models/{model}:generateContent"
     body = {
         "systemInstruction": {"parts": [{"text": system}]},
         "contents": [{"role": "user", "parts": [{"text": user}]}],
@@ -100,7 +133,7 @@ def _call_gemini(p: dict, system: str, user: str) -> str:
 
 
 def _call_openai(p: dict, system: str, user: str) -> str:
-    key = os.environ.get(p.get("key_env", "GITHUB_TOKEN"), "")
+    key = os.environ.get(p.get("key_env", "OPENAI_API_KEY"), "")
     if not key:
         raise ProviderError("토큰 없음")
     r = requests.post(
@@ -151,10 +184,16 @@ def validate(e: Entry, r: dict) -> str | None:
     return None
 
 
-def translate(entries: list[Entry], providers: list[dict], batch_size: int = 6, log=print) -> dict[str, dict]:
-    """entries -> {id: 결과 dict}. 끝까지 실패한 항목은 결과에 없다(다음 실행에서 재시도)."""
+def translate(entries: list[Entry], providers: list[dict], batch_size: int = 6,
+              log=print) -> tuple[dict[str, dict], set[str]]:
+    """entries -> ({id: 결과 dict}, 품질 검증에서 떨어진 id 집합).
+
+    끝까지 실패한 항목은 결과에 없다(다음 실행에서 재시도). 공급자 오류(키 없음·한도 초과 등)만으로
+    실패한 항목은 두 번째 집합에 들어가지 않는다 — 환경 문제로 항목이 영구 제외되지 않게 하기 위함.
+    """
     system = _system_prompt()
     done: dict[str, dict] = {}
+    rejected: set[str] = set()
     for i in range(0, len(entries), batch_size):
         pending = entries[i:i + batch_size]
         for p in providers:
@@ -164,6 +203,7 @@ def translate(entries: list[Entry], providers: list[dict], batch_size: int = 6, 
             try:
                 t0 = time.time()
                 raw = CALLERS[p["kind"]](p, system, _user_prompt(pending))
+                name = f"{p['kind']}:{p.get('resolved', p['model'])}"
                 items = json.loads(re.sub(r"^```(?:json)?|```$", "", raw.strip()))["items"]
             except (ProviderError, requests.RequestException, json.JSONDecodeError, KeyError, TypeError) as ex:
                 log(f"  ✗ {name}: {ex}")
@@ -176,9 +216,10 @@ def translate(entries: list[Entry], providers: list[dict], batch_size: int = 6, 
                 if reason:
                     log(f"  ✗ {name} {e.id}: {reason}")
                     still.append(e)
+                    rejected.add(e.id)
                 else:
                     r["model"] = name
                     done[e.id] = r
             log(f"  ✓ {name}: {len(pending) - len(still)}/{len(pending)}건 ({time.time() - t0:.1f}s)")
             pending = still
-    return done
+    return done, rejected - done.keys()

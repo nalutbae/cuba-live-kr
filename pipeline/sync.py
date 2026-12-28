@@ -205,16 +205,17 @@ def main() -> int:
     state_changed = not STATE.exists()
     added = []
     if new:
-        results = translate(new, cfg["providers"], cfg.get("batch_size", 6), log=log)
+        results, rejected = translate(new, cfg["providers"], cfg.get("batch_size", 6), log=log)
         now = datetime.now(timezone.utc).isoformat(timespec="seconds")
         for e in new:
             if e.id in results:
                 added.append(to_item(e, results[e.id]))
                 state["seen"][e.id] = now
                 state["failures"].pop(e.id, None)
-            else:
+                state_changed = True
+            elif e.id in rejected:  # 응답은 받았으나 품질 검증 탈락한 경우만 센다
                 state["failures"][e.id] = state["failures"].get(e.id, 0) + 1
-        state_changed = True
+                state_changed = True
 
     if added:
         ensure_ts(news)

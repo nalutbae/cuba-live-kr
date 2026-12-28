@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write   # news.json 커밋
-  models: read      # GitHub Models 예비 번역 (GITHUB_TOKEN)
 
 concurrency:
   group: sync
@@ -32,7 +31,6 @@ jobs:
         run: python pipeline/sync.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       # 번역 실패로 위 단계가 실패해도 실패 횟수(state.json)는 저장한다
       - name: 커밋·푸시 (변경 있을 때만)

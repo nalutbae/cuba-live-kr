@@ -2,24 +2,45 @@
  "sources": {
   "aljazeera": {
    "enabled": true,
-   "urls": ["https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"],
-   "discover": {"listing_url": "https://www.aljazeera.com/where/cuba/", "slug_keyword": "cuba", "max_age_days": 2}
+   "urls": [
+    "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
+   ],
+   "discover": {
+    "listing_url": "https://www.aljazeera.com/where/cuba/",
+    "slug_keyword": "cuba",
+    "max_age_days": 2
+   }
   },
   "cubadebate": {
    "enabled": true,
-   "urls": ["https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"],
+   "urls": [
+    "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+   ],
    "utc_offset_hours": -4
   },
   "rt": {
    "enabled": true,
-   "urls": ["https://rt-english.com/news/650650-us-strike-cuba-trump/"]
+   "urls": [
+    "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+   ]
   }
  },
  "providers": [
-  {"kind": "gemini", "model": "gemini-2.5-pro", "key_env": "GEMINI_API_KEY"},
-  {"kind": "gemini", "model": "gemini-2.5-flash", "key_env": "GEMINI_API_KEY"},
-  {"kind": "openai", "model": "openai/gpt-4.1", "base_url": "https://models.github.ai/inference", "key_env": "GITHUB_TOKEN"},
-  {"kind": "openai", "model": "openai/gpt-4.1-mini", "base_url": "https://models.github.ai/inference", "key_env": "GITHUB_TOKEN"}
+  {
+   "kind": "gemini",
+   "model": "auto:pro",
+   "key_env": "GEMINI_API_KEY"
+  },
+  {
+   "kind": "gemini",
+   "model": "auto:flash",
+   "key_env": "GEMINI_API_KEY"
+  },
+  {
+   "kind": "gemini",
+   "model": "auto:flash-lite",
+   "key_env": "GEMINI_API_KEY"
+  }
  ],
  "batch_size": 6,
  "max_new_per_run": 30,

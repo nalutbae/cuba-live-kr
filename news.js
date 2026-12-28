@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T22:15:00+09:00",
+ "updated": "2026-12-28T22:27:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 원문(쿠바 현지 시각, UTC-4) +13시간 변환.",
  "items": [
   {
@@ -11,6 +11,24 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:25",
+   "title_es": "AJ: UK urges upholding of international law after US attacks Cuba",
+   "title_ko": "영국: 미 대쿠바 공습에 '국제법 준수가 필수' — 작전 관여 안 해",
+   "body_ko": "영국 정부가 미국의 대쿠바 공습과 거리를 두며, 수십 년간 이어진 미국의 대쿠바 봉쇄에 오랫동안 반대해 왔다고 밝혔다. 다우닝가 대변인은 AJ에 \"정부는 쿠바에서 밤사이 벌어진 상황을 우려하고 있다. 우리는 미군 작전에 관여하지 않았다. 국제법을 준수하는 것이 필수적이며 모든 행동은 그 맥락에서 판단되어야 한다\"고 말했다. 이어 \"상황을 면밀히 추적하고 있으며 미국 및 역내 파트너들과 협력하고 있다. 영국은 유엔에서의 표결을 포함해 오랜 기간 미국의 대쿠바 금수 조치에 반대해 왔다… 역내 추가 긴장 고조를 막는 데 집중하고 있다\"고 밝혔다.",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284469"
+  },
+  {
+   "time": "22:20",
+   "title_es": "AJ: US strike shows disregard for international law: German minister",
+   "title_ko": "독일 재무장관: 미 공습은 국제법 경시의 증거 — 베를린 주재 쿠바대사관 '테러 공격'",
+   "body_ko": "라르스 클링바일 독일 부총리 겸 재무장관이 미국의 대쿠바 공습은 트럼프 대통령이 국제법을 얼마나 경시하는지를 보여주는 또 다른 증거라고 말했다. 중도좌파 사회민주당(SPD) 소속인 클링바일 장관은 추가 군사 긴장 고조에 경고하는 성명을 냈다. 한편 베를린 주재 쿠바대사관은 이번 공습을 '테러 공격'이라 부르며, 미국이 '쿠바가 위협이라는 거짓 주장을 냉소적으로 내세웠다. 쿠바는 위협이 아니었고 결코 아니었다'고 밝혔다.",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284168"
   },
   {
    "time": "22:10",
@@ -45,6 +63,25 @@ window.NEWS_DATA = {
    ],
    "src": "rt",
    "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "21:54",
+   "title_es": "Reportan daños en el Astillero de Casablanca tras bombardeo estadounidense",
+   "title_ko": "카사블랑카 조선소 폭격 피해 보고 — 부상 1명·화재 진화",
+   "body_ko": "기자 호엘 가르시아가 레글라 지역 카사블랑카 조선소(아바나 동쪽, 국제항 인접)에서 이날 새벽 미군 전투기의 폭격으로 피해를 입은 현장의 독점 사진을 공개했다. 그는 페이스북에 \"카사블랑카 조선소에서 계속 보도하고 있다. 오늘 새벽 미군의 폭격을 받은 곳이 어떻게 됐는지 보여주는 독점 사진. 부상자 1명이 보고됐고 주변 주민들은 평온을 유지하고 있으나 이 비겁한 행위를 규탄한다\"고 적었다. 쿠바 정부는 이번 공격으로 군 기업체제 소속 시설의 인프라가 피해를 입었고 부상자 1명과 소방대에 의해 진화된 화재가 발생했다고 밝혔다. 혁명정부 성명은 \"인구 밀집 지역이자 국제항에 인접한 곳에 대한 제한적 타격으로 현재까지 부상자 1명이 확인됐다. 소방대가 제한적 화재를 진화했다. 해당 지역 주민들은 당·국가·정부 지도자들과 함께 정보를 공유받으며 경계를 유지하고 있다\"고 밝혔다.",
+   "tag": "현장",
+   "media": [
+    {
+     "src": "img/casablanca-01.jpg",
+     "caption": "폭격을 받은 카사블랑카 조선소 (호엘 가르시아/페이스북, Cubadebate 제공)"
+    },
+    {
+     "src": "img/casablanca-02.jpg",
+     "caption": "카사블랑카 조선소 피해 전경 (호엘 가르시아/페이스북, Cubadebate 제공)"
+    }
+   ],
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "21:50",

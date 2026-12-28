@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T23:44:33+09:00",
+ "updated": "2026-12-28T23:56:14+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,33 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:55",
+   "title_es": "AJ: Trump needs to justify strikes to US public, Congress and the world",
+   "title_ko": "AJ: 분석 — 트럼프, 공습의 정당성을 국민·의회·세계에 입증해야",
+   "body_ko": "AJ 분석에 따르면, 쿠바 외교장관은 기자회견에서 이번 미군의 '제한적 공습'이 공격적 성격이라고 규정하며, 공습 대상 시설에 미국을 위협할 공격용 무기가 없었다고 밝혔다. AJ는 그 결과 미 대통령이 미국 국민과 의회, 그리고 해외 청중에게 이번 공습이 정당했는지를 스스로 입증해야 할 처지에 놓였다고 전했다. 미국법상 대통령은 미국의 이익을 방어하기 위한 제한적 군사행동을 수행할 수 있으나, 전쟁 선포는 의회만이 할 수 있다고 AJ는 지적했다. (AJ 라이브블로그, 14:55:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284706"
+  },
+  {
+   "time": "23:50",
+   "title_es": "AJ: President Trump addresses the media after Cuba attack",
+   "title_ko": "AJ: 트럼프, 쿠바 공격 후 플로리다 마러라고에서 기자회견 — '완전한 성공'",
+   "body_ko": "트럼프 대통령이 쿠바 공격 이후 플로리다주 마러라고에서 기자들에게 발언했다고 AJ가 전했다. 트럼프 대통령은 쿠바 공습이 '완전한 성공(a complete success)'이었다고 말했다. (AJ 라이브블로그, 14:50:57 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284785"
+  },
+  {
+   "time": "23:50",
+   "title_es": "AJ: Vietnam calls for end to military operations in Cuba",
+   "title_ko": "AJ: 베트남, 쿠바 대상 군사작전 즉각 중단 촉구",
+   "body_ko": "베트남 외교부가 쿠바를 겨냥한 군사작전의 즉각적인 중단을 촉구하고, 쿠바의 주권과 영토보전에 대한 지지를 재확인했다고 AJ가 로이터를 인용해 전했다. 팜 투 항 대변인은 '무력 사용으로 다른 나라의 독립·주권·영토보전을 침해하는 모든 행위에 반대하는 것이 베트남의 일관된 입장'이라고 성명에서 밝혔다. (AJ 라이브블로그, 14:50:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284508"
   },
   {
    "time": "23:41",

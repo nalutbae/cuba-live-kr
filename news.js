@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T03:04:07+09:00",
+ "updated": "2026-12-29T03:14:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -1041,6 +1041,24 @@ window.NEWS_DATA = {
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
+   "time": "03:10",
+   "title_es": "AJ: Democratic senator says he plans to introduce war powers resolution on Cuba",
+   "title_ko": "AJ: 민주당 쿤스 상원의원 — '쿠바 전쟁권한 결의안 발의 예정'",
+   "body_ko": "민주당 소속 크리스 쿤스 상원의원(상원 외교위원회 차기 위원장 예정)이 쿠바 공습 이후 대통령의 전쟁 권한을 견제하는 결의안(war powers resolution)을 발의하고 '신속히' 처리할 계획이라고 밝혔다고 AJ가 전했다. 쿤스 의원은 이 결의안이 트럼프 대통령에게 '헌법을 따르고, 사전에 의회와 협의하라'고 지시하며, 미국에 대한 임박한 위협이 있음을 '설득력 있게 입증'하도록 요구하는 취지라고 설명했다. 또한 이 조치는 '그러한 위협이 없는 상황에서' 대쿠바 전투 작전을 중단시키게 된다고 덧붙였다. (AJ 라이브블로그, 18:10:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285499"
+  },
+  {
+   "time": "03:04",
+   "title_es": "RT: Flightradar24 time-lapse shows fewer flights over Cuba after strike",
+   "title_ko": "RT: 플라이트레이더24 — 공습 이후 쿠바 상공 항공편 감소 타임랩스 공개",
+   "body_ko": "항공 추적 사이트 플라이트레이더24(Flightradar24)가 12월 27일과 28일 쿠바 상공 항공 교통량을 비교한 타임랩스 영상을 공개했다고 RT가 전했다. 비교 구간은 양일 모두 05:00~12:00(GMT)이며, 28일 쿠바 상공에서 추적된 항공편 수가 27일보다 줄어든 것으로 나타났다. RT는 해당 트윗 링크를 인용해 보도했다. (RT, 18:04 GMT)",
+   "tag": "분석",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
    "time": "03:00",
    "title_es": "AJ: Oil prices drop as US military operations cause ripples in the market",
    "title_ko": "AJ: 유가 하락 — 미 군사작전에도 시장은 일단 차분",
@@ -1048,6 +1066,33 @@ window.NEWS_DATA = {
    "tag": "경제",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285475"
+  },
+  {
+   "time": "02:56",
+   "title_es": "Los pueblos del mundo no dejarán sola a Cuba, afirma Fórum Red Intercultural",
+   "title_ko": "FRI(Fórum Red Intercultural) — '세계 민중은 쿠바를 혼자 두지 않을 것'",
+   "body_ko": "문화 간 네트워크 포럼(Fórum Red Intercultural, FRI)이 12월 28일 새벽 미국의 대쿠바 군사공격을 강력히 규탄하는 성명을 발표하고, 이를 정당화할 수 없는 침략 행위이자 국제법과 유엔 헌장에 대한 명백한 위반이라고 규정했다. FRI는 쿠바가 미국을 비롯한 어느 나라에도 위협이 되지 않으며 평화롭고 주권적인 국가에 대한 침략 행위에는 정당성이 없다고 강조했다. 또한 이번 공격이 CELAC이 2014년 1월 아바나에서 채택한 '라틴아메리카·카리브해 평화지대 선언'을 위반한 것이라고 규탄했다. FRI는 '쿠바에는 독재가 없다'는 식의 모호한 비판도 거부하며, '세계 민중은 쿠바를 혼자 두지 않을 것(¡NO DEJARÁN SOLA A CUBA!)'이라고 선언했다. (Cubadebate, 13:56 현지시간)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "02:53",
+   "title_es": "Elizabeth Warren: \"El Congreso no ha autorizado ninguna guerra contra Cuba\"",
+   "title_ko": "엘리자베스 워런 상원의원 — '의회는 쿠바와의 어떤 전쟁도 승인한 적 없다'",
+   "body_ko": "엘리자베스 워런 미국 상원의원이 트럼프 대통령에게 대쿠바 군사행동을 거부한다는 메시지를 전하며 의회는 어떤 전쟁도 승인한 바 없다고 상기시켰다. 워런 의원은 '아침에 일어나 한 국가 전체를 전쟁으로 위협하고 의회가 가만히 지켜보리라 기대할 수는 없다. 의회는 쿠바와의 어떤 전쟁도 승인하지 않았다. 트럼프에게 백지수표는 없다'고 밝혔다. 그는 또 '독재자를 흉내 내고 싶다면, 미국은 그의 개인 전장이 아니라 입헌공화국임을 기억하라. 쿠바는 장난감이 아니다. 전쟁은 선거 구호가 아니다. 군인의 생명은 흥정의 대상이 아니다'라고 경고했다. (Cubadebate, 13:53 현지시간)",
+   "tag": "미국정치",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "02:51",
+   "title_es": "Frente Polisario condena enérgicamente el ataque militar de EE.UU. contra Cuba",
+   "title_ko": "폴리사리오 전선 — 미국의 대쿠바 군사공격 강력 규탄",
+   "body_ko": "사하라 아랍민주공화국의 폴리사리오 전선이 28일(현지시간) 성명을 통해 미국의 대쿠바 군사공격을 강력히 규탄하고, 이를 유엔 헌장과 국제법 위반으로 규정했다. 폴리사리오 전선은 무력 사용이나 주권·영토 보전에 대한 위협은 용납될 수 없으며 국제관계의 근본 원칙에 위배된다고 경고했다. 또한 쿠바 국민에 대한 지지를 재확인하고, 봉쇄와 제재의 즉각 해제를 요구했으며, 유엔과 회원국들이 이 불법적 침략을 중단시킬 것을 촉구했다. (Cubadebate, 13:51 현지시간)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "02:50",
@@ -1645,4 +1690,4 @@ window.NEWS_DATA = {
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284843"
   }
  ]
-}
+};

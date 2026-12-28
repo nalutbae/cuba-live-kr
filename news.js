@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T00:31:00+09:00",
+ "updated": "2026-12-29T00:41:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,24 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:39",
+   "title_es": "AJ: Trump: US wants ‘free Cuba’",
+   "title_ko": "AJ: 트럼프 — '우리는 자유로운 쿠바를 원한다'",
+   "body_ko": "트럼프 대통령은 쿠바가 보유한 무기 축적량이 \"놀라웠다\"며, 무기고는 \"매우 크고 무기들은 고도로 정교했다\"고 주장했다. 디아스카넬 대통령이 쿠바 대통령직을 유지할지 묻는 질문에 그는 \"지켜봐야 할 것… 일이 진행될 것이고, 꽤 빨리 진행될 것 같다\"고 답했다. \"우리는 이상적으로 자유로운 쿠바를 보고 싶으며, 그것이 전부\"라고 말했다. 또한 미군이 쿠바에 \"베네수엘라에서 그랬던 것처럼, 그리고 실제로 이란에서 그랬던 것처럼 매우 체계적으로\" 접근할 것이라고 밝혔다. (AJ 라이브블로그, 15:39:10 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285029"
+  },
+  {
+   "time": "00:34",
+   "title_es": "AJ: All options on the table, Trump says",
+   "title_ko": "AJ: 트럼프 — '모든 선택지가 테이블 위에 있다'",
+   "body_ko": "트럼프 대통령은 마코 루비오 국무장관이 지난밤 쿠바 지도부와 통화하며 \"쿠바 국민을 위한 새롭고 자유로운 미래\" 구상을 제시했다고 밝혔다. \"우리는 쿠바가 국민을 위해 자유로워지길 원한다\"며 \"그 논의의 조건은 명확하며, 우리의 인내심은 무한하지 않다. 무언가 이루어지길 원한다. 쿠바가 정상화되길 원하고, 열리고 자유로워지길 원하며, 친척이 아직 사망하지 않았다면 우리 국민이 돌아가 친척을 만날 수 있기를 바란다\"고 말했다. 이어 \"쿠바 지도부는 우리가 얼마나 진지한지 이해해야 한다. 미국 국민을 보호·방어하기 위한 모든 선택지는 항상 테이블 위에 있으며, 우리는 짧은 기간 그들과 대화할 용의가 있고, 그러고 나면 행동할 것\"이라고 말했다. (AJ 라이브블로그, 15:34:49 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284994"
   },
   {
    "time": "00:27",

@@ -229,6 +229,7 @@ def translate(entries: list[Entry], providers: list[dict], batch_size: int = 3, 
     """
     system = _system_prompt()
     waited = waited or {}
+    exhausted: set[int] = set()  # 이번 실행에서 한도 초과(429)가 난 공급자 — 다시 부르지 않는다
     done: dict[str, dict] = {}
     rejected: set[str] = set()
     for i in range(0, len(entries), batch_size):
@@ -236,9 +237,11 @@ def translate(entries: list[Entry], providers: list[dict], batch_size: int = 3, 
             log(f"  · 시간 예산 초과 — 남은 {len(entries) - i}건은 다음 실행에서 처리")
             break
         pending = entries[i:i + batch_size]
-        for p in providers:
+        for pi, p in enumerate(providers):
             if not pending:
                 break
+            if pi in exhausted:
+                continue
             min_wait = p.get("min_pending_minutes", 0)
             batch = [e for e in pending if waited.get(e.id, 0) >= min_wait]
             if not batch:
@@ -255,6 +258,10 @@ def translate(entries: list[Entry], providers: list[dict], batch_size: int = 3, 
                     break
                 except (ProviderError, requests.RequestException, json.JSONDecodeError, KeyError, TypeError) as ex:
                     log(f"  ✗ {name}: {str(ex)[:200]}")
+                    if str(ex).startswith("HTTP 429") or "사용 가능한 모델 없음" in str(ex):
+                        exhausted.add(pi)
+                        log("    한도 초과/사용 불가 — 이번 실행에서는 이 공급자를 건너뜀")
+                        break
                     if attempt == 1 and _is_transient(ex):
                         log("    10초 뒤 재시도")
                         time.sleep(10)

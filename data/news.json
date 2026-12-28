@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T02:41:13+09:00",
+ "updated": "2026-12-29T02:52:35+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -1041,6 +1041,42 @@
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
+   "time": "02:50",
+   "title_es": "AJ: ‘May the future of our people not be death,’ says Cuban president",
+   "title_ko": "AJ: 디아스카넬 대통령 — '우리 인민의 미래가 죽음이 되지 않기를'",
+   "body_ko": "미겔 디아스카넬 쿠바 대통령이 워싱턴이 쿠바를 '절멸'시키려 한다고 비난하며, 대쿠바 정책이 플로리다의 소수에 의해 좌우되어서는 안 된다고 말했다고 AJ가 전했다. 디아스카넬 대통령은 자신을 공격하는 국가와 외교관계를 유지하는 것은 '용납할 수 없는 일'이며, 쿠바 주권 수호를 막을 수 있는 것은 없다고 밝혔다. 그는 \"우리 인민의 미래가 죽음이 되지 않기를\" 바란다고 말했다. 또한 쿠바는 미국 '국민'과 미국 '정부'를 구별한다고 덧붙였다. (AJ 라이브블로그, 17:50:07 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285509"
+  },
+  {
+   "time": "02:48",
+   "title_es": "RT: More footage emerges from Berlin protests against US strike on Cuba",
+   "title_ko": "RT: 베를린 반전 시위 추가 영상 — '쿠바 만세·국제 연대 만세' 구호",
+   "body_ko": "베를린에서 쿠바 국기를 흔들며 '쿠바 만세!', '국제 연대 만세!'를 외치는 시위대의 추가 영상이 공개됐다고 RT가 전했다. '쿠바를 지켜라! 자본주의 복고 반대!'라고 적힌 현수막도 시위대 사이에서 확인됐다. (RT, 17:48 GMT)",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "02:44",
+   "title_es": "RT: Russia and China request emergency UN Security Council meeting over US attack on Cuba",
+   "title_ko": "RT: 러시아·중국, 대쿠바 미군 공격 관련 유엔 안보리 긴급회의 요청",
+   "body_ko": "러시아와 중국이 미국의 대쿠바 군사 공격을 둘러싸고 유엔 안전보장이사회 긴급회의를 요청했다고 러시아 외교 대표부 대변인 예브게니 우스펜스키가 밝혔다. 우스펜스키 대변인은 기자들에게 이번 공격을 '미국의 쿠바에 대한 불법적 무력 사용'이라고 규정했다. (RT, 17:44 GMT)",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "02:40",
+   "title_es": "AJ: Argentina says it supports US goal; Guatemala says it is ‘monitoring’ situation",
+   "title_ko": "AJ: 아르헨티나 '미국 목표 지지' — 과테말라는 '상황 주시 중'",
+   "body_ko": "하비에르 밀레이 아르헨티나 정부가 '독재'로부터 '쿠바 인민의 자유'를 지지한다며, 대쿠바 공습 이후 트럼프와의 공조를 재확인했다고 AJ가 전했다. 아르헨티나 외교부는 성명에서 \"아르헨티나는 도널드 J. 트럼프 대통령이 추진하는, 안전하고 자유롭고 번영하는 반구라는 미국의 목표를 공유한다\"고 밝혔다. 과테말라 정부는 성명을 통해 '아바나 주재 과테말라 대사관과 공조하여 쿠바 상황을 면밀히 주시하고 있다'고 밝히고, 미국의 행동에 '깊은 우려'를 표명하며 '모든 당사자가 위기 고조를 피하고 분쟁을 대화와 협상으로 해결할 것'을 촉구했다. (AJ 라이브블로그, 17:40:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285351"
+  },
+  {
    "time": "02:30",
    "title_es": "AJ: WATCH: Cubans in Miami celebrate US strikes on Cuba",
    "title_ko": "AJ: 마이애미의 쿠바인들, 미 공습 축하 — 거리로 나와 '자유 쿠바 만세'",
@@ -1075,6 +1111,15 @@
    "tag": "쿠바정부",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285204"
+  },
+  {
+   "time": "02:19",
+   "title_es": "Buena Fe reafirma su compromiso con Cuba",
+   "title_ko": "쿠바 그룹 부에나페, '쿠바에 대한 약속 재확인' — 신곡 발표",
+   "body_ko": "쿠바 그룹 부에나페(Buena Fe)가 소셜미디어에 현재 정세에 대한 입장을 재확인하는 메시지를 공유하고 신곡을 발표했다고 Cubadebate가 전했다. 게시물에는 \"하지만 내 무덤에는 꽃향기가 있기를 / 배신자의 향수를 풍기며 사는 것보다는\"이라는 가사 인용이 포함됐다. 그룹은 \"그들이 원하는 만큼 증오를 쏟아내라. 우리는 쿠바에 있고 우리 민족의 운명을 함께할 것이다. 그 외의 모든 것은 부차적이다. 모두에게 안부를\"라고 밝혔다. (Cubadebate, 12월 28일 13:19 현지시간)",
+   "tag": "쿠바사회",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "02:17",

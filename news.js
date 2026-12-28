@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T01:45:00+09:00",
+ "updated": "2026-12-29T01:55:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -1041,6 +1041,24 @@ window.NEWS_DATA = {
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
+   "time": "01:50",
+   "title_es": "AJ: Democratic transition in Cuba must be led by its people: Ireland",
+   "title_ko": "AJ: 아일랜드 — 쿠바의 민주적 이행은 쿠바 국민이 주도해야",
+   "body_ko": "아일랜드 외무장관 헬렌 맥엔티가 규칙 기반 국제법과 질서의 존중, '특히 우리 같은 소국의 안보를 위한 국가의 영토보전과 주권은 필수적'이라고 밝혔다. 그는 \"미국의 행동은 유감스럽게도 이러한 원칙에 대한 국제적 준수를 훼손하며 국제법 위반\"이라며 \"올바른 행동 경로가 아니다\"라고 말했다. 또한 \"아일랜드의 대쿠바 입장은 오래되고 분명하다. 쿠바 국민은 오랜 세월 고통받았고 쿠바 지도부에 의해 버림받았지만, 그들의 미래는 그들 스스로 결정할 사안\"이라며 \"민주적 이행은 쿠바 국민이 주도해야 한다\"고 밝혔다. (AJ 라이브블로그, 16:50:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284473"
+  },
+  {
+   "time": "01:45",
+   "title_es": "AJ: Spain’s Feijoo urges restraint after US strikes on Cuba",
+   "title_ko": "AJ: 스페인 페이호 — 미 공습 후 '자제' 촉구, 쿠바의 '평화적 이행' 강조",
+   "body_ko": "스페인 차기 총리로 유력한 보수 성향 알베르토 누녜스 페이호가 미국의 대쿠바 공습 이후 '자제'를 촉구하며, 쿠바가 민주주의로의 '평화적 이행'을 이뤄야 한다고 밝혔다. 그는 X(옛 트위터)에 \"우리는 자제와 국제법 존중을 요구한다\"고 썼다. 이어 \"형제의 나라 국민의 자유에 대한 열망은 쿠바의 완전한 민주주의로 이어지는 평화적 이행으로 충족되어야 한다\"고 덧붙였다. (AJ 라이브블로그, 16:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284555"
+  },
+  {
    "time": "01:40",
    "title_es": "AJ: Denmark says US attacks on Cuba ‘not in line with’ international law",
    "title_ko": "AJ: 덴마크 — 미군의 쿠바 공격, 국제법에 부합하지 않아",
@@ -1420,4 +1438,4 @@ window.NEWS_DATA = {
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284843"
   }
  ]
-};
+}

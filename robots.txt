@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cuba-live-kr.vercel.app/sitemap.xml

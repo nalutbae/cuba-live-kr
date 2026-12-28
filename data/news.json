@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T03:14:00+09:00",
+ "updated": "2026-12-29T03:26:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,16 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "03:20",
+   "title_es": "AJ: UK Parliament members call on PM Burnham to condemn US attacks on Cuba",
+   "title_ko": "AJ: 영국 의원들, 번햄 총리에게 미 대쿠바 공격 규탄 촉구",
+   "body_ko": "영국 의원 여러 명이 앤디 번햄 총리에게 미국의 대쿠바 공격을 규탄할 것을 요구하며, 이번 군사행동을 국제법 위반으로 규정했다고 AJ가 전했다. 번햄이 이끄는 노동당의 전 대표 제러미 코빈은 미 공격이 '전혀 도발되지 않은' 것이며 유엔 헌장 위반이라고 스카이뉴스 인터뷰에서 밝혔다. 코빈은 영국 외무장관에게 서한을 보내 '도발 없고, 불법이며, 변호할 수 없는 대쿠바 공격을 규탄하라'고 촉구했다고 말했다. 존 맥도넬 노동당 의원은 번햄 총리가 국제법 준수 의지를 확인하는 데 그치지 말고 공격을 직접 규탄해야 한다고 요구하며, X에 런던 다우닝가 긴급 시위 참여를 호소하는 글을 올렸다. 하원 외교위원장 에밀리 손베리는 스카이뉴스 인터뷰에서 이번 공격이 '국제법 위반'이라며 '정글의 법칙은 있을 수 없다'고 말했다. (AJ 라이브블로그, 18:20:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285370",
+   "x_post": "미국의 완전하고도 도발 없는 쿠바 공격에는 합법적이거나 정당한 것이 없다. 영국 정부는 이를 있는 그대로 규탄해야 한다: 노골적인 국제법 위반이다. — 제러미 코빈(@jeremycorbyn), 2026년 12월 28일"
   },
   {
    "time": "23:58",

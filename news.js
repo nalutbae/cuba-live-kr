@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T05:08:26+09:00",
+ "updated": "2026-12-29T05:18:53+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,32 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "05:10",
+   "title_es": "AJ: Cuban official calls Trump administration’s justification for attacks on Cuba a lie",
+   "title_ko": "AJ: 쿠바 외교차관 \"트럼프 행정부의 공습 명분은 새빨간 거짓말\"",
+   "body_ko": "카를로스 페르난데스 데 코시오 쿠바 외교차관이 아바나 목표물에 대한 미국 정부의 공격 명분을 '거짓말'이라고 일축했다고 AJ가 전했다. 그는 X에 올린 글에서 \"도발받지 않은 군사 침략이라는 명백한 국제 범죄를 저지른 뒤, 카메라 앞에서 쿠바로부터의 임박한 위협, 공격용 무기의 존재, 미국인 보호 필요성을 주장하며 거짓말을 하고도 무사히 넘어가는 미국 정치인들의 행태는 놀랍다\"고 지적했다. 앞서 트럼프 대통령은 쿠바가 '고도로 정교한' 어뢰를 보유해 미국에 직접적인 위협이 된다고 주장했다. (AJ 라이브블로그, 20:10:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285794",
+   "x_post": "도발받지 않은 군사 침략이라는 명백한 국제 범죄를 저지르고도, 미국 정치인들이 카메라 앞에서 쿠바의 임박한 위협, 공격 무기의 존재, 미국인 보호 필요성을 주장하며 거짓말을 늘어놓고 무사히 넘어가는 행태는 실로 놀랍다. — 카를로스 F. 데 코시오 쿠바 외교차관(@CarlosFdeCossio), 2026년 12월 28일",
+   "id": "aj:5285794",
+   "ts": "2026-12-29T05:10:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "05:04",
+   "title_es": "RT: Cuba open to dialogue with US but won't negotiate under threats, Diaz-Canel says",
+   "title_ko": "RT: 디아스카넬 쿠바 대통령 \"미국과 대화 열려있으나 위협 속 협상은 안 해\"",
+   "body_ko": "쿠바는 미국과의 대화에 열려 있으나 압박이나 위협 아래에서는 협상하지 않을 것이라고 미겔 디아스카넬 대통령이 밝혔다고 RT가 전했다. 디아스카넬 대통령은 \"우리는 주권에 대한 존중을 바탕으로 미국 정부와 대등한 입장에서 건설적인 대화를 나눌 용의가 있음을 재확인한다\"고 말했다. 또한 쿠바는 양보하지 않을 것이며 주권을 수호하겠다는 결의도 약화되지 않을 것이라고 강조했다. (RT, 20:04 GMT)",
+   "tag": "쿠바정부",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "x_post": "미겔 디아스카넬 쿠바 대통령: 그 어떤 것도 우리를 양보하게 만들거나, 끝까지 쿠바의 주권과 독립을 수호하겠다는 우리의 결의를 약화시키지 못할 것이다. — Clash Report(@clashreport), 2026년 12월 28일",
+   "id": "rt:8312f4e8bddf",
+   "ts": "2026-12-29T05:04:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
   },
   {
    "time": "05:00",
@@ -24,6 +50,78 @@ window.NEWS_DATA = {
    "id": "aj:5285765",
    "ts": "2026-12-29T05:00:00+09:00",
    "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "04:52",
+   "title_es": "RT: Zakharova ‘shocked’ US attacked Cuba during Christmas",
+   "title_ko": "RT: 러시아 외무부 대변인 \"성탄절에 쿠바 공격 충격적\"",
+   "body_ko": "마리아 자하로바 러시아 외무부 대변인이 쿠바의 주요 명절 중 하나인 성탄절 기간에 미국이 군사 공격을 감행한 데 대해 '충격을 받았다'고 말했다고 RT가 전했다. 자하로바 대변인은 공습 시점을 두고 \"스스로 그리스도에 헌신한다고 말하는 이들이 어떻게 이런 짓을 할 수 있느냐\"고 RT에 밝혔다. 그는 쿠바인들을 '깊이 종교적인 사람들'이라고 묘사하며, 공격이 일어났을 때 많은 이들이 막 교회 예배와 가족 모임을 마치고 돌아온 상태였다고 덧붙였다. (RT, 19:52 GMT)",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "id": "rt:442dc9e6a220",
+   "ts": "2026-12-29T04:52:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "04:50",
+   "title_es": "AJ: Cuban leader joins protest at US embassy in Havana: Report",
+   "title_ko": "AJ: 디아스카넬 쿠바 대통령, 아바나 주쿠바 미국대사관 앞 시위 참여",
+   "body_ko": "미겔 디아스카넬 쿠바 대통령이 미국의 수도 아바나 공습에 항의하며 주쿠바 미국대사관 밖에서 열린 시위에 참여했다고 AFP통신을 인용해 AJ가 전했다. 66세의 디아스카넬 대통령과 부인 리스 쿠에스타, 그리고 다른 쿠바 지도부 인사들은 모두 군복을 입고 아바나 중심부 인근 시위 현장에 합류했다. (AJ 라이브블로그, 19:50:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285731",
+   "id": "aj:5285731",
+   "ts": "2026-12-29T04:50:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "04:49",
+   "title_es": "Adventistas del séptimo día en Cuba llaman a la oración y la solidaridad",
+   "title_ko": "쿠바 제칠일안식일예수재림교회, 기도와 연대 촉구 성명",
+   "body_ko": "쿠바 제칠일안식일예수재림교회가 2026년 12월 28일 아바나에서 공식 성명을 내고, 이날 새벽 쿠바에서 발생한 사건들에 맞서 교회에 기도로 연대할 것을 촉구했다. 단체 대표인 알도 호엘 페레스 레예스 목사가 서명한 성명은 신자들에게 \"집에 머물며 기도하고 외출과 위험 노출을 피하라\"고 권고했다. 또한 정교분리 원칙을 재확인하며 교회의 사명이 '인간에게 평화와 희망의 메시지를 전하는 것'이라고 강조했다. 성명은 \"필요한 형제, 가족, 이웃과 빵과 물을 나누자\"며 연대를 호소하고 전 세계 신앙 공동체에 쿠바 교회와 국민을 위한 기도를 요청했다. (쿠바 현지 12월 28일 15:49)",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1549",
+   "id": "cd:2036699",
+   "ts": "2026-12-29T04:49:31+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "04:43",
+   "title_es": "Sheinbaum reafirma postura de México tras conversar con Guterres y Díaz-Canel",
+   "title_ko": "셰인바움 멕시코 대통령, 구테흐스·디아스카넬과 통화…'평화·대화' 지지",
+   "body_ko": "클라우디아 셰인바움 멕시코 대통령이 안토니우 구테흐스 유엔 사무총장 및 미겔 디아스카넬 쿠바 대통령과 전화 통화를 하고, 평화와 대화를 우선시하기 위한 유엔 안전보장이사회(안보리) 회의 소집을 지지하며 멕시코의 입장을 재확인했다고 밝혔다. 셰인바움 대통령은 \"멕시코는 언제나 평화 구축, 불개입, 민족의 주권에 대한 절대적 존중에 기반한 외교 정책을 추진한다\"고 말했다. (쿠바 현지 12월 28일 15:43)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1543",
+   "id": "cd:2036697",
+   "ts": "2026-12-29T04:43:18+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "04:41",
+   "title_es": "Camagüey se moviliza bajo la lluvia en acto de reafirmación revolucionaria",
+   "title_ko": "카마구에이 주민들 빗속 결집…미 공격 규탄·혁명 지지 집회",
+   "body_ko": "빗속에서 카마구에이 주민들이 카리다드 광장(Plaza de la Caridad)에 집결해 혁명 재확인 행사에 참여했다. 이 광장은 피델 카스트로가 '자유의 호송대(Caravana de la Libertad)'를 이끌고 도착했던 도시의 상징적 장소다. 이날 집회에는 현지 당과 정부 주요 인사들도 참석했다. 참가자들은 이 역사적 공간에서 미국 정부의 대쿠바 공격을 규탄하고 국가 주권과 독립에 대한 지지를 재확인했다. (쿠바 현지 12월 28일 15:41)",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1541",
+   "id": "cd:2036695",
+   "ts": "2026-12-29T04:41:58+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "04:40",
+   "title_es": "AJ: Democratic Representative Ro Khanna urges Congress to impeach Trump",
+   "title_ko": "AJ: 미 민주당 로 카나 하원의원, 의회에 트럼프 탄핵 촉구",
+   "body_ko": "미국 민주당 소속 로 카나 하원의원이 1월 민주당이 의회 양원을 장악했을 때 가장 먼저 해야 할 일은 트럼프 대통령을 탄핵하는 것이라고 밝혔다고 AJ가 전했다. 카나 의원은 X에 게시한 영상 메시지에서 '우리는 전 세계에서 불법적이고 비도덕적인 군사 공격을 저지르는 대통령을 미국 국민이 용납하지 않는다는 점을 보여줘야 한다'고 말했다. (AJ 라이브블로그, 19:40:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285742",
+   "id": "aj:5285742",
+   "ts": "2026-12-29T04:40:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
   },
   {
    "time": "04:30",
@@ -52,38 +150,14 @@ window.NEWS_DATA = {
   {
    "time": "04:24",
    "title_es": "Pueblo habanero se concentra en la Tribuna Antimperialista en rechazo a la agresión militar de EEUU contra Cuba",
-   "title_ko": "아바나 주민들 — 반제국주의 단상에 모여 미국의 군사 공격 규탄",
-   "body_ko": "아바나 시민들이 12월 28일 새벽 미국의 쿠바 군사 공격에 반대하기 위해 호세 마르티 반제국주의 단상에 결집했다고 밝혔다. 수천 명의 아바나 주민들이 쿠바 국기를 들고 국가 주권 지지 구호를 외치며 모였다. 미국 대사관 건물 앞에서 열린 이 대중적 동원은 미국의 공격을 규탄하고 혁명정부 선언을 지지하는 자리로 마련됐다. 이번 재확인 행사는 혁명 승리 68주년을 앞두고 전국 모든 주에서 동시에 진행됐다. 참가자들은 외부의 공격에 맞서 쿠바의 주권과 독립을 수호하겠다는 의지를 표명했다. (쿠바 현지 12월 28일 15:24)",
-   "tag": "현장",
+   "title_ko": "아바나 시민 수천 명 반제국주의 광장 집결…미 군사 공격 규탄",
+   "body_ko": "수천 명의 아바나 주민이 이날 오후 호세 마르티 반제국주의 광장(Tribuna Antimperialista José Martí)에 모였다. 쿠바 사회 각계 대표들은 쿠바 국기와 국가 주권을 지지하는 구호를 들고 참석했다. 미국대사관 맞은편에 자리한 이 공간은 쿠바에 가해진 군사 공격을 거부하고 혁명정부 선언을 지지하는 대중 동원의 장이 됐다. 이번 결집은 혁명 승리 68주년을 앞두고 쿠바 전역의 모든 주에서 동시에 진행됐다. 참가자들은 외부 침략에 맞서 쿠바의 주권과 독립 수호를 지지했다. (쿠바 현지 12월 28일 15:24)",
+   "tag": "시민사회",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1524",
    "id": "cd:2036684",
    "ts": "2026-12-29T04:24:36+09:00",
-   "model": "gemini:gemini-3.5-flash-lite"
-  },
-  {
-   "time": "04:18",
-   "title_es": "Reafirman pinareños su vocación de paz ante ataque de Estados Unidos",
-   "title_ko": "피나르델리오 주민들 — 미국의 공격에 맞서 평화 수호 의지 재확인",
-   "body_ko": "쿠바 공산당(PCC) 야밀레트 라모스 코르데로 제1서기는 12월 26일 '우리는 전쟁을 원하지 않는 평화의 민족'이라며, 수백 명의 피나르델리오 주민들이 피나르델리오 시티의 독립공원과 그 외 지역에서 이러한 입장을 재확인했다고 밝혔다. (쿠바 현지 12월 28일 15:18)",
-   "tag": "현장",
-   "src": "cubadebate",
-   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1518",
-   "id": "cd:2036682",
-   "ts": "2026-12-29T04:18:55+09:00",
-   "model": "gemini:gemini-3.5-flash-lite"
-  },
-  {
-   "time": "04:15",
-   "title_es": "Más de 60 ciudades de Estados Unidos se movilizan contra la agresión militar a Cuba",
-   "title_ko": "미국 60여 개 도시 — 대쿠바 군사 공격 규탄 긴급 시위 돌입",
-   "body_ko": "미국의 사회·정치·평화운동 단체들이 도널드 트럼프 대통령이 지시한 쿠바 군사 공격을 규탄하기 위해 '쿠바에 대한 전쟁 반대!'를 구호로 내걸고 12월 28일 긴급 시위를 소집했다고 밝혔다. 이번 시위에는 이날 오후 6시 백악관 앞 집회가 포함되며, 코드핑크(CODEPINK), 평화를위한목사들, 쿠바계를위한쿠바인, 앤서(ANSWER) 연합, 더피플스포럼, 사회주의해방당(PSL) 등이 참여했다. 성명에 따르면 이코노미스트와 유고브의 여론조사 결과 미국인의 58%가 쿠바 통제를 위한 군사력 사용을 거부했으며, 지지율은 17%에 불과했다. 또한 10만 명 이상이 쿠바에 대한 군사적 공격을 저지하기 위한 의회 청원 운동을 지지했다. (쿠바 현지 12월 28일 15:15)",
-   "tag": "시민사회",
-   "src": "cubadebate",
-   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1515",
-   "id": "cd:2036680",
-   "ts": "2026-12-29T04:15:03+09:00",
-   "model": "gemini:gemini-3.5-flash-lite"
+   "model": "gemini:gemini-3.8-flash"
   },
   {
    "time": "04:10",

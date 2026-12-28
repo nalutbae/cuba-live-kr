@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T03:38:00+09:00",
+ "updated": "2026-12-29T03:49:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,16 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "03:40",
+   "title_es": "AJ: New York Mayor Mamdani says he discussed strikes on Cuba with UN chief Guterres",
+   "title_ko": "AJ: 조란 맘다니 뉴욕시장 — 구테흐스 유엔 사무총장과 쿠바 공습 논의",
+   "body_ko": "조란 맘다니 뉴욕시장이 이날 아침 유엔 사무총장 안토니우 구테흐스와 미국의 대쿠바 공습과 봉쇄를 논의했다고 밝혔다고 AJ가 전했다. 맘다니 시장은 X(트위터)에 올린 글에서 '이번 불법 공격을 가장 강력한 언어로 규탄한다'며 미국의 대쿠바 군사행동의 즉각 중단을 촉구했다. 그는 '우리는 폭격뿐 아니라 연방정부의 점점 강화되는 대쿠바 봉쇄가 초래한 끔찍한 결과에 대해서도 논의했다'며, 그 조치들로 '가정은 전기와 식량 없이, 병원은 전력과 생명을 살리는 의료 물자 없이 방치됐고, 영아 사망률이 급증했다'고 지적했다. 이어 '지난밤 우리 연방정부는 전쟁 행위이자 명백한 국제법 위반인 쿠바 폭격을 감행했다'며 '이 군사행동은 즉시 종료되어야 한다. 오늘 아침 나는 안토니우 구테흐스 유엔 사무총장을 만났다…'라고 덧붙였다. (AJ 라이브블로그, 18:40:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285562",
+   "x_post": "지난밤 우리 연방정부는 전쟁 행위이자 명백한 국제법 위반인 쿠바 폭격을 감행했다. 이 불법 공격을 가장 강력한 언어로 규탄한다. 이 군사행동은 즉시 종료되어야 한다. 오늘 아침 나는 안토니우 구테흐스 유엔 사무총장을 만났다… — 조란 크와메 맘다니 뉴욕시장(@NYCMayor), 2026년 12월 28일"
   },
   {
    "time": "03:30",

@@ -73,6 +73,8 @@ h2{font-size:16.5px;margin:6px 0 6px;line-height:1.45}
 .xpost{margin:10px 0;border-left:3px solid #2f9df0;background:var(--card);border:1px solid var(--line);border-left:3px solid #2f9df0;border-radius:8px;padding:10px 12px;font-size:13px;color:var(--text);white-space:pre-wrap}
 .xpost .xlabel{font-size:11px;color:#2f9df0;font-weight:700;letter-spacing:.05em;margin-bottom:4px}
 .src{margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:11px;color:var(--dim);letter-spacing:.02em}
+.src a.view{display:inline-block;margin-left:8px;padding:2px 9px;border:1px solid var(--line);border-radius:999px;font-size:10.5px;color:var(--accent);text-decoration:none;vertical-align:1px;white-space:nowrap}
+.src a.view:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
 aside{align-self:start;position:sticky;top:86px;display:flex;flex-direction:column;gap:14px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
 .panel h3{font-size:13px;letter-spacing:.08em;color:var(--accent);margin-bottom:10px}
@@ -166,7 +168,7 @@ for (const it of d.items) {
     <div class="body">${esc(it.body_ko)}</div>
     ${(it.media||[]).map(m=>`<figure class="media"><img src="${esc(m.src)}" alt="${esc(m.caption||'')}" loading="lazy"><figcaption class="cap">${esc(m.caption||'')}</figcaption></figure>`).join('')}
     ${it.x_post?`<div class="xpost"><div class="xlabel">X 게시물 · 번역</div>${esc(it.x_post)}</div>`:''}
-    <div class="src">출처: ${esc(({cubadebate:'Cubadebate (쿠바 국영매체)',aljazeera:'Al Jazeera',rt:'RT (러시아 국영매체)'})[it.src]||it.src||'Cubadebate (쿠바 국영매체)')}</div>`;
+    <div class="src">출처: ${esc(({cubadebate:'Cubadebate (쿠바 국영매체)',aljazeera:'Al Jazeera',rt:'RT (러시아 국영매체)'})[it.src]||it.src||'Cubadebate (쿠바 국영매체)')}<a class="view" href="${esc(it.source_url||'#')}" target="_blank" rel="noopener noreferrer">직접 보기 ↗</a></div>`;
   tl.appendChild(el);
 }
 const btn=document.getElementById('themeBtn');

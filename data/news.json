@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T22:53:00+09:00",
+ "updated": "2026-12-28T23:05:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,33 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:03",
+   "title_es": "AJ: Cuba calls on international community to defend international law",
+   "title_ko": "AJ: 쿠바 외교장관 “국제법을 지키기 위해 국제사회가 나서야” — 자위권 강조",
+   "body_ko": "쿠바 외무장관 브루노 로드리게스가 미 공습 이후 아바나에서 생중계 기자회견을 열고, 쿠바는 “어떤 침략에도 군사적으로 대응할 것”이라 경고하며 “평화 수호를 위한 동원”을 촉구했다. 로드리게스 장관은 “쿠바는 자위권을 가지고 있다”고 밝혔다. (AJ 라이브블로그, 14:03:47 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284576"
+  },
+  {
+   "time": "23:03",
+   "title_es": "RT: US attacks Cuba: Moscow responds, Havana defiant as Global South reacts",
+   "title_ko": "RT 업데이트: 미 대사관 대피령·마크롱 ‘국제법 위반’·영국 작전 불참 재확인",
+   "body_ko": "RT가 28일 오후(GMT) 추가 업데이트를 반영했다. ① 미 국무부는 쿠바 주재 미국대사관이 모든 미국 시민에게 “현장에 머물며 눈에 띄지 말라”고 경고했으며, 28~29일과 1월 1일까지 정기 영사 업무를 중단한다고 밝혔다(비상 서비스는 유지). ② 에마뉘엘 마크롱 프랑스 대통령은 미국의 군사행동이 “국제법 위반”이라며 자제를 촉구했으나, 쿠바 정부를 ‘아바나 정권’으로 지칭하며 쿠바 국민의 “자유와 번영에 대한 열망”에 응답하라고 촉구했다. ③ 영국 정부는 “우리는 미 군사작전에 관여하지 않았다”고 재확인하고, 대쿠바 금수조치 반대 입장을 유지하며 추가 긴장 고조를 막는 데 집중하겠다고 밝혔다. ④ 아바나 해군 조선소 피해 현장 사진이 공개됐다(AP·신화통신 제공 사진은 재배포 불가). ⑤ 폭발 순간으로 보이는 영상이 소셜미디어를 통해 공개됐다.",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "23:00",
+   "title_es": "AJ: Attack on Cuba has broad implications for Latin America",
+   "title_ko": "AJ 분석: 쿠바 공격은 라틴아메리카 전역을 재편할 지정학적 사안 — ‘미주 방패’ 시험대",
+   "body_ko": "영국왕립합동군사연구소(RUSI) 선임연구원이자 부제독 출신인 이그나시오 마르도네스가 AJ에 “이번 쿠바 공격은 라틴아메리카 전역의 정치·전략적 정렬을 재편할 수 있는 지정학적 사안”이라고 말했다. 그는 공격 시점이 미국 주도의 서반구 연합 ‘미주 방패(Shield of the Americas)’ — 2026년 3월 출범한 마약·초국가적 범죄 대응 연합 — 회의를 하루 앞둔 시점이라는 점이 특히 중요하다고 지적했다. 다음 회의는 화요일 마러라고에서 열릴 예정이다. 마르도네스는 “이 이니셔티브는 이제 근본적인 정치·전략 시험대에 올랐다”며 “참가 정부들은 최신 미 군사행동에 대한 입장을 정해야 하는 과제에 직면할 것”이라고 말했다. 이어 “‘미주 방패’가 역내 안보 협력 메커니즘으로 남을 것인가, 아니면 서반구에서 워싱턴의 광범위한 전략적 목표를 지지하는 지정학적 연합으로 변모할 것인가”라고 물었다. (AJ 라이브블로그, 14:00:00 UTC, 페데리카 마르시 기자)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284308"
   },
   {
    "time": "22:50",

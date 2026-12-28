@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T23:22:12+09:00",
+ "updated": "2026-12-28T23:33:06+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,33 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:30",
+   "title_es": "AJ: Cuba’s president calls for global support after ‘unjustified’ US attacks",
+   "title_ko": "AJ: 디아스카넬 대통령, '부당한' 공격 규탄 — 국제사회 지지·유엔 중재 촉구",
+   "body_ko": "미겔 디아스카넬 쿠바 대통령이 미국의 공격을 규탄하며, 쿠바는 미국을 자극할 의사가 없으며 쿠바가 직접적 위협이 아니라고 밝혔다고 AJ(테레사 보 기자)가 전했다. 디아스카넬 대통령은 세계 각국에 쿠바에 대한 지지를 호소하고, 유엔이 중재에 나서줄 것을 요청했다. 쿠바 내부는 20시간에 달하는 정전으로 인터넷과 전기가 끊긴 상태이며, 쿠바 정부는 국민에게 '반제국주의 집회(anti-imperialist tribute)' 장소로 모일 것을 요청했다. 야권 인사로 역사학자·정치활동가인 마누엘 쿠에스타 모루아가 월요일 새벽 구금돼 수감됐다고 전했다. 잔해를 수색하는 군인들을 휴대전화로 촬영하는 주민의 모습도 전해졌다(AFP 사진, 재배포 불가). (AJ 라이브블로그, 14:30:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284457"
+  },
+  {
+   "time": "23:20",
+   "title_es": "AJ: Presidency ‘not a licence to wage war on a whim’, says US Senate Democratic leader",
+   "title_ko": "AJ: 슈머 상원 민주당 원내대표 — '대통령직은 변덕으로 전쟁 벌일 면허 아니다'",
+   "body_ko": "미 상원 민주당 원내대표 척 슈머가 트럼프의 쿠바 공격 결정을 규탄하며, “무모한 군사적 모험주의가 이웃 나라를 아무런 사전 증거도 없이 공격하는 지경에 이르렀다”고 비판했다. 그는 X에 “나도, 의회도 협의받지 못했고, 대통령은 공격을 감행하기 전 미국 국민에게 아무런 설명도 하지 않았다”고 밝혔다. 이어 “대통령직은 변덕으로 전쟁을 벌일 면허가 아니다. 1월 3일부터 도널드 트럼프는 매우 다른 미국 상원을 마주하게 될 것”이라고 말했다 — 신임 의회가 소집되는 날을 가리킨 것이다. (AJ 라이브블로그, 14:20:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284451"
+  },
+  {
+   "time": "23:18",
+   "title_es": "AJ: Foreign minister says no ‘offensive weaponry’ at military site struck",
+   "title_ko": "AJ: 쿠바 외교장관 — 공습당한 군사시설에 '공격용 무기' 없었다",
+   "body_ko": "브루노 로드리게스 쿠바 외교장관이 미군이 새벽에 공격한 시설에는 공격용 군사장비가 없었다고 밝혔다. 그는 “쿠바는 독립·주권·영토보전을 방어할 모든 권리가 있다”며, 정부는 “쿠바가 미국 영토를 공격할 목적으로 공격용 무기를 개발하거나 취득하지 않았다”고 분명히 선언했다고 전했다. (AJ 라이브블로그, 14:18:28 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284635"
   },
   {
    "time": "23:11",

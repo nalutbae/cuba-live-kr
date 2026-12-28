@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T04:05:00+09:00",
+ "updated": "2026-12-29T04:15:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,26 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "04:10",
+   "title_es": "AJ: Democratic Party vows action against Trump administration over US strikes in Cuba",
+   "title_ko": "AJ: 미 민주당 — ‘통제 불능 행정부’에 맞서 의회 다수당으로 대응 예고",
+   "body_ko": "하원 민주당이 트럼프 행정부에 맞서 쿠바 군사시설 공습에 대응해 ‘통제 불능의 이 행정부를 막겠다’고 경고했다고 AJ가 전했다. 민주당은 11월 2026년 중간선거에서 트럼프 대통령의 공화당이 대패한 데 이어 내달 1월 3일부터 연방의회 양원에서 다수당이 된다. 앞서 척 슈머 상원 민주당 원내대표(차기 상원 다수당 대표)는 공습을 규탄하며 ‘대통령직은 변덕으로 전쟁을 벌일 수 있는 면허가 아니다’라고 말했다. 슈머는 X에 별도 성명을 내고 ‘모든 상원의원에 대한 즉각적인 브리핑’을 요구하며, 민주당이 ‘트럼프에게 대쿠바 적대행위에서 병력을 철수시키도록 지시하는 전쟁권한 결의안을 즉시 제출할 것’이라고 밝혔다. 또 ‘민주당은 이 행정부에 책임을 묻고 무모한 외교정책을 견제할 것’이라고 덧붙였다. (AJ 라이브블로그, 19:10:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285631",
+   "x_post": "트럼프와 루비오는 오늘 한 시간 분량의 기자회견에서 자신들의 최신 불법 전쟁에 대한 정당성을 제시하지 못했다. 민주당은 이 행정부에 책임을 묻고, 오직 트럼프의 변덕스럽고 비이성적인 행태에 좌우되는 무모한 외교정책을 견제할 것이다. — 척 슈머 상원의원(@SenSchumer), 2026년 12월 28일"
+  },
+  {
+   "time": "04:03",
+   "title_es": "AJ: Trump hails Cuba strike as ‘very popular’, condemns Macron for opposing strikes",
+   "title_ko": "AJ: 트럼프 — 쿠바 공습은 ‘매우 인기 있는 조치’…마크롱 프랑스 대통령 비난",
+   "body_ko": "트럼프 대통령은 쿠바 공격이 미국 내, 특히 히스패닉 커뮤니티에서 ‘매우 인기 있다’고 주장하며, 공습을 비난한 에마뉘엘 마크롱 프랑스 대통령을 비판했다고 AJ가 전했다. 트럼프는 트루스소셜에 “곧 전직 대통령이 될 에마뉘엘 마크롱은, 프랑스는 쿠바와 아무런 상관이 없고 앞으로도 없을 것인데 공습에 반대했다. 왜 프랑스가 미국의 중요한 이익, 이 경우 국경에서 90마일 떨어진 사안에 간섭하는가”라고 썼다. 또 “에마뉘엘은 지금 벌어지고 있는 것처럼 보이는 프랑스 혁명에나 집중해야지, 쿠바에 신경 쓸 때가 아니다. 쿠바계 미국인들과 온갖 히스패닉들은 마이애미 거리에서 기쁨에 겨워 춤을 추고 있다 — 그럴 만도 하다!”라고 적었다. (AJ 라이브블로그, 19:03:47 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285704",
+   "x_post": "곧 전직 대통령이 될 에마뉘엘 마크롱은, 프랑스는 쿠바와 아무런 상관이 없고 앞으로도 없을 것인데 공습에 반대했다. 왜 프랑스가 미국의 중요한 이익, 이 경우 국경에서 90마일 떨어진 사안에 간섭하는가. 에마뉘엘은 지금 벌어지는 것처럼 보이는 프랑스 혁명에나 집중해야지, 쿠바에 신경 쓸 때가 아니다. 쿠바계 미국인들과 온갖 히스패닉들은 마이애미 거리에서 기쁨에 겨워 춤을 추고 있다 — 그럴 만도 하다! — 도널드 트럼프(트루스소셜), 2026년 12월 28일"
   },
   {
    "time": "04:00",

@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T01:55:00+09:00",
+ "updated": "2026-12-29T02:05:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,24 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "02:00",
+   "title_es": "AJ: South Korea raises travel advisory for Cuba",
+   "title_ko": "AJ: 한국, 쿠바 여행경보 3단계로 격상 — 자국민 철수 촉구",
+   "body_ko": "한국 외교부가 미국의 대쿠바 공습 이후 쿠바에 대한 여행경보를 3단계(철수 권고)로 격상하고, 현지 체류 한국 국민의 보호를 위한 태스크포스를 가동했다고 밝혔다. 외교부에 따르면 현재 쿠바에는 외교관과 그 가족을 제외하고 약 20명의 한국 국민이 체류 중이다. (AJ 라이브블로그, 17:00:00 UTC)",
+   "tag": "한국",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284404"
+  },
+  {
+   "time": "01:55",
+   "title_es": "AJ: Cuban government press conference shows ‘position of defiance’",
+   "title_ko": "AJ: 쿠바 정부 기자회견, ‘저항의 자세’ 드러내 — 조지타운대 교수 분석",
+   "body_ko": "카타르 조지타운대 폴 머스그레이브 교수는 AJ에 앞서 열린 쿠바 정부 기자회견이 \"슬프게도 쿠바 정부의 예측 가능한 반응\"이었다고 평가했다. 그는 \"오늘 아침 고위 관리들이 ‘조국이냐 죽음이냐(patria o muerte)’라고 말하는 것을 들었고, 오늘은 저항의 입장, 미국에 맞서는 입장, 공산 쿠바의 존재 내내 이어진 투쟁의 지속에 대한 더 자세한 설명을 듣고 있다\"고 말했다. 그는 쿠바 정부가 \"지금은 대화할 때가 아니라 저항할 때\"라는 생각에 기반해 있으며, 쿠바가 \"미국의 침략에 맞서 하나로 뭉쳤음\"을 보여줘야 할 때라고 판단하고 있어 이를 두 배로 밀어붙일 것이라고 덧붙였다. (AJ 라이브블로그, 16:55:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284648"
   },
   {
    "time": "01:50",
@@ -38,6 +56,15 @@
    "tag": "국제반응",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284673"
+  },
+  {
+   "time": "01:40",
+   "title_es": "Guterres condena ataque de EE. UU. contra Cuba y pide diálogo y desescalada",
+   "title_ko": "구테흐스 유엔 사무총장 — 미국의 대쿠바 공격 규탄, 대화·긴장 완화 촉구",
+   "body_ko": "안토니우 구테흐스 유엔 사무총장은 28일 새벽 미국이 쿠바에 대해 군사 공격을 감행한 데 대해 이를 규탄하며 국제법 위반이라고 밝혔다. 그는 유엔 헌장이 어떤 국가의 영토 보전이나 정치적 독립에 대한 무력 위협·사용을 금지한다고 상기시키며, 추가 확전을 피하는 것이 필수적이라고 강조했다. 또한 모든 당사자에게 최대한의 자제를 발휘하고 추가 군사행동을 삼가며, 특히 인도주의 상황 악화를 고려할 때 즉각적인 긴장 완화 조치를 취할 것을 촉구했다. 미국과 쿠바가 대화와 평화적 수단으로 차이를 해결할 것을 촉구하며, \"우리 세계에 필요한 마지막 것은 또 하나의 군사적 대결\"이라며 \"앞으로의 길은 긴장 완화, 대화, 외교\"라고 밝혔다. (Cubadebate, 쿠바 현지 12:40)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "01:35",

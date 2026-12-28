@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T02:29:35+09:00",
+ "updated": "2026-12-29T02:41:13+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -1039,6 +1039,15 @@
    "tag": "현장",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "02:30",
+   "title_es": "AJ: WATCH: Cubans in Miami celebrate US strikes on Cuba",
+   "title_ko": "AJ: 마이애미의 쿠바인들, 미 공습 축하 — 거리로 나와 '자유 쿠바 만세'",
+   "body_ko": "미국의 쿠바 공습에 대한 국제사회의 규탄이 이어지는 가운데, 마이애미의 쿠바인 일부가 거리로 나와 공습을 축하했다고 AJ가 전했다. '자유 쿠바 만세(Long live free Cuba)'라는 구호가 들렸으며, AJ는 현장 영상을 공개했다. (AJ 라이브블로그, 17:30:00 UTC)",
+   "tag": "미국사회",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285360"
   },
   {
    "time": "02:25",

@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T22:41:00+09:00",
+ "updated": "2026-12-28T22:53:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,15 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:50",
+   "title_es": "AJ: Photos: Aftermath of US air strikes on Cuba",
+   "title_ko": "AJ 사진: 미 공습 이후 — 잔해 수색·F-35 32발·부상자 1명",
+   "body_ko": "AJ가 미 공습 이후 현장 사진을 공개했다. 구조팀이 표적이 된 군산군복합시설 잔해를 수색하는 모습(AFP), 트럼프 대통령이 이번 공격에 F-35 전투기에서 32발의 공습이 이루어졌다고 밝힌 내용(AFP), 디아스카넬 쿠바 대통령이 '비겁한' 미 공격으로 1명이 부상했다고 밝힌 내용(AFP), 미국 국민들에게 정부가 그들을 또 다른 전쟁으로 끌어들이려 하고 있다고 경고하는 내용(Ramon Espinosa/AP)이 포함됐다. (AFP·AP 사진 라이선스상 재배포 불가 — 원문 링크 참조)",
+   "tag": "현장",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284449"
   },
   {
    "time": "22:40",
@@ -29,6 +38,15 @@
    "tag": "종합",
    "src": "aljazeera",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284194"
+  },
+  {
+   "time": "22:28",
+   "title_es": "Asamblea Nacional del Poder Popular: La Patria convoca en esta hora crucial",
+   "title_ko": "쿠바 전국인민권력회: “조국은 이 결정적 순간에 부른다” — 공습 규탄·저항 선언",
+   "body_ko": "쿠바 전국인민권력회(ANPP) 소속 의원들이 성명을 내고 미 군용기가 레글라 구 카사블랑카의 군 기업체제 시설(인구 밀집 지역)을 공격해 시설 인프라에 피해를 입힌 것을 전 세계에 고발했다. 의원단은 이를 쿠바의 주권·영토 보전, 국제법과 유엔헌장을 위반한 정당화될 수 없는 공격이자, 2026년 내내 미국 정부가 '최대 압력'과 집단 처벌 정책의 일환으로 가해 온 공격적 고조의 일부라고 규정했다. 28일 혁명정부 성명을 지지하며 이번 공격이 '제한적이지만 전적으로 정당화될 수 없으며' 쿠바는 평화를 사랑하는 나라로서 군사적 확전을 피하기 위해 모든 것을 다할 것이라고 밝혔다. 또 2014년 아바나에서 셀락(CELAC) 정상들이 채택한 '라틴아메리카·카리브해 평화의 지대 선언' 위반이자 역내·세계 안정을 위협한다고 지적하며, 국제·지역 의회기구와 각국 의회, 특히 미 의회와 국제사회에 이 '범죄 행위'를 규탄하고 평화 수호에 나서 달라고 촉구했다. 17일 채택된 ANPP 선언을 재확인하며 '주권 조국은 스스로를 지킨다'고 강조했다. 성명은 '조국이냐 죽음이냐. 우리는 승리할 것이다!'로 끝맺었다.",
+   "tag": "쿠바정부",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "22:25",
@@ -328,6 +346,15 @@
    "x_post": "멕시코는 군사 개입을 포함한 무력의 위협이나 사용을 단호히 거부하며, 오늘 쿠바 영토에서 발생한 군사 공격에 깊은 우려를 표합니다. 우리는 대화와 외교를 우선시할 것을 촉구합니다. — 로베르토 벨라스코 알바레스(@r_velascoa), 2026년 12월 28일",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "19:55",
+   "title_es": "Alemania pide “evitar una nueva escalada militar”",
+   "title_ko": "독일 정부: “새로운 군사적 확전을 피해야” — 국제법상 정당성 정보 부족",
+   "body_ko": "독일 정부는 현 시점에서 국제법에 따라 미국의 대쿠바 공격을 정당화할 충분한 정보가 없다고 밝히고, 쿠바에서의 확전을 피할 것을 촉구했다. 슈테판 코르넬리우스 정부 대변인은 성명에서 '정부는 현재 이 경우 군사적 개입이 국제법상 정당화된다고 볼 수 있는 충분한 정보를 보유하고 있지 않다'고 밝혔다. 프리드리히 메르츠 총리가 이끄는 독일 정부는 무력 사용 금지와 각국의 주권·영토 보전 존중이 명시된 유엔헌장에 따라 행동한다고 강조하며, 미국이 동맹국들에게 이번 군사행동의 배경과 이유를 설명할 것이라는 전제에 서 있다고 덧붙였다. 코르넬리우스 대변인은 '새로운 군사적 확전을 피하고 외교적 경로를 통한 긴장 완화에 기여할 것'을 촉구했으며, 베를린은 이를 위해 동맹국들과 접촉 중이라고 밝혔다.",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "19:51",

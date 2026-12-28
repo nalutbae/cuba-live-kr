@@ -1,7 +1,7 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T22:27:00+09:00",
- "timezone_note": "시각은 한국시간(KST, UTC+9). 원문(쿠바 현지 시각, UTC-4) +13시간 변환.",
+ "updated": "2026-12-28T22:41:00+09:00",
+ "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
    "time": "발표",
@@ -11,6 +11,24 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:40",
+   "title_es": "AJ: ‘What is going to come after this?’",
+   "title_ko": "마이애미 애널리스트: “이 다음엔 무슨 일이 일어날까” — 쿠바계 공동체 촉각",
+   "body_ko": "마이애미 리틀하바나에 10년간 거주한 중남미 분석가 로버트 발렌시아가 AJ에 “감정이 격해지고 있다”고 말했다. 그는 “주(州)의 다른 지역에서는 많은 쿠바인들이 지금 목격한 것을 큰 흥분과 기쁨으로 축하하고 있다”며 “그들 중 많은 이들이 이번 공격이 쿠바의 정권 교체라는, 그들이 바라는 절대적 변화의 첫 균열이 되기를 기대하는 것으로 보인다. 하지만 우리가 파악해야 할 뉘앙스가 많다 — 이 다음엔 무슨 일이 일어날까”라고 말했다. 그는 쿠바 군부가 경제의 약 40%를 장악하고 있어 사회주의 정권 전복에 나설 유인이 없다고 지적하며, “절대적이고 신속한 정권 교체는 곧바로 일어나지 않을 것”이라고 덧붙였다.",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284223"
+  },
+  {
+   "time": "22:30",
+   "title_es": "AJ: If you’re just joining us",
+   "title_ko": "AJ 속보 정리: 쿠바 총리 “비겁하고 부당”… 러·중·서방 규탄",
+   "body_ko": "AJ 라이브블로그 요약: 마누엘 마레로 크루스 쿠바 총리는 미국의 공격을 “평화를 사랑하는 국가”에 대한 “비겁하고, 정당하지 않으며, 용납할 수 없는” 행위라고 비난했다. 러시아·중국과 여러 서방 국가들은 미국의 군사행동을 규탄하며 국제법상 합법성에 의문을 제기하고 자제를 촉구했다. 아바나는 미국 국민들에게 트럼프 행정부가 “막대한 인명 손실을 초래할 또 다른 전쟁으로 그들을 끌어들이려 하고 있다”고 경고했다. 디아스카넬 대통령은 이번 공격으로 1명이 부상했다며 “쿠바는 미국을 공격할 공격용 무기를 보유하거나 개발한 적이 없다”고 강조했다. 압바스 아라그치 이란 외무장관은 미국을 “국제 평화와 안보에 대한 중대하고 시급한 위협”이라고 규정했다. 에브라힘 아지지 이란 의회 국가안보외교정책위원장은 이번 공습이 트럼프가 “이란에서의 패배라는 교착 상태에서 벗어나려는” 시도라고 말했다.",
+   "tag": "종합",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284194"
   },
   {
    "time": "22:25",

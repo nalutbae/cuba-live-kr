@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T21:35:00+09:00",
+ "updated": "2026-12-28T21:45:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 원문(쿠바 현지 시각, UTC-4) +13시간 변환.",
  "items": [
   {
@@ -11,6 +11,33 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "21:25",
+   "title_es": "AJ: Mexico’s Sheinbaum expresses firm opposition to US attack on Cuba",
+   "title_ko": "멕시코 셰인바움 대통령: 미국의 대쿠바 공격에 단호히 반대",
+   "body_ko": "클라우디아 셰인바움 멕시코 대통령이 쿠바에 대한 미국의 군사 공격에 단호히 반대한다는 입장을 밝혔다. 셰인바움 대통령은 성명에서 '쿠바의 주권과 영토 보전에 대한 무조건적 존중'과 '평화를 위협하는 모든 행동의 중단'을 요구했다. 그는 '무력이 법을 대체할 수 없고, 무기가 평화에 우선할 수 없다'고 말했다. 멕시코는 전통적으로 쿠바와 긴밀한 관계를 유지해 왔다.",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284195"
+  },
+  {
+   "time": "21:25",
+   "title_es": "AJ: Spain minister blasts US ‘imperialist agenda’ after Cuba attack",
+   "title_ko": "스페인 장관: 쿠바 공격은 '국제법의 중대한 위반'… 트럼프의 '제국주의 의제' 규탄",
+   "body_ko": "스페인의 모니카 가르시아 퇴임 예정 보건장관이 미국의 공습을 '민간인에게 더 많은 고통만 가져올 국제법의 중대한 위반'이라고 비판했다. 그는 X에 '봉쇄, 위협, 폭탄은 민주주의 수호와는 거리가 멀다. 트럼프의 제국주의 의제에 맞서 우리는 평화, 대화, 인권과 민족들의 주권을 방어한다'고 썼다. 트럼프 행정부는 2월 이란 공격에 대한 마드리드의 공개적 반대 이후 스페인의 퇴임 예정 사회주의 정부와 껄끄러운 관계를 이어왔다.",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284184"
+  },
+  {
+   "time": "21:20",
+   "title_es": "AJ: Cuba’s envoy to France slams US attack as ‘shameful crime’",
+   "title_ko": "주프랑스 쿠바 대사: 미국의 공격은 '부끄러운 범죄'",
+   "body_ko": "유리엘키스 사르두이 마르티네스 주프랑스 쿠바대사가 프랑스 BFMTV와의 인터뷰에서 미국의 '도발되지 않은' 공격을 '부끄러운 범죄'라고 비난하고, 국제사회가 미국이 자행한 '군사적 침략'을 거부하고 규탄할 것을 촉구했다. 그는 '자유롭고 독립적인 국가 쿠바에 대한 군사적 침략이 있었다. 우리는 이를 가장 강력한 어조로 규탄한다'고 말했다.",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284043"
   },
   {
    "time": "21:15",

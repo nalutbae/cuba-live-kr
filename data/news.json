@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-28T23:33:06+09:00",
+ "updated": "2026-12-28T23:44:33+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,24 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:41",
+   "title_es": "AJ: Germany says hasn’t yet seen evidence justifying US strike on Cuba",
+   "title_ko": "AJ: 독일 정부 — '미 공습을 정당화할 충분한 증거 아직 못 봤다'",
+   "body_ko": "독일 정부 대변인 슈테판 코르넬리우스가 베를린은 아직 국제법상 미 공습을 정당화할 충분한 증거를 보지 못했다고 밝혔다고 AJ가 전했다. 코르넬리우스 대변인은 “독일 정부는 트럼프 대통령의 미 군사행동 관련 공개 발언을 인지했다”며 “현재까지 국제법에 부합하는 군사개입을 정당화할 충분한 증거를 보지 못했다”고 말했다. 베를린은 “미국이 동맹국들에 배경을 설명할 것이라고 가정한다”며 추가 군사 확전을 경계한다고 덧붙였다. (AJ 라이브블로그, 14:41:58 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5284748"
+  },
+  {
+   "time": "23:37",
+   "title_es": "RT: Cuba severs US ties; Russia embassy ‘operating normally’; Iran, Mexico, Italy, CELAC react",
+   "title_ko": "RT 업데이트: 쿠바 단교 선언 — 러시아 대사관 '정상 운영'·이란·멕시코·이탈리아·CELAC 반응",
+   "body_ko": "RT가 28일 오후(GMT) 추가 업데이트를 반영했다. ① 쿠바가 미국과의 외교관계를 단절했다고 외교장관이 밝혔다(14:37 GMT). ② 이란 외무장관 아바스 아라그치가 쿠바에 대한 '확고한 지지와 연대'를 표명하며 쿠바 국민의 독립·존엄·주권 의지는 국제사회의 존중을 받아야 한다고 밝혔다(14:35 GMT). ③ 멕시코 대통령 클라우디아 셰인바움이 미 공격에 '확고한 반대'를 표명하며 주권·영토보전에 대한 조건 없는 존중을 요구하고, 유엔이 국제 평화·안보를 위해 나서야 하며 '라틴아메리카·카리브해는 평화의 지역이어야 한다'고 강조했다(14:25 GMT). ④ 쿠바 정부는 성명을 통해 이번 공격이 2014년 CELAC(아바나 정상회의)이 선포한 '라틴아메리카·카리브해 평화지대' 선언에 대한 '명백한 위반'이라고 밝혔다(14:15 GMT). ⑤ 주쿠바 러시아 대사관은 러시아 국민 피해는 없으며 대사관과 아바나 주재 러시아 총영사관이 '정상 운영 중'이며 현지 당국과 상시 연락 중이라고 RT에 밝혔다. 러시아 국민들에게 군·정부 시설 접근 자제, 식량·식수 비축, 휴대전화 충전 유지를 권고했다(14:07 GMT). ⑥ 이탈리아 외무장관 안토니오 타야니가 워싱턴에 '공격 중단과 추가 확전 방지'를 촉구하고, EU 외교안보 고위대표 카야 칼라스에게 차기 EU 외무장관 회의에 쿠바 상황을 안건으로 올려달라고 요청했다(13:58 GMT).",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
   },
   {
    "time": "23:30",
@@ -65,6 +83,24 @@
    "tag": "국제반응",
    "src": "rt",
    "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+  },
+  {
+   "time": "23:03",
+   "title_es": "Cuba rompe relaciones diplomáticas con Estados Unidos",
+   "title_ko": "쿠바, 미국과 외교관계 단절 선언 — 로드리게스 외교장관 기자회견",
+   "body_ko": "브루노 로드리게스 쿠바 외교장관이 기자회견에서 미국과의 외교관계 단절을 선언했다고 쿠바데바테가 보도했다. 로드리게스 장관은 이날 새벽 미 군용기가 아바나 레글라 구 카사블랑카에 위치한 쿠바혁명무력(FAR) 기업체제 소속 시설을 폭격했다고 밝혔다. (쿠바 현지 10:03, KST 23:03)",
+   "tag": "쿠바정부",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:01",
+   "title_es": "Cristina Fernández: No está bien lo que sucede",
+   "title_ko": "크리스티나 페르난데스(전 아르헨티나 대통령) — '지금 벌어지는 일은 옳지 않다'",
+   "body_ko": "크리스티나 페르난데스 전 아르헨티나 대통령이 미 공습을 비판했다. 그는 '수십 년간의 범죄적 봉쇄를 버텨온 가난한 작은 나라', '그 봉쇄 때문에 전기·연료·의약품과 그 밖의 필수품조차 부족한 국민'을 언급하며, '세계 최강의 군사·경제·정치 강국이 마치 중학교 과학박람회 사진 같은 우스꽝스러운 사진을 내보이며 그 작은 나라가 미국에 위협이 된다고 믿게 하려 한다'고 비판했다. 트럼프는 국제법을 위반하고 역내 평화를 위태롭게 했을 뿐 아니라 '우리를 자신의 만행에 박수치는 어리석은 시민으로 만들려 한다'며 '그가 성공하지 못하기를 바란다'고 밝혔다. (쿠바 현지 10:01, KST 23:01)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
    "time": "23:00",

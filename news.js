@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T05:18:53+09:00",
+ "updated": "2026-12-29T11:48:40+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,44 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "07:00",
+   "title_es": "AJ: US military poised for action as tensions with Cuba remain unresolved",
+   "title_ko": "AJ: 미 국방부 — 쿠바 보복 대비해 역내 군사 전력 유지",
+   "body_ko": "미 국방부가 쿠바의 보복 가능성에 대비하거나 자신들의 요구가 수용되지 않을 경우를 고려해 해당 지역에 군사 자산을 유지하겠다고 밝혔다고 AJ가 전했다. 이에 따라 최근 몇 주 동안 해당 지역으로 서서히 전개되던 군사 전력은 현 위치에 머무르게 된다. 미군은 A-10 워트호그 공격기와 F-15E 스트라이크 이글 전투기 등을 비롯해, 트럼프 대통령이 상황에 만족하지 못할 경우 군 통수권자의 승인을 받아 즉각 출격할 수 있는 전력을 갖추고 대기 중이다. (AJ 라이브블로그, 22:00:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285968",
+   "id": "aj:5285968",
+   "ts": "2026-12-29T07:00:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "06:45",
+   "title_es": "AJ: Harris accuses Trump of pursuing regime change in Cuba",
+   "title_ko": "AJ: 해리스 전 부통령 — '트럼프, 정권 교체 노리고 쿠바 공습'",
+   "body_ko": "카멀라 해리스 전 미국 부통령이 트럼프 대통령의 '무모하고 불법적인' 아바나 공습을 규탄하며, 쿠바가 미 국가안보에 위협이 된다는 신뢰할 만한 증거는 없다고 밝혔다고 AJ가 전했다. 해리스는 X를 통해 '도널드 트럼프가 스트롱맨 흉내를 내고 국내의 실패에서 주의를 돌리며 사리사욕의 새 기회를 찾기 위해 또다시 정권 교체를 추진하는 사례'라고 지적했다. 이어 '트럼프는 끝없는 전쟁을 끝내겠다고 약속하며 취임했지만, 지난밤의 공습으로 쿠바는 그가 공격한 여덟 번째 외국이 됐다'고 꼬집었다. 또 연료 봉쇄로 쿠바인의 고통을 가중시켰으며 '실패한 이란 전쟁' 탓에 미국인들이 생필품 마련에 허덕인다고 비판했다. 아울러 1월 새 의회가 소집되면 추가 확전을 막고 트럼프에게 책임을 묻는 데 전력을 다할 것을 민주당에 촉구했다. (AJ 라이브블로그, 21:45:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285974",
+   "x_post": "도널드 트럼프의 무모하고 불법적인 아바나 군사 공격을 진심으로 규탄한다. 쿠바가 미국의 안보에 위협이 된다는 신뢰할 만한 증거는 없다. — 카멀라 해리스 전 부통령(@KamalaHarris), 2026년 12월 28일",
+   "id": "aj:5285974",
+   "ts": "2026-12-29T06:45:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "06:30",
+   "title_es": "AJ: Schumer says Trump admin was unable to explain reasons for Cuba strikes",
+   "title_ko": "AJ: 슈머 상원 원내대표 — 트럼프 행정부, 대쿠바 공습 이유 설명 못 해",
+   "body_ko": "차기 상원 다수당 대표인 척 슈머 민주당 원내대표가 트럼프 행정부와의 1시간 통화에서 행정부 측이 쿠바로부터 '미국이나 우리 이익에 대한 직접적 또는 임박한 위협의 흔적'조차 제시하지 못했다고 밝혔다고 AJ가 전했다. 슈머는 X에 올린 글에서 '소수 의회 지도부와의 뒤늦은 오늘 통화는 이 행정부가 국제무대에서 얼마나 깊이 생각하지 않는지를 여실히 드러냈다'고 지적했다. 그는 대쿠바 군사 공격의 이유와 목표는 첫 번째 공습을 허용하기 전에 답이 나왔어야 했다며 '루비오 국무장관과 헤그세스 국방장관이 선서하고 미국 국민 앞에서 기록으로 이 질문들에 답하기를 기대한다'고 말했다. 이어 민주당이 의회에 부여된 헌법적 권한을 행사할 방침이라고 덧붙였다. (AJ 라이브블로그, 21:30:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285937",
+   "x_post": "도널드 트럼프는 이웃 나라를 상대로 군사 공격을 시작했고, 몇 시간이 지난 지금도 그의 행정부는 그 이유나 목적을 설명하지 못하고 있다. — 척 슈머 상원의원(@SenSchumer), 2026년 12월 28일",
+   "id": "aj:5285937",
+   "ts": "2026-12-29T06:30:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
   },
   {
    "time": "05:10",
@@ -158,6 +196,30 @@ window.NEWS_DATA = {
    "id": "cd:2036684",
    "ts": "2026-12-29T04:24:36+09:00",
    "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "04:18",
+   "title_es": "Reafirman pinareños su vocación de paz ante ataque de Estados Unidos",
+   "title_ko": "피나르델리오 주민들 — 미국의 공격에 맞서 평화의지 재확인",
+   "body_ko": "야밀레트 라모스 코르데로 쿠바공산당(PCC) 피나르델리오주 제1서기는 이번 금요일 “우리는 전쟁을 원하지 않는 평화의 백성”이라고 밝혔다. 이날 오후 피나르델리오시의 독립공원(Parque Independencia)과 주내 다른 자치단체들에서는 수백 명의 피나르델리오 주민들이 모여 이러한 평화적 입장을 거듭 확인했다고 쿠바데바테가 전했다. (쿠바 현지 12월 28일 15:18)",
+   "tag": "현장",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1518",
+   "id": "cd:2036682",
+   "ts": "2026-12-29T04:18:55+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "04:15",
+   "title_es": "Más de 60 ciudades de Estados Unidos se movilizan contra la agresión militar a Cuba",
+   "title_ko": "미국 60여 개 도시 — 대쿠바 군사 공격 반대 긴급 시위 돌입",
+   "body_ko": "미국의 쿠바 군사 공격을 규탄하며 '쿠바와의 전쟁 반대!'를 내건 긴급 시위가 이날 미국 전역 60여 개 도시에서 소집됐다고 쿠바데바테가 전했다. 이번 시위에는 코드핑크(CODEPINK), 평화를 위한 목회자들(Pastores por la Paz), 쿠바를위한쿠바계미국인, 앤서(ANSWER) 연합, 더피플스포럼(The People's Forum), 사회주의해방당(PSL) 등 미국의 사회·정치·평화 단체들이 동참했다. 백악관 앞 집회를 포함한 이번 행동에 앞서 이코노미스트와 유고브의 여론조사에서는 응답자의 58%가 쿠바 통제를 위한 무력 사용을 반대했고, 지지는 17%에 그친 것으로 나타났다. 또한 10만 명이 넘는 시민이 쿠바에 대한 군사적 공격을 저지하기 위한 의회 청원 운동에 동참했다. (쿠바 현지 12월 28일 15:15)",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1515",
+   "id": "cd:2036680",
+   "ts": "2026-12-29T04:15:03+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
   },
   {
    "time": "04:10",

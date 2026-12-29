@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T19:08:58+09:00",
+ "updated": "2026-12-30T03:03:24+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,93 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "11:32",
+   "title_es": "“Hijo de Cuba”: Eric Cantona replica sátira a Donald Trump por ataque a La Habana",
+   "title_ko": "에릭 칸토나 — 아바나 공습 관련 트럼프 비판 풍자 이미지 공유",
+   "body_ko": "프랑스의 전 축구 선수이자 맨체스터 유나이티드의 전설인 에릭 칸토나가 인스타그램 계정에 미국의 아바나 공습을 비판하는 이미지를 게시했다고 쿠바데바테가 전했다. 칸토나는 별도의 글 없이 이탈리아 시각예술가 카이노(리카르도 바르톨리니)의 작품을 공유했다. 해당 이미지는 타임지 표지를 모방한 형태로, 도널드 트럼프 미국 대통령과 에르네스토 체 게바라의 얼굴을 반씩 합성하고 제목 자리에 'Crime'이라는 문구를 넣었다. 트럼프의 얼굴 쪽에는 비속어가, 체 게바라의 얼굴 쪽에는 'Hijo de Cuba(쿠바의 아들)'라는 문구가 적혔다. 또한 칸토나는 아르헨티나 퀴어 펑크 듀오 파마 이 기타의 곡 '양키스 걔네들!(Yankis de mierda!)'을 배경 음악으로 첨부하며 '그들은 CIA와 군산복합체를 동원해 약탈하는 법만 안다'는 가사를 노출했다. (쿠바 현지 12월 28일 22:32)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2232",
+   "id": "cd:2036786",
+   "ts": "2026-12-29T11:32:13+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "10:04",
+   "title_es": "Lula interpela al Consejo de Seguridad tras agresión a Cuba",
+   "title_ko": "루이스 이나시우 룰라 다 시우바 브라질 대통령 — 안보리 상임이사국에 다자주의 수호 촉구",
+   "body_ko": "루이스 이나시우 룰라 다 시우바 브라질 대통령이 미국의 대쿠바 군사 공격 이후 유엔 안전보장이사회 상임이사국들에 다자주의를 수호하기 위한 회의 소집을 촉구했다고 쿠바데바테가 전했다. 룰라 대통령은 월요일 공개된 공개서한에서 미국의 군사 행동이 라틴아메리카와 카리브해를 평화 지대로 보존하려는 노력을 훼손하고 유엔 안보리에 다시 한번 도전하는 수용 불가능한 행동이라고 비판했다. 이어 이라크, 리비아, 우크라이나, 가자, 이란의 비극 이후 쿠바 공격은 열강이 자국 이익에 종속시키기 위해 현실을 왜곡하는 또 다른 사례라고 지적했다. 룰라 대통령은 유엔이 역사상 최악의 리더십 위기를 겪고 있으며 진정한 위협은 일방주의라고 경고하면서, 도널드 트럼프 행정부가 부과한 에너지 봉쇄로 더욱 악화된 불법 봉쇄에 쿠바 국민이 수십 년간 시달려왔다고 강조했다. 브라질 대통령실 포털에 게시된 이번 서한은 미국, 러시아, 중국, 프랑스, 영국 등 안보리 5개 상임이사국을 수신자로 하고 있다. (쿠바 현지 12월 28일 21:04)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2104",
+   "x_post": "유엔 안전보장이사회 상임이사국 회원국들에 보낸 룰라 대통령의 공개서한. — 루이스 이나시우 룰라 다 시우바 브라질 대통령(@LulaOficial), 2026년 12월 29일",
+   "id": "cd:2036782",
+   "ts": "2026-12-29T10:04:12+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "09:51",
+   "title_es": "Angola condenó ataque militar de EEUU a Cuba violatorio de Carta ONU",
+   "title_ko": "앙골라 정부 — 미국의 쿠바 군사 공격은 유엔헌장 위반 규탄",
+   "body_ko": "앙골라 정부가 쿠바 아바나의 인프라를 겨냥한 미국의 군사 공격이 국제법과 유엔헌장을 위반했다고 규탄했다고 프렌사 라티나를 인용해 쿠바데바테가 전했다. 앙골라는 성명을 통해 상황 전개를 특별한 우려 속에 주시하고 있다며, 이번 침략은 '쿠바 공화국의 주권과 영토 보전에 대한 명백한 침해'이자 유엔 총회의 관련 결의안에도 배치된다고 지적했다. 앙골라 공화국 정부는 북측에 적대 행위를 중단하고 분쟁 해결을 위해 외교적 경로를 택할 것을 촉구했으며, 평화 수호와 민족 자결권, 국가 간 평화적 공존의 가치에 대한 확고한 연대와 약속을 재확인했다. (쿠바 현지 12월 28일 20:51)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2051",
+   "id": "cd:2036780",
+   "ts": "2026-12-29T09:51:54+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "09:41",
+   "title_es": "Declaración conjunta de México, Brasil y Canadá sobre la situación en Cuba",
+   "title_ko": "멕시코·브라질·캐나다 공동 성명 — 쿠바 사태 긴장 완화 및 대화 촉구",
+   "body_ko": "멕시코, 브라질, 캐나다 정부가 2026년 12월 28일 미국의 군사 공격 이후 쿠바 상황에 깊은 우려를 표명하며, 필요할 경우 지역 및 국제 파트너들과 함께 유엔의 지지를 받아 대화를 지원하고 촉진할 준비가 되어 있다고 밝혔다. 이들 3개국 정부는 모든 국가가 유엔헌장 제2조에 따라 영토 보전에 대한 무력 위협이나 사용을 자제하는 등 의무를 준수해야 함을 재확인하고, 쿠바의 주권과 영토 보전, 자결권에 대한 전적인 존중의 중요성을 강조했다. 또한 외교에 공간을 열어주기 위해 자제와 긴장 완화를 촉구하며 추가적인 군사 행동을 피할 것을 요구했다. 쿠바 민주 주민과 민간 인프라 보호는 인도주의적 지원 접근과 마찬가지로 우선순위이며, 쿠바 국민은 외세의 간섭 없이 평화 속에서 자신의 미래를 자유롭게 결정할 수 있어야 한다고 덧붙였다. (쿠바 현지 12월 28일 20:41)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2041",
+   "x_post": "멕시코, 브라질, 캐나다 정부가 쿠바 상황에 깊은 우려를 표명하며, 지역 및 국제 파트너들과 조율하고 유엔의 지지를 받아 대화를 촉진할 용의가 있음을 밝혔다. — 외교부(Relaciones Exteriores)(@SRE_mx), 2026년 12월 29일",
+   "id": "cd:2036779",
+   "ts": "2026-12-29T09:41:03+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "09:37",
+   "title_es": "En fotos, Washington contra la guerra con Cuba",
+   "title_ko": "워싱턴 백악관 인근서 쿠바전쟁 반대 시위 개최",
+   "body_ko": "12월 28일 월요일 워싱턴 D.C. 백악관 인근 라파예트 공원에서 '쿠바에 대한 전쟁 반대'를 내건 시위가 열렸다고 쿠바데바테가 전했다. 이번 시위는 미국의 아바나 항구 시설 군사 공격 이후 벌어졌으며, 이 공격은 쿠바 정부와 중국, 러시아 등의 반발을 불러일으켰다. (쿠바 현지 12월 28일 20:37)",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2037",
+   "id": "cd:2036776",
+   "ts": "2026-12-29T09:37:54+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "09:17",
+   "title_es": "Consejo de Seguridad de la ONU celebrará reunión de emergencia sobre Cuba este martes",
+   "title_ko": "유엔 안보리, 화요일 쿠바 사태 긴급회의 개최",
+   "body_ko": "유엔 안전보장이사회(안보리)가 12월 29일 화요일 오전 10시(뉴욕 시간) 쿠바 사태에 관한 긴급회의를 개최한다고 유엔 뉴스가 보도했다고 쿠바데바테가 전했다. 이번 회의는 UN 웹TV(UN Web TV) 플랫폼을 통해 생중계된다. 이번 소집은 미국의 아바나 항구 시설 군사 공격 이후 이루어졌다. (쿠바 현지 12월 28일 20:17)",
+   "tag": "국제반응",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2017",
+   "x_post": "유엔 안전보장이사회(안보리)는 12월 29일 화요일 뉴욕 시간 오전 10시에 쿠바 사태에 관한 긴급회의를 개최할 예정이다. — 뉴스 ONU(@NoticiasONU), 2026년 12월 29일",
+   "id": "cd:2036775",
+   "ts": "2026-12-29T09:17:26+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "09:15",
+   "title_es": "Servicios de inteligencia de EEUU reconocen que los drones cubanos no representan una amenaza",
+   "title_ko": "미 정보당국 — ‘쿠바 드론은 미국에 위협 되지 않는다’",
+   "body_ko": "미국 정보당국 익명 소스들이 쿠바 드론이 미국에 어떠한 위협도 되지 않는다고 CNN에 밝혔다고 쿠바데바테가 전했다. 이 소스들에 따르면 도널드 트럼프 대통령이 공개한 사진 속 기체들은 항공모형에 가까우며 미 본토에 도달하거나 피해를 줄 능력이 없다. 정보 관리들은 트럼프의 발언을 '터무니없고' '극도로 어리석다'고 평가했다. 정보당국은 또한 쿠바 정치 체제가 붕괴 임박 상태라는 징후는 전혀 없다고 판단했다. (쿠바 현지 12월 28일 20:15)",
+   "tag": "미국정부",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2015",
+   "id": "cd:2036773",
+   "ts": "2026-12-29T09:15:03+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
   },
   {
    "time": "08:59",

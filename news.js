@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T03:03:24+09:00",
+ "updated": "2026-12-30T08:39:26+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,169 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "13:54",
+   "title_es": "RT: Anti-war protesters gather at US Embassy in Seoul over Cuba strikes",
+   "title_ko": "RT: 서울 주한 미국 대사관 앞 — 미국의 쿠바 공격 규탄 반전 시위 열려",
+   "body_ko": "워싱턴의 쿠바 공격을 규탄하기 위해 서울 주한 미국 대사관 앞에 반전 시위대가 집결했다고 RT가 전했다. 한국의 노동조합, 시민사회단체, 진보 정당들도 이번 공습을 주권국가에 대한 불법적인 침략 행위로 규정하며 추가적인 시위를 예고했다. (RT, 04:54 GMT)",
+   "tag": "시민사회",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "x_post": "[긴급 기자회견]\n미국의 쿠바 침공 규탄한다!\n일시: 12월 29일(화) 오전 11시\n장소: 주한 미국 대사관 앞\n주최: 노동자연대\nEmergency Press Conference\nNO to US Attack on Cuba!\n29th Dec. (Tue) 11am\nIn front of the US embassy\nOrganised by Workers’ Solidarity https://t.co/ZndCOFb3CD — 노동자연대(@ws_or_kr), 2026년 12월 29일",
+   "id": "rt:4e81f0a41374",
+   "ts": "2026-12-29T13:54:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "13:48",
+   "title_es": "RT: Indonesia expresses concern over Cuba situation",
+   "title_ko": "RT: 인도네시아 — 쿠바 사태 우려 표명 및 자국민 안전 확인",
+   "body_ko": "인도네시아가 쿠바 상황에 우려를 표하며 긴장 고조가 지역 및 국제 평화와 안정을 훼손할 수 있다고 경고했다고 RT가 전했다. 인도네시아 외교부는 국가의 주권과 영토 보전 존중이 유엔 헌장의 기본 원칙임을 강조하며, 모든 당사국에 자제를 촉구하고 평화적 해결을 추구할 것을 요구했다. 외교부는 또한 하바나 주재 인도네시아 대사관이 쿠바 내 41명 전체와 연락을 취해 안전을 확인했다고 덧붙였다. (RT, 04:48 GMT)",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "id": "rt:bdda45dc72d7",
+   "ts": "2026-12-29T13:48:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "13:38",
+   "title_es": "RT: US diplomats could have 72 to 96 hours to leave Havana",
+   "title_ko": "RT: 미국 외교관들, 아바나 대사관 폐쇄 후 72~96시간 내 출국 가능성",
+   "body_ko": "익명의 당국자들을 인용한 루카스 톰틀린 폭스뉴스 기자의 보도를 인용해, 미국 외교관들이 아바나의 미국 대사관을 폐쇄하고 쿠바를 떠나기까지 72~96시간이 주어질 수 있다고 RT가 전했다. 상업 항공편 운항이 중단된 가운데, 명령이 떨어질 경우 미군이 외교 인력을 철수시키기 위해 대기 중인 것으로 알려졌다. 아바나는 아직 이들의 출국 시한을 공식적으로 밝히지 않았다. (RT, 04:38 GMT)",
+   "tag": "분석",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "x_post": "쿠바가 공습 이후 미국과 단교한 뒤, 당국에 따르면 미국 외교관들은 아바나의 미국 대사관을 폐쇄하고 출국하기까지 72~96시간이 주어질 수 있다. \"하지만 상업 항공편이 없어 직접 이들을 구출해야 할 수도 있다.\" 명령이 떨어지면 미군이 철수를 위해 대기 중이다. — 루카스 톰틀린 폭스뉴스 기자(@LucasFoxNews), 2026년 12월 29일",
+   "id": "rt:d30736968057",
+   "ts": "2026-12-29T13:38:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "13:22",
+   "title_es": "RT: Vietnam calls for immediate halt to military operations against Cuba",
+   "title_ko": "RT: 베트남 외교부 — 쿠바 대상 군사작전 즉각 중단 촉구",
+   "body_ko": "베트남이 카리브해 국가의 독립, 주권, 영토 보전에 대한 확고한 지지를 재확인하며 쿠바에 대한 군사작전의 즉각 중단을 촉구했다고 RT가 전했다. 팜투항 베트남 외교부 대변인은 하노이가 주권 국가에 대한 무력 사용에 반대한다며, 국제법과 유엔 헌장에 따라 분쟁을 평화적으로 해결할 것을 촉구했다고 강조했다. (RT, 04:22 GMT)",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "id": "rt:9ab3fd023884",
+   "ts": "2026-12-29T13:22:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "13:09",
+   "title_es": "RT: Rubio tells Congress US didn't need threat evidence for Cuba strike",
+   "title_ko": "RT: 마르코 루비오 국무장관 — 의회에 ‘쿠바 공격 정당화할 임박한 위협 증거 필요 없었다’ 밝혀",
+   "body_ko": "마르코 루비오 국무장관이 의회 지도부와의 비공개 논의에서 워싱턴이 쿠바 공격을 정당화할 임박한 위협의 증거를 필요로 하지 않았다고 밝혔다고 ABC 뉴스가 복수의 소식통을 인용해 보도했다고 RT가 전했다. 보도에 따르면 트럼프 행정부 관료들은 의원들과의 논의 과정에서 하바나가 미국을 상대로 임박한 공격을 준비하고 있지 않았음을 시인했다. 양당 의원들은 쿠바의 드론이 미국 본토에 도달할 능력이 애초에 있었는지에 대해서조차 적절한 설명을 듣지 못했다고 불만을 제기했다. (RT, 04:09 GMT)",
+   "tag": "미국정부",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "id": "rt:5a4be1709353",
+   "ts": "2026-12-29T13:09:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "12:52",
+   "title_es": "En fotos, el mundo contra el ataque de EEUU: “¡Manos fuera de Cuba!”",
+   "title_ko": "유럽·미주 등 세계 각지에서 미국의 쿠바 공격 규탄 시위 이어져",
+   "body_ko": "유럽 수도부터 라틴아메리카와 미국의 도시에 이르기까지 세계 각지에서 쿠바와의 연대 및 미국의 군사 공격을 규탄하는 시위가 이날 열렸다. 유럽에서는 베를린, 파리, 로마, 마드리드, 伦敦, 이스탄불, 아테네, 테살로니키, 스톡홀름을 비롯해 렌, 툴루즈, 밀라노, 토리노, 베로나, 페루자, 바리, 파도바, 나폴리, 안코나 등 프랑스와 이탈리아 도시들에서 시위가 벌어졌다. 미주 지역에서는 보고타, 파나마시티, 브라질리아, 뉴욕, 푸에르토리코 산후안에서 항의 집회가 열렸다. 참가자들은 쿠바 국기를 들고 ‘쿠바에서 손을 떼라!’, ‘쿠바는 혼자가 아니다!’ 등의 구호가 적힌 현수막을 내걸었다. 파리 공화국 광장에는 수백 명이 모였고, 로마에서는 1천 명 이상이 미국 대사관 앞으로 집결했으며, 언론 보도에 따르면 아테네와 테살로니키에서도 각각 약 1천500명이 시위에 참여했다. (쿠바 현지 12월 28일 23:52)",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2352",
+   "id": "cd:2036805",
+   "ts": "2026-12-29T12:52:39+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "12:52",
+   "title_es": "RT: Protests against US attack reach Australia",
+   "title_ko": "RT: 호주 브리즈번에서 대쿠바 미국 공습 규탄 시위 열려",
+   "body_ko": "미국의 대쿠바 공격에 항의하는 시위가 다섯 번째 대륙인 호주에까지 확산되었으며, 호주 브리즈번의 킹조지 광장에 약 150명의 시위대가 집결했다고 RT가 전했다. 호주-쿠바 우의협회(Australia Cuba Friendship Society)는 시드니와 캔버라를 포함해 호주 전역에서 추가 집회를 열겠다고 발표했으며, 정부를 향해 워싱턴에 쿠바를 향한 침략을 중단할 것을 촉구할 예정이라고 밝혔다. (RT, 03:52 GMT)",
+   "tag": "시민사회",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "x_post": "미안진(브리즈번) 긴급 집회. 긍지 높은 쿠바의 혁명 인민들과 영원히 연대한다. 양키는 고 홈, 오커스(AUKUS)를 해체하고 지금 당장 파인갭을 폐쇄하라 — 칼반🔻🟥(@kalvan1917), 2026년 12월 29일",
+   "id": "rt:75722b92dd3a",
+   "ts": "2026-12-29T12:52:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "12:29",
+   "title_es": "RT: Multiple nations issue travel warnings and airlines suspend flights to Cuba",
+   "title_ko": "RT: 각국, 쿠바 여행경보 상향… 국제 항공편 운항 차질",
+   "body_ko": "미국의 공격 이후 캐나다, 중국, 호주, 뉴질랜드, 독일, 프랑스, 네덜란드, 한국 등이 쿠바에 대한 여행경보를 발령하거나 상향 조정했으며, 일부 정부는 자국민에게 섬을 떠날 것을 촉구했다고 RT가 전했다. 미국 항공당국이 미 항공사의 쿠바 영공 통항을 한시적으로 금지하고, EU 항공당국이 1월 4일까지 영공 우회를 권고하면서 국제 항공 교통이 큰 차질을 빚고 있다. 아메리칸항공은 1월 1일까지 쿠바 노선 운항을 취소했고, 델타항공, 아에로메멕시코, 스페인의 에어유로파도 정기편 운항을 중단했다. 루프트한자 그룹은 쿠바 영공 운항을 일시 중단했다. 이번 운항 차질은 미국 봉쇄로 심화된 심각한 연료 부족으로 이미 여러 국제 항공사가 쿠바 노선 운항을 중단했던 가운데 발생했다. (RT, 03:29 GMT)",
+   "tag": "항공/물류",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "id": "rt:489b18e84a13",
+   "ts": "2026-12-29T12:29:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "12:15",
+   "title_es": "RT: Marco Rubio to testify before Senate Foreign Relations Committee in January",
+   "title_ko": "RT: 마르코 루비오 국무장관, 1월 상원 외교위 출석해 쿠바 공격 증언 합의",
+   "body_ko": "마르코 루비오 국무장관이 1월 쿠바 공격과 관련해 상원 외교관계위원회에 출석해 증언하기로 합의했다고 차기 위원장인 민주당 소속 크리스 쿤스 상원의원이 밝혔다고 RT가 전했다. 민주당은 다음 주 의회 통제권을 확보하는 대로 트럼프의 추가 군사행동 권한을 억제하기 위한 전쟁권한 결의안을 신속히 추진하겠다고 다짐했다. 쿤스 의원은 '트럼프 대통령의 무분별하고 위헌적인 접근은 혼란을 야기했으며 반드시 중단되어야 한다'고 말했다. — 크리스 쿤스 상원의원(@ChrisCoons), 2026년 12월 29일 (RT, 03:15 GMT)",
+   "tag": "미국정치",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "x_post": "오늘 나는 루비오 장관에게 트럼프 행정부의 외교정책 실패에 대해 답변하기 위해 1월 27일 상원 외교관계위원회에 출석할 것을 촉구했다. 미국 국민은 답변을 들을 자격이 있다. 기밀 브리핑은 공개 증언을 대신할 수 없다. — 크리스 쿤스 상원의원(@ChrisCoons), 2026년 12월 29일",
+   "id": "rt:d93beab4348f",
+   "ts": "2026-12-29T12:15:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "12:04",
+   "title_es": "RT: Anti-war protests held in Philadelphia, Atlanta against US aggression",
+   "title_ko": "RT: 미국 필라델피아·애틀랜타 등지서 대쿠바 반전 시위 이어져",
+   "body_ko": "필라델피아와 애틀랜타를 비롯한 미국의 여러 도시에서 워싱턴의 대쿠바 공격 중단을 촉구하는 반전 시위가 열렸다고 RT가 전했다. 미국의 반전 단체들은 화요일과 수요일에 걸쳐 전국에서 추가 집회를 계획하고 있다. — 사회주의해방당(@pslnational), 2026년 12월 29일 (RT, 03:04 GMT)",
+   "tag": "시민사회",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "x_post": "쿠바 예, 봉쇄 아니오! 트럼프 행정부의 불법적이고 도발 없는 대쿠바 군사 공격을 규탄하는 긴급 동원으로 오늘 밤 필라델피아 거리가 대규모 인파로 가득 찼다. 국민은 전쟁이 아니라 평화를 원한다! — 사회주의해방당(@pslnational), 2026년 12월 29일",
+   "id": "rt:b3239a305eca",
+   "ts": "2026-12-29T12:04:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "11:58",
+   "title_es": "RT: US intelligence agencies find no evidence Cuba on verge of collapse: WP",
+   "title_ko": "RT: 미 정보기관들 “쿠바 정부 붕괴 임박 증거 없어”… 트럼프 주장 반박",
+   "body_ko": "미국 정보기관들이 쿠바 정부가 붕괴 임박 상태에 있다는 도널드 트럼프 대통령의 주장과 달리 이를 뒷받침할 어떠한 증거도 찾지 못했다고 워싱턴포스트가 보도했다고 RT가 전했다. 정보 사정에 밝은 한 미국 당국자는 이 신문에 “쿠바가 ‘붕괴할 준비가 되어 있다’는 주장을 뒷받침하는 정보는 이란 정권이 그렇다는 주장만큼이나 존재하지 않는다”고 밝혔다. (RT, 02:58 GMT)",
+   "tag": "분석",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "id": "rt:2454ed82dd77",
+   "ts": "2026-12-29T11:58:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "11:54",
+   "title_es": "Rubio protagonizó “altercado a gritos” con congresistas durante reunión sobre ataque a Cuba",
+   "title_ko": "마르코 루비오 국무장관 — 쿠바 공격 브리핑서 의원들과 고성 다툼",
+   "body_ko": "마르코 루비오 미국 국무장관이 미국의 대쿠바 군사 공격에 관한 비공개 브리핑 회의에서 여러 의회 지도자들과 고성 섞인 언쟁을 벌였다고 폴리티코와 뉴리퍼블릭 등의 보도를 인용해 쿠바데바테가 전했다. 짐 하임스 하원의원은 회의에서 루비오가 쿠바에 대한 군사 행동을 정당화하기 위해 도널드 트럼프 대통령이 임박한 위협의 존재를 증명할 필요가 없다고 옹호했다고 밝혔다. 이에 의원들은 정부의 작전 근거에 의문을 제기하며 쿠바가 미국에 임박한 위협이 된다는 정보는 보지 못했다고 반발했다. AP통신, 로이터, 워싱턴포스트 등도 미국 정부가 쿠바의 위협을 입증할 증거를 제시하지 못한 데 대해 민주당 의원들이 의문을 제기했다고 보도했다. 마크 워너 상원의원과 짐 하임스 하원의원은 공동 성명을 통해 검토한 정보나 브리핑 내용 중 미국의 군사 공격을 정당화할 임박한 위협은 없었다고 비판했다. (쿠바 현지 12월 28일 22:54)",
+   "tag": "미국정치",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2254",
+   "x_post": "루비오 국무장관, 쿠바 공습 옹호 — 폴리티코(@politico), 2026년 12월 29일",
+   "id": "cd:2036789",
+   "ts": "2026-12-29T11:54:33+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "11:50",
+   "title_es": "Cientos de personas marchan en Puerto Rico en solidaridad con Cuba",
+   "title_ko": "푸에르토리코 산후안서 수백 명 참여한 대쿠바 연대 시위 열려",
+   "body_ko": "푸에르토리코 산후안 거리에서 비가 내리는 가운데 수백 명이 모여 쿠바 국민과의 연대를 표명하고 미국의 대쿠바 군사 공격을 규탄했다고 쿠바데바테가 전했다. 푸에르토리코인들과 현지에 거주하는 쿠바 커뮤니티 회원들이 시위에 참여해 도널드 트럼프 행정부가 단행한 군사적 공격을 거부하고 쿠바에 대한 봉쇄 중단을 촉구했다. 시위의 현장 모습은 루이스 데 헤수스 기자가 촬영해 공유했다. (쿠바 현지 12월 28일 22:50)",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2250",
+   "x_post": "비가 내리는 가운데서도 수백 명이 푸에르토리코 산후안 거리로 나와 쿠바 국민에 대한 지지를 표명하고 미국의 군사 공격을 규탄했다. — 루이스 데 헤수스 기자(@ldejesusreyes), 2026년 12월 29일",
+   "id": "cd:2036788",
+   "ts": "2026-12-29T11:50:11+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
   },
   {
    "time": "11:32",
@@ -271,6 +434,30 @@ window.NEWS_DATA = {
    "model": "gemini:gemini-3.5-flash-lite"
   },
   {
+   "time": "07:15",
+   "title_es": "AJ: Turkiye calls for dialogue following US strikes on Cuba",
+   "title_ko": "AJ: 튀르키예 외교부 — 대화와 국제법 통한 분쟁 해결 촉구",
+   "body_ko": "튀르키예가 모든 분쟁은 대화를 통해 국제법에 부합하는 방식으로 해결되어야 한다고 촉구했다고 AJ가 전했다. 튀르키예 외교부는 성명을 통해 '지역 안정의 유지와 쿠바 국민의 평화 및 안녕은 여전히 무엇보다 중요하다'고 밝혔다. 외교부는 최근의 사태 전개가 국제 안보에 부정적인 영향을 미치지 않도록 보장해야 한다고 강조했다. 또한 아바나 주재 튀르키예 대사관이 쿠바 체류 자국민들과 상시 연락을 유지하고 있다고 덧붙였다. 다만 이번 성명에서 미국이나 미국의 군사행동을 직접적으로 언급하지는 않았다. (AJ 라이브블로그, 22:15:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285981",
+   "id": "aj:5285981",
+   "ts": "2026-12-29T07:15:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "07:11",
+   "title_es": "Cerca de mil personas marchan en Bruselas en solidaridad con Cuba",
+   "title_ko": "벨기에 브뤼셀에서 쿠바 연대 및 미국의 공습 규탄 시위 열려",
+   "body_ko": "이번 월요일 벨기에 수도 브뤼셀 거리에서 약 1천 명이 모여 미국의 대쿠바 공격적 확전을 규탄하고 이날 쿠바 수도 지역에서 감행된 침략 행위를 '불법적이고 집단학살적인 행위'라며 강력히 거부했다고 쿠바데바테가 전했다. 이번 집회에는 정당, 사회운동 단체, 연대 운동가, 입법부 인사, 노동조합, 청년·학생 조직 대표들과 벨기에 거주 쿠바인들이 참석해 쿠바의 주권과 자결권을 지지했다. 참가자들은 워싱턴의 경제·상업·금융 봉쇄와 석유 차단 조치의 즉각적인 해제를 촉구하며 유엔과 유럽연합, 국제사회가 이번 공격을 명확히 규탄하고 국제법을 수호할 것을 요구했다. (쿠바 현지 12월 28일 18:11)",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1811",
+   "id": "cd:2036746",
+   "ts": "2026-12-29T07:11:44+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
    "time": "07:00",
    "title_es": "AJ: US military poised for action as tensions with Cuba remain unresolved",
    "title_ko": "AJ: 미 국방부 — 쿠바 보복 대비해 역내 군사 전력 유지",
@@ -307,6 +494,18 @@ window.NEWS_DATA = {
    "id": "aj:5285937",
    "ts": "2026-12-29T06:30:00+09:00",
    "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "06:15",
+   "title_es": "AJ: US-Cuba relations over the years",
+   "title_ko": "AJ: 미국과 쿠바의 오랜 관계 역사 요약",
+   "body_ko": "미국과 쿠바의 수십 년간 이어진 외교 관계와 주요 사건들을 정리했다고 AJ가 전했다. (AJ 라이브블로그, 21:15:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285917",
+   "id": "aj:5285917",
+   "ts": "2026-12-29T06:15:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
   },
   {
    "time": "06:00",

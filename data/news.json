@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T09:05:57+09:00",
+ "updated": "2026-12-31T15:25:39+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,126 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "08:59",
+   "title_es": "AJ: Thank you for joining us",
+   "title_ko": "AJ: 라이브블로그 종료 — 쿠바 관련 보도 지속",
+   "body_ko": "이 페이지 운영을 종료하지만, 쿠바 상황에 대한 보도는 계속 이어간다고 AJ가 전했다. (AJ 라이브블로그, 23:59:00 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292786",
+   "id": "aj:5292786",
+   "ts": "2026-12-31T08:59:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "08:45",
+   "title_es": "AJ: Here’s what happened today",
+   "title_ko": "AJ: 오늘의 주요 뉴스 정리",
+   "body_ko": "라이브 블로그 마감을 앞두고 이날의 주요 동향을 정리했다고 AJ가 전했다. 쿠바 당국자들은 쿠바와 미국 간에 공식적인 협상은 진행된 바 없다고 밝혔으나, 도널드 트럼프는 미국이 아바나와 '매우 훌륭한 대화'를 나누고 있다고 주장했다. 민주당 소속 리처드 블루멘털 상원의원은 미국 국방부의 대쿠바 공습과 연계된 의심스러운 베팅 보도에 대해 예측 시장인 폴리마켓(Polymarket)이 관련 정보를 공개할 것을 요구했다. 미국 연방항공청(FAA)은 쿠바 동부 상공을 지나는 미국 항공사에 대한 운항 금지 조치를 1월 1일 오후 2시(EST, 19:00 GMT)까지 연장했다. 민주당은 이번 미국의 공격이 다른 국가들의 군사 행동을 부추기는 동기가 되었을 수 있다고 경고했으며, 트럼프 행정부가 쿠바와 이란에서 전쟁 폭리를 취하거나 정권 교체를 추구하지 못하도록 철저히 감시하겠다고 다짐했다. 마이크 폼페이오 전 CIA 국장이자 전 국무장관은 아바나와 글로벌 '테러 정권' 간의 유착 관계를 거론하며 이번 군사 작전을 옹호했다. 독일에 이어 다른 EU 국가들도 미국의 대쿠바 공격에 대한 법적 정당성을 찾을 수 없다는 입장에 동참했다. (AJ 라이브블로그, 23:45:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292746",
+   "id": "aj:5292746",
+   "ts": "2026-12-31T08:45:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "08:30",
+   "title_es": "AJ: Photos: Protesters around the world react to US military attack on Cuba",
+   "title_ko": "AJ: 사진 — 전 세계 시위대, 미국의 대쿠바 군사 공격 규탄",
+   "body_ko": "미국의 대쿠바 군사 공격에 반발해 전 세계 곳곳에서 시위대가 항의 행동에 나섰다고 AJ가 전했다. (AJ 라이브블로그, 23:30:00 UTC)",
+   "tag": "시민사회",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292694",
+   "id": "aj:5292694",
+   "ts": "2026-12-31T08:30:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "08:15",
+   "title_es": "AJ: WATCH: Cuban state media broadcasts building damaged in US attack",
+   "title_ko": "AJ: 쿠바 국영방송 — 미국 공격으로 파괴된 건물 영상 공개",
+   "body_ko": "쿠바 국영 TV가 월요일 미국의 아바나 군사 공격으로 파손된 건물의 영상을 방영했다고 AJ가 전했다. 관계자들은 해당 건물이 쿠바 군용 조리기구를 제조하는 데 사용되던 곳이라고 밝혔다. 한편 도널드 트럼프 미국 대통령은 정밀폭탄 32발이 쿠바의 공격용 무기 프로그램을 '제거'했다고 주장했다. (AJ 라이브블로그, 23:15:00 UTC)",
+   "tag": "현장",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292629",
+   "id": "aj:5292629",
+   "ts": "2026-12-31T08:15:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "07:45",
+   "title_es": "AJ: ‘Profiting off war is corruption’: Democrats vow to stop US attacks on Cuba, Iran",
+   "title_ko": "AJ: 로버트 가르시아 미 하원의원 — \"전쟁으로 이익 취하는 것은 부패, 쿠바·이란 공격 막을 것\"",
+   "body_ko": "로버트 가르시아 미 하원의원이 민주당이 트럼프 행정부의 쿠바 및 이란 전쟁 영리 행위와 정권 교체 시도를 용납하지 않도록 확실히 할 것이라고 경고했다고 AJ가 전했다. 가르시아 의원은 미국 케이블 뉴스 네트워크 MS NOW에 출연해 \"이번 행정부가 베네수엘라에 하려 했던 것처럼 쿠바에 대해 사람들이 전쟁으로 이익을 취하게 만들지 않도록 해야 한다\"고 밝혔다. 이어 행정부가 베네수엘라에서 정권 교체를 시도했으나 \"그렇지 못했다는 것을 우리는 안다\"고 지적했다. 민주당은 내년 1월 3일 상·하원 통제권을 확보하고 양원 모두에서 위원장직을 맡게 된다. (AJ 라이브블로그, 22:45:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292528",
+   "id": "aj:5292528",
+   "ts": "2026-12-31T07:45:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "07:15",
+   "title_es": "AJ: Pompeo says Cuban ties to global ‘terror regimes’ justifies ‘noble’ US response",
+   "title_ko": "AJ: 마이크 폼페이오 — \"쿠바의 전 세계 테러 정권 유착이 미국의 정당한 대응 정당화\"",
+   "body_ko": "마이크 폼페이오 전 미국 국무장관 겸 중앙정보국(CIA) 국장이 대쿠바 군사 공격은 \"전 세계의 테러 정권들과 협력하는 정권에 맞서기 위한 것\"이었다고 주장했다고 AJ가 전했다. 폼페이오는 \"쿠바 정부뿐만 아니라 러시아와 중국도 이 섬에서 첩보 활동을 벌이고란에서 무기를 구매하며 미국에 대한 전 세계적 위협과 깊이 연관되어 있다\"며 미국의 대응이 \"고결하고 완벽한 목표\"라고 밝혔다. 이어 미국은 \"이 정권이 무기고와 무기 체계를 계속 확장하지 못하도록 확실히 해야 할 것\"이라고 덧붙였다. (AJ 라이브블로그, 22:15:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292394",
+   "id": "aj:5292394",
+   "ts": "2026-12-31T07:15:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "06:45",
+   "title_es": "AJ: Senior Cuban official says no formal negotiations with US taking place",
+   "title_ko": "AJ: 쿠바 외교차관 — \"현재 미국과 공식 협상이나 대화 진행되지 않아\"",
+   "body_ko": "카를로스 데 코시오 쿠바 외교차관이 현재 쿠바와 미국 간에 어떠한 협상이나 구조화된 대화도 진행되지 않고 있다고 밝혔다고 AJ가 전했다. 다만 그는 X에 올린 글에서 \"쿠바는 대화를 통해 차이를 해결할 용의가 있기 때문에\" 양측이 과거에 회담을 가진 적은 있다고 덧붙였다. (AJ 라이브블로그, 21:45:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292295",
+   "id": "aj:5292295",
+   "ts": "2026-12-31T06:45:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "04:45",
+   "title_es": "AJ: FAA extends flight ban over eastern Cuban airspace",
+   "title_ko": "AJ: 미 연방항공청, 쿠바 동부 상공 미국 항공기 운항 금지 1월 1일까지 연장",
+   "body_ko": "미국 연방항공청(FAA)이 당초 이날 만료될 예정이던 쿠바 동부 상공에 대한 미국 항공사의 비행 금지 조치를 1월 1일 오후 2시(동부표준시·GMT 19:00)까지 연장했다고 AJ가 전했다. FAA는 지난 월요일 미국의 대쿠바 공습 직후 관할 항공사들에 쿠바 비행정보구역 전체의 운항 중단을 처음 요청했으나, '지속되는 군사 활동'과 연관된 안전 위험을 이유로 제한 조치를 두 차례 연장했다. (AJ 라이브블로그, 19:45:00 UTC)",
+   "tag": "항공/물류",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291867",
+   "id": "aj:5291867",
+   "ts": "2026-12-31T04:45:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "04:15",
+   "title_es": "AJ: US senator warns strikes on Cuba may embolden China to act against Taiwan",
+   "title_ko": "AJ: 워너 미 상원의원 \"쿠바 공습, 중국의 대만 침공 부추길 수 있어\" 경고",
+   "body_ko": "마크 워너 미국 민주당 상원의원이 지난 월요일의 대쿠바 공습이 다른 국가들의 군사행동을 부추기는 유인이 됐다고 말했다고 AJ가 전했다. 워너 의원은 X에 올린 영상 메시지에서 \"점점 더 많은 학자가 이번 공습이 중국에 대만을 공격할 완벽한 명분을 제공한다고 말한다\"고 밝혔다. 이어 북한 역시 \"쿠바든 베네수엘라든 국제법을 버젓이 무시하고 자의적으로 공격하는\" 미국의 행태를 들어 추가 군비 확장을 정당화하고 있다고 지적했다. 그러면서 민주당이 의회 양원 다수당을 장악하게 되는 날을 언급하며 \"1월 3일이 하루빨리 와야 한다\"고 덧붙였다. (AJ 라이브블로그, 19:15:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291819",
+   "id": "aj:5291819",
+   "ts": "2026-12-31T04:15:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "03:45",
+   "title_es": "AJ: WATCH: Germany says US strikes on Cuba have no basis in international law",
+   "title_ko": "AJ: 독일 \"미국의 쿠바 공습, 국제법적 근거 없어\"…나토 세 번째 비판",
+   "body_ko": "독일이 미국의 대쿠바 공격의 적법성에 의문을 제기했다고 AJ가 전했다. 이로써 독일은 프랑스와 영국에 이어 이번 공격을 비판한 세 번째 북대서양조약기구(NATO·나토) 회원국이 됐다. 도널드 트럼프 미국 대통령은 이번 공습이 쿠바의 이른바 '드론 및 미사일 프로그램'을 겨냥해 아바나의 군사시설을 타격한 것이라고 주장한 바 있다. (AJ 라이브블로그, 18:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291757",
+   "id": "aj:5291757",
+   "ts": "2026-12-31T03:45:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
   },
   {
    "time": "03:15",
@@ -59,6 +179,42 @@
    "id": "aj:5291625",
    "ts": "2026-12-31T01:45:00+09:00",
    "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "01:15",
+   "title_es": "AJ: What is the Canadian mining company linked to Cuba, and how is Trump involved?",
+   "title_ko": "AJ: 쿠바 연계 캐나다 광산기업 셰릿, 트럼프 측근 인수 협상 속 주가 폭등",
+   "body_ko": "코발트·니켈 채굴 및 제련 분야 글로벌 기업인 캐나다 셰릿 인터내셔널이 미국의 대쿠바 공습 이후 조업 재개를 모색하고 있다고 AJ가 전했다. 셰릿은 1990년대 중반 쿠바 정부와 모아 지역 광산 합작투자를 체결했으나, 지난 5월 미국의 대쿠바 제재 강화로 사업 참여를 중단했다. 이후 셰릿은 트럼프 후원자인 레이 워시번이 이끄는 질론 캐피털에 지분 최대 55%를 할인 매각하는 협상을 진행해 왔다. 이번 월요일 미국의 공습 직후 피터 핸콕 셰릿 임시 최고경영자(CEO)는 모아 광산 조업을 조속히 재개하도록 미국 정부의 면허 발급을 기대한다고 밝혔으며, 화요일 토론토 증시에서 셰릿 주가는 75% 급등 마감했다. (AJ 라이브블로그, 16:15:55 UTC)",
+   "tag": "경제",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291543",
+   "id": "aj:5291543",
+   "ts": "2026-12-31T01:15:55+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "00:45",
+   "title_es": "AJ: Mexican president reiterates Cuba posed ‘no risk’ to US",
+   "title_ko": "AJ: 셰인바움 멕시코 대통령 '쿠바, 미국에 어떤 위험도 안 돼' 거듭 강조",
+   "body_ko": "클라우디아 셰인바움 멕시코 대통령이 아바나항에 대한 미국의 군사 공격을 정당화할 만한 '미국을 향한 어떠한 위험도 쿠바로부터 없었다'는 입장을 거듭 밝혔다고 AJ가 전했다. 셰인바움 대통령은 이날 정례 기자회견에서 미국에 '위험이 없다'는 점을 유엔이 보장할 것을 촉구했다. 이어 거부권을 가진 4개 상임이사국이 공습에 반대 의사를 표명했고 '이 조치를 지지한 국가는 극소수에 불과했다'며 유엔 안전보장이사회 구조를 비판했다. 앞서 셰인바움 대통령은 화요일 미겔 디아스카넬 쿠바 대통령과의 통화에서 위기 해결을 위한 안보리 회의를 지지했고, 디아스카넬 대통령은 공습 규탄과 연대에 감사를 표했다. (AJ 라이브블로그, 15:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291445",
+   "id": "aj:5291445",
+   "ts": "2026-12-31T00:45:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "00:30",
+   "title_es": "AJ: Venezuela opposition figure Machado calls US strikes on Cuba ‘historic’",
+   "title_ko": "AJ: 베네수엘라 야권 마차도, 미국의 대쿠바 공습에 '역사적 조치' 지지",
+   "body_ko": "베네수엘라 야권 지도자 마리아 코리나 마차도가 미국의 대쿠바 공습을 지지하며 '역사적'인 조치라고 평가했다고 AJ가 전했다. 마차도는 미국 폭스뉴스와의 인터뷰에서 '쿠바의 70년 독재와 베네수엘라의 30년 독재 끝에 마침내 자유와 존엄, 번영과 민주주의로 가는 길을 보고 있다'고 말했다. 이어 마차도는 증거를 제시하지 않은 채 쿠바 정부가 베네수엘라 군과 보안기구에 '침투'했으며 '헤즈볼라를 포함한 테러 단체 공작원 수천 명에게 베네수엘라 여권을 발급했다'고 주장했다. 그는 '그곳에서부터 그들은 역내 수많은 국가를 불안정하게 만들기 시작했다'고 덧붙였다. (AJ 라이브블로그, 15:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291369",
+   "id": "aj:5291369",
+   "ts": "2026-12-31T00:30:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
   },
   {
    "time": "13:54",

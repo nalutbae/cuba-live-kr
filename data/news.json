@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T15:25:39+09:00",
+ "updated": "2026-12-31T23:50:10+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -95,6 +95,43 @@
    "id": "aj:5292295",
    "ts": "2026-12-31T06:45:00+09:00",
    "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "06:15",
+   "title_es": "AJ: US senator presses Polymarket to reveal data on suspicious betting linked to strikes",
+   "title_ko": "AJ: 블루먼솔 미 상원의원 — 폴리마켓에 '쿠바 공습 베팅' 자료 공개 요구",
+   "body_ko": "미국 민주당 리처드 블루먼솔 상원의원이 쿠바 공습과 연계된 의심스러운 베팅 보고에 대해 예측시장 플랫폼 폴리마켓(Polymarket)에 정보 공개를 요구했다고 AJ가 전했다. 블루먼솔 의원은 예측시장 분석업체 BETINT의 보고서를 인용해 폴리마켓이 \"이번 쿠바 공습에 앞서 트럼프 행정부의 군사 공격을 둘러싼 잠재적 내부자 도박을 조장한 것으로 보인다\"고 지적했다. 그는 셰인 코플런 폴리마켓 최고경영자(CEO) 겸 설립자에게 서한을 보내 \"국가안보 사안과 관련된 내부자 도박 방지에 대한 총체적 실패\"를 규명할 것을 요구했다. 이어 과거 이란·베네수엘라 공습 당시 국가안보 정보 오남용에도 불구하고 폴리마켓이 전쟁 베팅 중단을 거부했다고 비판하며, 마두로 납치 작전에 관여한 미군 병사가 폴리마켓 거래로 40만 달러 이상의 수익을 챙겨 통신사기 혐의로 유죄 판결을 받은 사례를 거론했다. (AJ 라이브블로그, 21:15:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292218",
+   "x_post": "또다시 내부자로 보이는 이들이 트럼프의 불법 전쟁으로 돈을 챙기고 있다. 나는 폴리마켓에 의심스러운 쿠바 베팅에 대한 사실을 공개하고 전쟁, 죽음, 재난에 대한 모든 내기를 중단할 것을 요구한다. — 리처드 블루먼솔 상원의원(@SenBlumenthal), 2026년 12월 30일",
+   "id": "aj:5292218",
+   "ts": "2026-12-31T06:15:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "05:45",
+   "title_es": "AJ: If you’re just joining us",
+   "title_ko": "AJ: 독일 \"미 공습, 국제법 불부합\"·스위스는 중재 제안",
+   "body_ko": "독일 정부 대변인은 지금까지 제시된 정보를 바탕으로 볼 때 미국의 대쿠바 공습이 '국제법에 부합하게' 수행되지 않았다는 결론을 내렸다고 AJ가 전했다. 스위스는 월요일 미국의 대쿠바 공습 이후 요청이 있을 경우 양국 간 중재를 돕겠다고 제안했다. 브루노 로드리게스 쿠바 외교장관은 화요일 트럼프 대통령의 마러라고 별장에서 열린 '아메리카의 방패' 회의를 두고, 회원국들에 미국의 대쿠바 침략에 대한 '공범 관계'를 강요하려는 목적이었다고 규탄했다. 반면 베네수엘라 야권 인사 마리아 마차도는 미국의 군사행동을 '역사적'이라고 평가하며 쿠바 정부가 베네수엘라 군과 안보 기구에 '침투'했다고 증거 없이 주장했다. 한편 유엔 인권 전문가 그룹은 공습을 \"유엔 헌장을 노골적으로 위반한 주권 국가에 대한 침략 행위\"라며 규탄했다. (AJ 라이브블로그, 20:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292038",
+   "id": "aj:5292038",
+   "ts": "2026-12-31T05:45:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "05:15",
+   "title_es": "AJ: Cuba’s envoy to UN denies talks with US before, during or after strikes",
+   "title_ko": "AJ: 쿠바 주유엔 대사 \"공습 전후 미국과 대화한 적 없다\"",
+   "body_ko": "쿠바의 주유엔 대사가 미국의 공습 전후는 물론 공습 중에도 미국과 대화한 적이 없다고 밝혔다고 AJ가 전했다. 이는 마르코 루비오 국무장관이 쿠바 정부와 '매우 좋은 대화'를 나누고 있다는 도널드 트럼프 미 대통령의 화요일 주장을 반박한 것이다. 에르네스토 소베론 구스만 대사는 월요일 유엔 본부 성명에서 공습과 관련된 어떤 외교적 대화도 없었다고 단호히 부인한 바 있다. 그는 블룸버그TV 인터뷰에서도 쿠바가 미국에 '직접적인 위협'이 되는 공격용 무기 프로그램을 비밀리에 개발 중이라는 트럼프 행정부의 주장을 일축했다. 구스만 대사는 \"쿠바는 미국을 공격할 어떤 공격적 군사력도 획득하거나 개발한 적이 없다\"고 강조하며, 쿠바는 \"정당한 자위권\"을 지니고 있으며 \"그에 대비하고 있다\"고 덧붙였다. (AJ 라이브블로그, 20:15:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291949",
+   "id": "aj:5291949",
+   "ts": "2026-12-31T05:15:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
   },
   {
    "time": "04:45",

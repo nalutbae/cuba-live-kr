@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T08:39:26+09:00",
+ "updated": "2026-12-31T09:05:57+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,54 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "03:15",
+   "title_es": "AJ: Cuba’s FM slams Shield of the Americas meeting as ‘complicity’",
+   "title_ko": "AJ: 브루노 로드리게스 쿠바 외교장관 — 미주 방패 회의는 범죄 공모",
+   "body_ko": "브루노 로드리게스 쿠바 외교장관이 화요일 미국 대통령의 마랄라고 리조트에서 열린 '미주 방패(Shield of the Americas)' 회의를 비판하며, 트럼프가 쿠바 공습이 지역 전반의 광범위한 지지를 받고 있다고 주장했다고 AJ가 전했다. 로드리게스는 X에 올린 글에서 '미국 정부가 돈의 힘과 영향력, 협박, 부패한 통치자들의 야욕을 동원해 마랄라고 리조트에서 회의를 소집했다'며, 이 모임의 유일한 목적은 '쿠바에 대한 범죄적 침략 행위에서 이 반구 내 일부 정부의 공모를 강요하거나 매수하는 것'이라고 밝혔다. 이어 '역사는 그 배신과 굴종, 비겁함에 대해 책임 있는 자들에게 책임을 물을 것'이라고 덧붙였다. 미국과 회의에 참석한 미주 방패 국가들은 아바나의 군사적 역량에 대한 미국의 안보 우려를 인정하는 공동선언문에 서명했다. (AJ 라이브블로그, 18:15:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291726",
+   "id": "aj:5291726",
+   "ts": "2026-12-31T03:15:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "02:45",
+   "title_es": "AJ: Switzerland offers to mediate US-Cuba crisis as European criticism mounts",
+   "title_ko": "AJ: 스위스 정부 — 미국과 쿠바 간 위기 중재 의사 표명",
+   "body_ko": "미국의 쿠바 군사시설 공습 이후 유럽의 비판이 고조되는 가운데, 스위스가 양국 간 요청이 있을 경우 중재를 도울 준비가 되어 있다고 밝혔다고 AJ가 전했다. 스위스 연방 외무부는 성명을 통해 '일방 또는 양측의 요청이 있다면, 스위스는 1961년부터 2015년 사이에 미국과 쿠바의 보호국 임무를 수행했던 것처럼 주선(good offices)을 제공할 준비가 되어 있다'고 밝혔다. 보호국 임무에 따라 스위스는 1961년 양국이 단교한 이후 쿠바에서 미국의 이익을 대변했으며, 1991년부터는 미국 내 쿠바의 이익도 대변했다. 버락 오바마 전 미국 대통령 시절의 관계 개선으로 양국이 외교 관계를 복원하고 대사관을 재개관한 2015년 7월에 스위스의 임무는 종료됐다. (AJ 라이브블로그, 17:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291701",
+   "id": "aj:5291701",
+   "ts": "2026-12-31T02:45:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "02:15",
+   "title_es": "AJ: Democratic senator says Trump views Cuba as ‘development opportunity’",
+   "title_ko": "AJ: 크리스 머피 상원의원 — '트럼프, 쿠바를 부동산 개발 기회로 여겨'",
+   "body_ko": "크리스 머피 상원의원이 트럼프 대통령이 쿠바를 민간 부문 측근들을 위한 수익성 높은 부동산 개발 기회로 보고 있다고 주장했다고 AJ가 전했다. 머피 의원은 X에 올린 글에서 '여기서 카지노 및 부동산 측면을 과소평가하는 위험이 있다'고 적었다. 이는 트럼프 행정부가 쿠바 정부에 주요 국영산업의 통제권을 포기하도록 압박하고 있다는 유에스투데이(USA TODAY) 보도에 대한 반응이다. 해당 매체에 따르면 미국의 한 제안에는 미국이 쿠바 정부가 운영하는 특정 산업의 민영화(국유화 해제)를 돕는 내용이 포함됐다. 트럼프의 가족 기업은 트럼프가 백악관에 입성하기 훨씬 전인 2008년에 이미 쿠바에 상표를 등록했다. 에릭 트럼프는 지난 7일 기자들에게 '쿠바는 세계에서 가장 아름다운 해변들을 가지고 있다. 미국에게 쿠바의 잠재력은 믿을 수 없을 정도'라고 말한 바 있다. 월요일 공습이 트럼프의 상업적 이해관계에서 비롯되었다는 확증은 없으나, 그의 가족의 쿠바에 대한 관심은 의원들과 전문가들 사이에서 우려를 낳고 있다. (AJ 라이브블로그, 17:15:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291666",
+   "id": "aj:5291666",
+   "ts": "2026-12-31T02:15:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "01:45",
+   "title_es": "AJ: Republican Senator Cruz claims Trump did not say Cuba posed ‘imminent threat’",
+   "title_ko": "AJ: 테드 크루즈 상원의원 — '트럼프, 쿠바의 임박한 위협 언급 안 했다'",
+   "body_ko": "공화당 소속 테드 크루즈 상원의원이 트럼프 대통령이 쿠바로부터의 '임박한 위협'이 있다고 말하지 않았다고 주장했다고 AJ가 전했다. 크루즈 의원은 자신의 팟캐스트 최근 방송에서 그가 우리가 정보를 입수한 공격에 대응해 행동하고 있다고 말한 것은 아니라고 밝혔다. 앞서 월요일 트럼프는 쿠바가 미국에 '직접적인 위협'이 된다며, 이 섬나라가 '은밀하게 무기 프로그램을 구축, 개발, 시험해왔다'고 비난했다. 트럼프는 공습 이후 기자회견에서 쿠바가 수분 만에 미국 본토에 도달할 수 있는 '매우 정교한' 무기를 보유하고 있었다고 주장했다. (AJ 라이브블로그, 16:45:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291625",
+   "id": "aj:5291625",
+   "ts": "2026-12-31T01:45:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
   },
   {
    "time": "13:54",
